@@ -137,7 +137,9 @@ const copy = {
       "Compare target and actual RPM and see how fast each fan settles."
     ],
     "guide": "Guide & support",
-    "setup": "Start with Automatic. To adjust the fans, close other fan utilities and enable the signed fan service in Settings. Choose Automatic again to end manual control."
+    "setup": "Start with Automatic. To adjust the fans, close other fan utilities and enable the signed fan service in Settings. Choose Automatic again to end manual control.",
+    "purchasePrivacy": "Mac Fan Studio stores measurements on your Mac. Polar handles payment and delivers the app through its customer portal.",
+    "download": "Download the signed app from your Polar customer portal after payment."
   },
   "tr": {
     "support": "Uyumluluk",
@@ -275,7 +277,9 @@ const copy = {
       "Hedef ve anlık devirleri, fanların kararlı hıza ulaşma süresini karşılaştırın."
     ],
     "guide": "Rehber ve destek",
-    "setup": "Otomatik modla başlayın. Fanları ayarlamak için diğer fan uygulamalarından çıkın ve Ayarlar’dan imzalı fan servisini etkinleştirin. Elle denetimi bitirmek için tekrar Otomatik’i seçin."
+    "setup": "Otomatik modla başlayın. Fanları ayarlamak için diğer fan uygulamalarından çıkın ve Ayarlar’dan imzalı fan servisini etkinleştirin. Elle denetimi bitirmek için tekrar Otomatik’i seçin.",
+    "purchasePrivacy": "Mac Fan Studio ölçümleri Mac’inizde saklar. Ödemeyi Polar işler ve uygulamayı müşteri portalından sunar.",
+    "download": "Ödemeden sonra imzalı uygulamayı Polar müşteri portalından indirebilirsiniz."
   },
   "de": {
     "support": "Kompatibilität",
@@ -413,7 +417,9 @@ const copy = {
       "Vergleiche Soll- und Ist-Drehzahl sowie die Einschwingzeit."
     ],
     "guide": "Anleitung und Support",
-    "setup": "Beginne mit Automatik. Beende andere Lüfterprogramme und aktiviere in den Einstellungen den signierten Lüfterdienst. Wähle erneut Automatik, um die manuelle Steuerung zu beenden."
+    "setup": "Beginne mit Automatik. Beende andere Lüfterprogramme und aktiviere in den Einstellungen den signierten Lüfterdienst. Wähle erneut Automatik, um die manuelle Steuerung zu beenden.",
+    "purchasePrivacy": "Mac Fan Studio speichert Messwerte auf deinem Mac. Polar wickelt den Kauf ab und stellt die App im Kundenportal bereit.",
+    "download": "Nach der Zahlung kannst du die signierte App im Polar-Kundenportal herunterladen."
   },
   "fr": {
     "support": "Compatibilité",
@@ -551,7 +557,9 @@ const copy = {
       "Comparez la vitesse cible, la vitesse réelle et le temps de stabilisation."
     ],
     "guide": "Guide et assistance",
-    "setup": "Commencez en mode automatique. Fermez les autres utilitaires de ventilation et activez le service signé dans les réglages. Repassez en mode automatique pour arrêter le contrôle manuel."
+    "setup": "Commencez en mode automatique. Fermez les autres utilitaires de ventilation et activez le service signé dans les réglages. Repassez en mode automatique pour arrêter le contrôle manuel.",
+    "purchasePrivacy": "Mac Fan Studio conserve les mesures sur votre Mac. Polar traite le paiement et fournit l’application dans son portail client.",
+    "download": "Après le paiement, téléchargez l’application signée depuis le portail client de Polar."
   },
   "es": {
     "support": "Compatibilidad",
@@ -689,7 +697,9 @@ const copy = {
       "Compara las RPM reales y previstas y el tiempo de estabilización."
     ],
     "guide": "Guía y soporte",
-    "setup": "Empieza en modo automático. Cierra las demás utilidades de ventilación y activa el servicio firmado en Ajustes. Vuelve al modo automático para dejar el control manual."
+    "setup": "Empieza en modo automático. Cierra las demás utilidades de ventilación y activa el servicio firmado en Ajustes. Vuelve al modo automático para dejar el control manual.",
+    "purchasePrivacy": "Mac Fan Studio guarda las mediciones en tu Mac. Polar procesa el pago y ofrece la aplicación en su portal de clientes.",
+    "download": "Tras el pago, descarga la aplicación firmada desde el portal de clientes de Polar."
   },
   "it": {
     "support": "Compatibilità",
@@ -827,7 +837,9 @@ const copy = {
       "Confronta i giri effettivi e previsti e il tempo di stabilizzazione."
     ],
     "guide": "Guida e assistenza",
-    "setup": "Inizia in modalità automatica. Chiudi le altre utility per le ventole e attiva il servizio firmato nelle impostazioni. Torna alla modalità automatica per terminare il controllo manuale."
+    "setup": "Inizia in modalità automatica. Chiudi le altre utility per le ventole e attiva il servizio firmato nelle impostazioni. Torna alla modalità automatica per terminare il controllo manuale.",
+    "purchasePrivacy": "Mac Fan Studio salva le misurazioni sul Mac. Polar gestisce il pagamento e mette l’app a disposizione nel portale clienti.",
+    "download": "Dopo il pagamento, scarica l’app firmata dal portale clienti di Polar."
   },
   "ja": {
     "support": "対応機種",
@@ -965,7 +977,9 @@ const copy = {
       "目標と実際の回転数、安定するまでの時間を比較。"
     ],
     "guide": "ガイドとサポート",
-    "setup": "まず自動モードで起動します。ファンを調整する前に他のファン管理アプリを終了し、設定で署名済みのファンサービスを有効にします。手動制御を終了するには自動に戻します。"
+    "setup": "まず自動モードで起動します。ファンを調整する前に他のファン管理アプリを終了し、設定で署名済みのファンサービスを有効にします。手動制御を終了するには自動に戻します。",
+    "purchasePrivacy": "Mac Fan Studioは測定値をお使いのMacに保存します。決済とアプリの配布はPolarが行います。",
+    "download": "お支払い後、Polarのカスタマーポータルから署名済みのアプリをダウンロードできます。"
   },
   "ko": {
     "support": "호환성",
@@ -1103,7 +1117,9 @@ const copy = {
       "목표 RPM과 실제 RPM, 속도가 안정될 때까지 걸린 시간을 비교하세요."
     ],
     "guide": "사용 가이드 및 지원",
-    "setup": "자동 모드로 시작하세요. 팬을 조절하려면 다른 팬 관리 앱을 종료하고 설정에서 서명된 팬 서비스를 활성화하세요. 수동 제어를 끝내려면 자동 모드로 돌아가세요."
+    "setup": "자동 모드로 시작하세요. 팬을 조절하려면 다른 팬 관리 앱을 종료하고 설정에서 서명된 팬 서비스를 활성화하세요. 수동 제어를 끝내려면 자동 모드로 돌아가세요.",
+    "purchasePrivacy": "Mac Fan Studio는 측정값을 Mac에 저장합니다. Polar에서 결제를 처리하고 고객 포털을 통해 앱을 제공합니다.",
+    "download": "결제 후 Polar 고객 포털에서 서명된 앱을 다운로드하세요."
   },
   "zh-Hans": {
     "support": "兼容性",
@@ -1241,7 +1257,9 @@ const copy = {
       "对比目标转速与实际转速，查看转速稳定所需的时间。"
     ],
     "guide": "指南与支持",
-    "setup": "先使用自动模式。调节风扇前，请退出其他风扇管理应用，并在设置中启用已签名的风扇服务。重新选择自动模式即可结束手动控制。"
+    "setup": "先使用自动模式。调节风扇前，请退出其他风扇管理应用，并在设置中启用已签名的风扇服务。重新选择自动模式即可结束手动控制。",
+    "purchasePrivacy": "Mac Fan Studio 将测量数据保存在你的 Mac 上。Polar 负责处理付款，并通过客户门户提供应用。",
+    "download": "付款后，可从 Polar 客户门户下载已签名的应用。"
   },
   "zh-Hant": {
     "support": "相容性",
@@ -1379,6 +1397,8 @@ const copy = {
       "比較目標與實際轉速，查看轉速穩定所需的時間。"
     ],
     "guide": "指南與支援",
-    "setup": "先使用自動模式。調整風扇前，請結束其他風扇管理程式，並在設定中啟用已簽署的風扇服務。重新選擇自動模式即可結束手動控制。"
+    "setup": "先使用自動模式。調整風扇前，請結束其他風扇管理程式，並在設定中啟用已簽署的風扇服務。重新選擇自動模式即可結束手動控制。",
+    "purchasePrivacy": "Mac Fan Studio 將量測資料儲存在你的 Mac 上。Polar 負責處理付款，並透過客戶入口網站提供 App。",
+    "download": "付款後，可從 Polar 客戶入口網站下載已簽署的 App。"
   }
 };

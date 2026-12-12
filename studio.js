@@ -213,7 +213,10 @@ function historyDetails(pro,metric) {
 }
 
 function noteParagraphs(key) {
-  return text.notes[key].map(line => "<p>" + line + "</p>").join("");
+  const lines = [...text.notes[key]];
+  if (canBuy && key === "buy") lines.push(text.download);
+  if (canBuy && key === "privacy") lines[1] = text.purchasePrivacy;
+  return lines.map(line => "<p>" + line + "</p>").join("");
 }
 
 function details(key) {
