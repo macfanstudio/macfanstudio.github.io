@@ -30,7 +30,7 @@ const copy = {
     "notes": {
       "buy": [
         "$14.99 · One-time purchase",
-        "Fan control, temperature monitoring, custom profiles and performance comparisons in one app.",
+        "Pro adds 30 days of history, detailed temperatures and, on supported Macs, fan controls and cooling profiles.",
         "Fan control was tested on the 14-inch M1 Pro (MacBookPro18,3). Check Compatibility for other models."
       ],
       "preview": "Proposed price. Sales have not started yet.",
@@ -50,11 +50,12 @@ const copy = {
       ],
       "privacy": [
         "This demo does not read your sensors. The page uses no tracking cookies or analytics. Your language choice lasts only until the page closes.",
-        "Mac Fan Studio stores measurements on your Mac. Once checkout is enabled, purchases take place on Polar’s website."
+        "Polar handles payment. To activate and verify Pro, the app sends Polar your license key, activation ID and a random installation ID. Your email address, Mac serial number and sensor readings are never sent by the app.",
+        "The app checks the license daily. Pro works offline for up to 30 days after the last successful check. Measurements stay on your Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.8 · Direct distribution",
-        "The app is available in 10 languages. Monitoring requires no administrator access. For fan control, allow the signed fan service in macOS on first use.",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "The app supports 10 languages. Monitoring requires no administrator access. For fan control, allow the signed fan service in macOS on first use.",
         "Full speed uses each fan’s own limit. Turbo stays locked because a safe speed above those limits has not been verified."
       ]
     },
@@ -103,8 +104,6 @@ const copy = {
     "sensors": "Detailed temperatures",
     "fanStats": "Fan response & stability",
     "alertReport": "Thermal alerts & CSV reports",
-    "paid": "Direct download",
-    "freeSource": "Mac App Store",
     "viewFree": "Try Free",
     "seePlans": "Compare editions",
     "showProfiles": "Choose a cooling profile",
@@ -115,7 +114,6 @@ const copy = {
     "light": "Light",
     "heavy": "Heavy",
     "proOnly": "Pro includes fan control on supported Macs. Try a profile and see how each fan responds.",
-    "storeNote": "The Mac App Store edition is planned. The optional App Store Premium upgrade adds history, alerts and reports. Fan control is exclusive to the direct Pro edition.",
     "videoName": "Mac Fan Studio in 24 seconds",
     "subtitles": "Captions",
     "cue1": "The cooling fan inside your Mac.",
@@ -138,8 +136,13 @@ const copy = {
     ],
     "guide": "Guide & support",
     "setup": "Start with Automatic. To adjust the fans, close other fan utilities and enable the signed fan service in Settings. Choose Automatic again to end manual control.",
-    "purchasePrivacy": "Mac Fan Studio stores measurements on your Mac. Polar handles payment and delivers the app through its customer portal.",
-    "download": "Download the signed app from your Polar customer portal after payment."
+    "download": "Download for macOS",
+    "aboutPro": "About Pro",
+    "devices": "Up to 3 Macs",
+    "install": "Installation and licensing",
+    "installation": "Open the .dmg file and drag Mac Fan Studio to Applications. Launch the app from there to start with Free.",
+    "licenseNote": "Free and Pro use the same app. After purchase, enter the key Polar emails you in Settings → License to unlock Pro on up to 3 Macs.",
+    "transfer": "To move your license, deactivate Pro on your old Mac and use the same key on the new one."
   },
   "tr": {
     "support": "Uyumluluk",
@@ -170,7 +173,7 @@ const copy = {
     "notes": {
       "buy": [
         "14,99 USD · Tek seferlik ödeme",
-        "Fan denetimi, sıcaklık takibi, özel profiller ve performans karşılaştırması aynı uygulamada.",
+        "Pro ile 30 günlük geçmişe, ayrıntılı sıcaklık verilerine ve desteklenen Mac’lerde fan denetimi ile soğutma profillerine erişebilirsiniz.",
         "Fan denetimi 14 inç M1 Pro’da (MacBookPro18,3) test edildi. Diğer modellerin durumunu Uyumluluk bölümünden inceleyin."
       ],
       "preview": "Önerilen fiyattır. Satış henüz başlamadı.",
@@ -190,10 +193,11 @@ const copy = {
       ],
       "privacy": [
         "Önizleme cihazınızın sensörlerini okumaz. Sayfada izleme çerezi veya analiz kodu yoktur. Dil seçiminiz yalnızca sayfa açıkken saklanır.",
-        "Mac Fan Studio ölçümleri Mac’inizde saklar. Ödeme bağlantısı etkinleştirildiğinde satın alma işlemi Polar’ın kendi sitesinde gerçekleşir."
+        "Ödemeyi Polar işler. Uygulama, Pro’yu etkinleştirmek ve doğrulamak için lisans anahtarını, etkinleştirme kimliğini ve rastgele oluşturulan kurulum kimliğini Polar’a gönderir. E-posta adresinizi, Mac’inizin seri numarasını ve sensör verilerini göndermez.",
+        "Uygulama lisansı her gün kontrol eder. Pro, son başarılı doğrulamadan sonra 30 güne kadar çevrimdışı çalışır. Ölçümler Mac’inizde kalır."
       ],
       "release": [
-        "Mac Fan Studio 1.8 · Doğrudan dağıtım",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
         "Uygulama 10 dili destekler. İzleme için yönetici izni gerekmez. Fan denetimi için macOS’te imzalı fan servisine bir kez izin verin.",
         "Tam hız her fanın kendi üst sınırını kullanır. Sınırın üzerinde güvenli bir hız doğrulanmadığı için Turbo kilitlidir."
       ]
@@ -243,8 +247,6 @@ const copy = {
     "sensors": "Ayrıntılı sıcaklıklar",
     "fanStats": "Fan tepkisi ve kararlılığı",
     "alertReport": "Isı uyarıları ve CSV raporları",
-    "paid": "Doğrudan indirme",
-    "freeSource": "Mac App Store",
     "viewFree": "Free’yi dene",
     "seePlans": "Sürümleri karşılaştır",
     "showProfiles": "Soğutma profili seçin",
@@ -255,7 +257,6 @@ const copy = {
     "light": "Hafif",
     "heavy": "Yoğun",
     "proOnly": "Pro ile desteklenen Mac’lerde fanları siz yönetirsiniz. Bir profil seçin ve fanların tepkisini görün.",
-    "storeNote": "Mac App Store sürümü henüz yayımlanmadı. App Store’daki isteğe bağlı Premium yükseltmesi geçmiş, uyarılar ve raporlar ekler. Fan denetimi yalnızca sitemizden sunulan Pro sürümünde bulunur.",
     "videoName": "24 saniyede Mac Fan Studio",
     "subtitles": "Altyazılar",
     "cue1": "Mac’inizin içindeki soğutma fanı.",
@@ -278,8 +279,13 @@ const copy = {
     ],
     "guide": "Rehber ve destek",
     "setup": "Otomatik modla başlayın. Fanları ayarlamak için diğer fan uygulamalarından çıkın ve Ayarlar’dan imzalı fan servisini etkinleştirin. Elle denetimi bitirmek için tekrar Otomatik’i seçin.",
-    "purchasePrivacy": "Mac Fan Studio ölçümleri Mac’inizde saklar. Ödemeyi Polar işler ve uygulamayı müşteri portalından sunar.",
-    "download": "Ödemeden sonra imzalı uygulamayı Polar müşteri portalından indirebilirsiniz."
+    "download": "macOS için indir",
+    "aboutPro": "Pro hakkında",
+    "devices": "En fazla 3 Mac",
+    "install": "Kurulum ve lisans",
+    "installation": ".dmg dosyasını açıp Mac Fan Studio’yu Uygulamalar klasörüne sürükleyin. Uygulamayı bu klasörden açarak Free’yi kullanmaya başlayın.",
+    "licenseNote": "Free ve Pro aynı uygulamada. Satın aldıktan sonra Polar’ın e-postayla gönderdiği anahtarı Ayarlar → Lisans bölümüne girerek Pro’yu en fazla 3 Mac’te etkinleştirebilirsiniz.",
+    "transfer": "Lisansı taşımak için eski Mac’inizde Pro’yu devre dışı bırakıp yeni Mac’inizde aynı anahtarı kullanın."
   },
   "de": {
     "support": "Kompatibilität",
@@ -310,7 +316,7 @@ const copy = {
     "notes": {
       "buy": [
         "14,99 USD · Einmaliger Kauf",
-        "Steuere die Lüfter, überwache die Temperaturen, erstelle eigene Profile und vergleiche die Leistung in einer einzigen App.",
+        "Pro bietet 30 Tage Verlauf, detaillierte Temperaturwerte und auf unterstützten Macs auch Lüftersteuerung und Kühlprofile.",
         "Die Lüftersteuerung wurde am 14″ MacBook Pro mit M1 Pro (MacBookPro18,3) getestet. Angaben zu weiteren Modellen findest du unter „Kompatibilität“."
       ],
       "preview": "Vorläufiger Preis. Der Verkauf hat noch nicht begonnen.",
@@ -330,10 +336,11 @@ const copy = {
       ],
       "privacy": [
         "Die Vorschau liest keine Sensordaten aus. Die Seite verwendet weder Tracking-Cookies noch Analysesoftware. Deine Sprachwahl gilt nur, solange die Seite geöffnet ist.",
-        "Mac Fan Studio speichert Messwerte auf deinem Mac. Sobald der Kauf verfügbar ist, erfolgt die Zahlung auf der Website von Polar."
+        "Polar wickelt die Zahlung ab. Zur Aktivierung und Prüfung von Pro sendet die App deinen Lizenzschlüssel, die Aktivierungs-ID und eine zufällige Installations-ID an Polar. Deine E-Mail-Adresse, die Seriennummer deines Mac und Sensordaten übermittelt die App nicht.",
+        "Die App prüft die Lizenz täglich. Pro funktioniert nach der letzten erfolgreichen Prüfung bis zu 30 Tage offline. Messwerte bleiben auf deinem Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.8 · Direktvertrieb",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
         "Oberfläche in 10 Sprachen. Für die Überwachung brauchst du keine Administratorrechte. Für die Lüftersteuerung musst du den signierten Lüfterdienst einmalig in macOS erlauben.",
         "Bei voller Drehzahl läuft jeder Lüfter mit seinem eigenen Höchstwert. Turbo bleibt gesperrt, da keine sichere Drehzahl oberhalb dieser Grenzen bestätigt ist."
       ]
@@ -383,8 +390,6 @@ const copy = {
     "sensors": "Temperaturen im Detail",
     "fanStats": "Lüfterreaktion und Stabilität",
     "alertReport": "Hitzewarnungen und CSV-Berichte",
-    "paid": "Direktdownload",
-    "freeSource": "Mac App Store",
     "viewFree": "Free testen",
     "seePlans": "Versionen vergleichen",
     "showProfiles": "Kühlprofil wählen",
@@ -395,7 +400,6 @@ const copy = {
     "light": "Gering",
     "heavy": "Hoch",
     "proOnly": "Mit Pro steuerst du die Lüfter auf unterstützten Macs. Wähle ein Profil und sieh, wie jeder Lüfter reagiert.",
-    "storeNote": "Die Mac App Store-Version ist geplant. Das optionale Premium-Upgrade im App Store bietet mehr Verlauf, Warnungen und Berichte. Die Lüftersteuerung gibt es nur mit Pro als Direktdownload.",
     "videoName": "Mac Fan Studio in 24 Sekunden",
     "subtitles": "Untertitel",
     "cue1": "Der Lüfter in deinem Mac.",
@@ -418,8 +422,13 @@ const copy = {
     ],
     "guide": "Anleitung und Support",
     "setup": "Beginne mit Automatik. Beende andere Lüfterprogramme und aktiviere in den Einstellungen den signierten Lüfterdienst. Wähle erneut Automatik, um die manuelle Steuerung zu beenden.",
-    "purchasePrivacy": "Mac Fan Studio speichert Messwerte auf deinem Mac. Polar wickelt den Kauf ab und stellt die App im Kundenportal bereit.",
-    "download": "Nach der Zahlung kannst du die signierte App im Polar-Kundenportal herunterladen."
+    "download": "Für macOS laden",
+    "aboutPro": "Über Pro",
+    "devices": "Für bis zu 3 Macs",
+    "install": "Installation und Lizenz",
+    "installation": "Öffne die .dmg-Datei und ziehe Mac Fan Studio in den Ordner „Programme“. Starte die App dort, um Free zu nutzen.",
+    "licenseNote": "Free und Pro nutzen dieselbe App. Nach dem Kauf schickt dir Polar einen Schlüssel per E-Mail. Gib ihn unter „Einstellungen → Lizenz“ ein, um Pro auf bis zu 3 Macs zu aktivieren.",
+    "transfer": "Um deine Lizenz zu übertragen, deaktiviere Pro auf dem alten Mac und verwende denselben Schlüssel auf dem neuen."
   },
   "fr": {
     "support": "Compatibilité",
@@ -450,7 +459,7 @@ const copy = {
     "notes": {
       "buy": [
         "14,99 USD · Achat unique",
-        "Pilotez les ventilateurs, surveillez les températures, créez vos profils et comparez les performances dans une seule app.",
+        "Pro ajoute 30 jours d’historique, des relevés de température détaillés et, sur les Mac compatibles, le contrôle des ventilateurs et des profils de refroidissement.",
         "La commande des ventilateurs a été testée sur le MacBook Pro 14 pouces avec puce M1 Pro (MacBookPro18,3). Pour les autres modèles, consultez « Compatibilité »."
       ],
       "preview": "Prix indicatif. Les ventes n’ont pas encore commencé.",
@@ -470,10 +479,11 @@ const copy = {
       ],
       "privacy": [
         "L’aperçu ne lit pas vos capteurs. La page n’utilise ni cookies de suivi ni outils d’analyse. Votre choix de langue est conservé jusqu’à la fermeture de la page.",
-        "Mac Fan Studio conserve les mesures sur votre Mac. Une fois le lien de paiement activé, l’achat s’effectuera sur le site de Polar."
+        "Polar traite le paiement. Pour activer et vérifier Pro, l’app envoie à Polar votre clé de licence, l’identifiant d’activation et un identifiant d’installation aléatoire. L’app ne transmet ni votre adresse e-mail, ni le numéro de série de votre Mac, ni les relevés des capteurs.",
+        "L’app vérifie la licence chaque jour. Pro fonctionne hors ligne jusqu’à 30 jours après la dernière vérification réussie. Les mesures restent sur votre Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.8 · Distribution directe",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
         "Interface en 10 langues. Le suivi ne nécessite aucun droit d’administration. Pour piloter les ventilateurs, autorisez une seule fois le service de ventilation signé dans macOS.",
         "À pleine vitesse, chaque ventilateur atteint sa propre limite. Turbo reste verrouillé, car aucune vitesse sûre au-delà de ces limites n’a été établie."
       ]
@@ -523,8 +533,6 @@ const copy = {
     "sensors": "Températures détaillées",
     "fanStats": "Réactivité et stabilité des ventilateurs",
     "alertReport": "Alertes thermiques et rapports CSV",
-    "paid": "Téléchargement direct",
-    "freeSource": "Mac App Store",
     "viewFree": "Essayer Free",
     "seePlans": "Comparer les versions",
     "showProfiles": "Choisir un profil de ventilation",
@@ -535,7 +543,6 @@ const copy = {
     "light": "Faible",
     "heavy": "Forte",
     "proOnly": "Pro permet de piloter les ventilateurs des Mac compatibles. Essayez un profil pour voir comment chacun réagit.",
-    "storeNote": "La version Mac App Store est en préparation. L’option Premium de l’App Store étend l’historique et ajoute les alertes et les rapports. Seule la version Pro en téléchargement direct permet de piloter les ventilateurs.",
     "videoName": "Mac Fan Studio en 24 secondes",
     "subtitles": "Sous-titres",
     "cue1": "Le ventilateur de votre Mac.",
@@ -558,8 +565,13 @@ const copy = {
     ],
     "guide": "Guide et assistance",
     "setup": "Commencez en mode automatique. Fermez les autres utilitaires de ventilation et activez le service signé dans les réglages. Repassez en mode automatique pour arrêter le contrôle manuel.",
-    "purchasePrivacy": "Mac Fan Studio conserve les mesures sur votre Mac. Polar traite le paiement et fournit l’application dans son portail client.",
-    "download": "Après le paiement, téléchargez l’application signée depuis le portail client de Polar."
+    "download": "Télécharger pour macOS",
+    "aboutPro": "À propos de Pro",
+    "devices": "Jusqu’à 3 Mac",
+    "install": "Installation et licence",
+    "installation": "Ouvrez le fichier .dmg et faites glisser Mac Fan Studio dans le dossier Applications. Lancez l’app depuis ce dossier pour utiliser Free.",
+    "licenseNote": "Free et Pro partagent la même app. Après l’achat, saisissez la clé envoyée par e-mail par Polar dans Réglages → Licence pour activer Pro sur 3 Mac maximum.",
+    "transfer": "Pour transférer votre licence, désactivez Pro sur l’ancien Mac, puis utilisez la même clé sur le nouveau."
   },
   "es": {
     "support": "Compatibilidad",
@@ -590,7 +602,7 @@ const copy = {
     "notes": {
       "buy": [
         "14,99 USD · Compra única",
-        "Control de ventiladores, seguimiento de temperaturas, perfiles personalizados y comparaciones de rendimiento en una sola app.",
+        "Pro añade 30 días de historial, lecturas detalladas de temperatura y, en los Mac compatibles, control de los ventiladores y perfiles de refrigeración.",
         "El control de ventiladores se ha probado en el M1 Pro de 14 pulgadas (MacBookPro18,3). Para otros modelos, consulta Compatibilidad."
       ],
       "preview": "Precio propuesto. Las ventas aún no han comenzado.",
@@ -610,10 +622,11 @@ const copy = {
       ],
       "privacy": [
         "Esta demostración no lee los sensores del Mac. La página no utiliza cookies de seguimiento ni herramientas de análisis. El idioma elegido se conserva hasta que cierres la página.",
-        "Mac Fan Studio guarda las mediciones en tu Mac. Cuando se habilite el pago, la compra se realizará en el sitio web de Polar."
+        "Polar procesa el pago. Para activar y verificar Pro, la app envía a Polar tu clave de licencia, el identificador de activación y un identificador de instalación aleatorio. La app no envía tu dirección de correo, el número de serie del Mac ni las lecturas de los sensores.",
+        "La app comprueba la licencia a diario. Pro funciona sin conexión hasta 30 días después de la última verificación correcta. Las mediciones se quedan en tu Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.8 · Distribución directa",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
         "Interfaz en 10 idiomas. La monitorización no requiere permisos de administrador. Para controlar los ventiladores, autoriza en macOS el servicio firmado de ventiladores la primera vez que lo uses.",
         "A velocidad máxima, cada ventilador funciona a su propio límite. Turbo sigue bloqueado porque no se ha verificado una velocidad segura por encima de esos límites."
       ]
@@ -663,8 +676,6 @@ const copy = {
     "sensors": "Temperaturas detalladas",
     "fanStats": "Respuesta y estabilidad de los ventiladores",
     "alertReport": "Alertas térmicas e informes CSV",
-    "paid": "Descarga directa",
-    "freeSource": "Mac App Store",
     "viewFree": "Probar Free",
     "seePlans": "Comparar ediciones",
     "showProfiles": "Elige un perfil de refrigeración",
@@ -675,7 +686,6 @@ const copy = {
     "light": "Ligera",
     "heavy": "Intensa",
     "proOnly": "Pro permite controlar los ventiladores en los Mac compatibles. Prueba un perfil y observa cómo responde cada ventilador.",
-    "storeNote": "La versión para Mac App Store está en preparación. La opción Premium del App Store amplía el historial y añade alertas e informes. Solo la edición Pro de descarga directa permite controlar los ventiladores.",
     "videoName": "Mac Fan Studio en 24 segundos",
     "subtitles": "Subtítulos",
     "cue1": "El ventilador de tu Mac.",
@@ -698,8 +708,13 @@ const copy = {
     ],
     "guide": "Guía y soporte",
     "setup": "Empieza en modo automático. Cierra las demás utilidades de ventilación y activa el servicio firmado en Ajustes. Vuelve al modo automático para dejar el control manual.",
-    "purchasePrivacy": "Mac Fan Studio guarda las mediciones en tu Mac. Polar procesa el pago y ofrece la aplicación en su portal de clientes.",
-    "download": "Tras el pago, descarga la aplicación firmada desde el portal de clientes de Polar."
+    "download": "Descargar para macOS",
+    "aboutPro": "Acerca de Pro",
+    "devices": "Hasta 3 Mac",
+    "install": "Instalación y licencia",
+    "installation": "Abre el archivo .dmg y arrastra Mac Fan Studio a la carpeta Aplicaciones. Abre la app desde ahí para empezar a usar Free.",
+    "licenseNote": "Free y Pro comparten la misma app. Tras la compra, introduce en Ajustes → Licencia la clave que Polar te envía por correo electrónico para activar Pro en hasta 3 Mac.",
+    "transfer": "Para transferir tu licencia, desactiva Pro en el Mac anterior y usa la misma clave en el nuevo."
   },
   "it": {
     "support": "Compatibilità",
@@ -730,7 +745,7 @@ const copy = {
     "notes": {
       "buy": [
         "14,99 USD · Acquisto una tantum",
-        "Controllo delle ventole, monitoraggio delle temperature, profili personalizzati e confronti delle prestazioni in un’unica app.",
+        "Pro aggiunge 30 giorni di cronologia, letture dettagliate delle temperature e, sui Mac compatibili, controllo delle ventole e profili di raffreddamento.",
         "Il controllo delle ventole è stato testato sul modello da 14 pollici con M1 Pro (MacBookPro18,3). Per gli altri modelli consulta Compatibilità."
       ],
       "preview": "Prezzo proposto. Le vendite non sono ancora iniziate.",
@@ -750,10 +765,11 @@ const copy = {
       ],
       "privacy": [
         "Questa demo non legge i sensori del Mac. La pagina non usa cookie di tracciamento né strumenti di analisi. La lingua scelta viene mantenuta finché non chiudi la pagina.",
-        "Mac Fan Studio salva le misurazioni sul Mac. Quando i pagamenti saranno attivi, l’acquisto avverrà sul sito di Polar."
+        "Polar gestisce il pagamento. Per attivare e verificare Pro, l’app invia a Polar la chiave di licenza, l’ID di attivazione e un ID di installazione casuale. L’app non invia l’indirizzo email, il numero di serie del Mac né le letture dei sensori.",
+        "L’app verifica la licenza ogni giorno. Pro funziona offline per un massimo di 30 giorni dall’ultima verifica riuscita. Le misurazioni restano sul Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.8 · Distribuzione diretta",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
         "Interfaccia in 10 lingue. Il monitoraggio non richiede privilegi di amministratore. Per controllare le ventole, al primo utilizzo autorizza in macOS il servizio ventole con firma digitale.",
         "Alla velocità massima ogni ventola funziona al proprio limite. Turbo rimane bloccato perché non è stata verificata una velocità sicura oltre questi limiti."
       ]
@@ -803,8 +819,6 @@ const copy = {
     "sensors": "Temperature in dettaglio",
     "fanStats": "Risposta e stabilità delle ventole",
     "alertReport": "Avvisi termici e report CSV",
-    "paid": "Download diretto",
-    "freeSource": "Mac App Store",
     "viewFree": "Prova Free",
     "seePlans": "Confronta le versioni",
     "showProfiles": "Scegli un profilo di raffreddamento",
@@ -815,7 +829,6 @@ const copy = {
     "light": "Leggero",
     "heavy": "Intenso",
     "proOnly": "Con Pro gestisci le ventole sui Mac compatibili. Prova un profilo e osserva la risposta di ogni ventola.",
-    "storeNote": "La versione per il Mac App Store è in preparazione. L’upgrade facoltativo a Premium sull’App Store estende la cronologia e aggiunge avvisi e report. Il controllo delle ventole è esclusivo di Pro con download diretto.",
     "videoName": "Mac Fan Studio in 24 secondi",
     "subtitles": "Sottotitoli",
     "cue1": "La ventola di raffreddamento del tuo Mac.",
@@ -838,8 +851,13 @@ const copy = {
     ],
     "guide": "Guida e assistenza",
     "setup": "Inizia in modalità automatica. Chiudi le altre utility per le ventole e attiva il servizio firmato nelle impostazioni. Torna alla modalità automatica per terminare il controllo manuale.",
-    "purchasePrivacy": "Mac Fan Studio salva le misurazioni sul Mac. Polar gestisce il pagamento e mette l’app a disposizione nel portale clienti.",
-    "download": "Dopo il pagamento, scarica l’app firmata dal portale clienti di Polar."
+    "download": "Scarica per macOS",
+    "aboutPro": "Info su Pro",
+    "devices": "Fino a 3 Mac",
+    "install": "Installazione e licenza",
+    "installation": "Apri il file .dmg e trascina Mac Fan Studio nella cartella Applicazioni. Avvia l’app da lì per iniziare a usare Free.",
+    "licenseNote": "Free e Pro usano la stessa app. Dopo l’acquisto, inserisci in Impostazioni → Licenza la chiave che Polar ti invia via email per attivare Pro su un massimo di 3 Mac.",
+    "transfer": "Per trasferire la licenza, disattiva Pro sul vecchio Mac e usa la stessa chiave sul nuovo."
   },
   "ja": {
     "support": "対応機種",
@@ -870,7 +888,7 @@ const copy = {
     "notes": {
       "buy": [
         "14.99米ドル · 1回限りの購入",
-        "ファン制御、温度監視、カスタムプロファイル、パフォーマンス比較を1つのアプリで。",
+        "Pro では 30 日間の履歴と詳細な温度を確認できます。対応する Mac ではファン制御と冷却プロファイルも利用できます。",
         "ファン制御はM1 Pro搭載の14インチモデル（MacBookPro18,3）でテスト済みです。ほかのモデルについては「対応機種」をご覧ください。"
       ],
       "preview": "予定価格です。販売はまだ開始していません。",
@@ -890,10 +908,11 @@ const copy = {
       ],
       "privacy": [
         "このプレビューがデバイスのセンサーを読み取ることはありません。トラッキング用Cookieやアクセス解析コードは使用していません。言語設定はページを閉じるまで有効です。",
-        "Mac Fan Studioは測定値をお使いのMacに保存します。決済リンクが有効になると、Polarのサイトで購入手続きを行えます。"
+        "決済は Polar が処理します。アプリは Pro の有効化と確認のために、ライセンスキー、有効化 ID、ランダムに生成したインストール ID を Polar に送信します。メールアドレス、Mac のシリアル番号、センサーの測定値は送信しません。",
+        "アプリはライセンスを毎日確認します。最後に確認に成功してから最大 30 日間はオフラインでも Pro を利用できます。測定値は Mac 内に保存されます。"
       ],
       "release": [
-        "Mac Fan Studio 1.8 · 直接配布版",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
         "10言語に対応。監視には管理者権限は不要です。ファンを制御するには、初回使用時にmacOSで署名済みのファンサービスを許可してください。",
         "最高速では各ファンがそれぞれの上限で回転します。上限を超える安全な回転数は確認されていないため、Turboはロックされています。"
       ]
@@ -943,8 +962,6 @@ const copy = {
     "sensors": "センサーごとの温度",
     "fanStats": "ファンの応答と安定性",
     "alertReport": "熱負荷の通知とCSVレポート",
-    "paid": "直接ダウンロード",
-    "freeSource": "Mac App Store",
     "viewFree": "Freeを試す",
     "seePlans": "各バージョンを比較",
     "showProfiles": "冷却プロファイルを選択",
@@ -955,7 +972,6 @@ const copy = {
     "light": "軽い",
     "heavy": "重い",
     "proOnly": "対応するMacでは、Proでファンを制御できます。プロファイルを選んで各ファンの反応を確認してみましょう。",
-    "storeNote": "Mac App Store版はリリース予定です。 App Store版でPremiumを購入すると、履歴の保存期間が延び、通知とレポートが使えます。ファンを制御できるのは直接ダウンロード版のProだけです。",
     "videoName": "24秒でわかるMac Fan Studio",
     "subtitles": "字幕",
     "cue1": "Macに内蔵された冷却ファンです。",
@@ -978,8 +994,13 @@ const copy = {
     ],
     "guide": "ガイドとサポート",
     "setup": "まず自動モードで起動します。ファンを調整する前に他のファン管理アプリを終了し、設定で署名済みのファンサービスを有効にします。手動制御を終了するには自動に戻します。",
-    "purchasePrivacy": "Mac Fan Studioは測定値をお使いのMacに保存します。決済とアプリの配布はPolarが行います。",
-    "download": "お支払い後、Polarのカスタマーポータルから署名済みのアプリをダウンロードできます。"
+    "download": "macOS 版をダウンロード",
+    "aboutPro": "Pro について",
+    "devices": "最大 3 台の Mac",
+    "install": "インストールとライセンス",
+    "installation": ".dmg ファイルを開き、Mac Fan Studio を「アプリケーション」フォルダにドラッグします。そこからアプリを起動すると Free を使い始められます。",
+    "licenseNote": "Free と Pro は同じアプリです。購入後、Polar からメールで届くキーを「設定 → ライセンス」に入力すると、最大 3 台の Mac で Pro を有効にできます。",
+    "transfer": "ライセンスを移行するには、以前の Mac で Pro を無効にしてから、新しい Mac で同じキーを使います。"
   },
   "ko": {
     "support": "호환성",
@@ -1010,7 +1031,7 @@ const copy = {
     "notes": {
       "buy": [
         "US$14.99 · 일회성 구매",
-        "팬 제어, 온도 모니터링, 사용자 설정 프로파일, 성능 비교를 하나의 앱에서 이용하세요.",
+        "Pro에서는 30일 기록과 자세한 온도 정보를 확인할 수 있습니다. 지원되는 Mac에서는 팬 제어와 냉각 프로파일도 사용할 수 있습니다.",
         "팬 제어는 14형 M1 Pro 모델(MacBookPro18,3)에서 테스트했습니다. 다른 모델은 ‘호환성’에서 확인하세요."
       ],
       "preview": "예상 가격입니다. 아직 판매를 시작하지 않았습니다.",
@@ -1030,10 +1051,11 @@ const copy = {
       ],
       "privacy": [
         "이 미리보기는 기기의 센서를 읽지 않습니다. 페이지에 추적 쿠키나 분석 코드가 없습니다. 선택한 언어는 페이지를 닫을 때까지만 유지됩니다.",
-        "Mac Fan Studio는 측정값을 사용자의 Mac에 저장합니다. 결제 링크가 활성화되면 Polar 사이트에서 구매가 진행됩니다."
+        "결제는 Polar에서 처리합니다. 앱은 Pro 활성화 및 확인을 위해 라이선스 키, 활성화 ID, 무작위로 생성한 설치 ID를 Polar에 전송합니다. 이메일 주소, Mac 일련번호, 센서 측정값은 전송하지 않습니다.",
+        "앱은 매일 라이선스를 확인합니다. 마지막으로 확인에 성공한 후 최대 30일간 Pro를 오프라인으로 사용할 수 있습니다. 측정값은 Mac에만 저장됩니다."
       ],
       "release": [
-        "Mac Fan Studio 1.8 · 직접 배포 버전",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
         "10개 언어를 지원합니다. 모니터링에는 관리자 권한이 필요하지 않습니다. 팬을 제어하려면 처음 사용할 때 macOS에서 서명된 팬 서비스를 한 번 허용하세요.",
         "최대 속도에서는 팬이 각각의 상한으로 작동합니다. 상한을 넘는 속도의 안전성이 확인되지 않아 Turbo는 잠긴 상태로 유지됩니다."
       ]
@@ -1083,8 +1105,6 @@ const copy = {
     "sensors": "센서별 온도",
     "fanStats": "팬 응답과 안정성",
     "alertReport": "열 부하 알림과 CSV 보고서",
-    "paid": "직접 다운로드",
-    "freeSource": "Mac App Store",
     "viewFree": "Free 체험",
     "seePlans": "버전 비교",
     "showProfiles": "냉각 프로파일 선택",
@@ -1095,7 +1115,6 @@ const copy = {
     "light": "낮음",
     "heavy": "높음",
     "proOnly": "지원되는 Mac에서는 Pro로 팬을 제어할 수 있습니다. 프로파일을 선택해 각 팬이 어떻게 반응하는지 확인하세요.",
-    "storeNote": "Mac App Store 버전은 출시 예정입니다. App Store에서 Premium으로 업그레이드하면 기록 보관 기간이 늘어나고 알림과 보고서가 추가됩니다. 팬 제어는 직접 다운로드하는 Pro 버전에서만 지원됩니다.",
     "videoName": "24초로 보는 Mac Fan Studio",
     "subtitles": "자막",
     "cue1": "Mac 내부의 냉각 팬입니다.",
@@ -1118,8 +1137,13 @@ const copy = {
     ],
     "guide": "사용 가이드 및 지원",
     "setup": "자동 모드로 시작하세요. 팬을 조절하려면 다른 팬 관리 앱을 종료하고 설정에서 서명된 팬 서비스를 활성화하세요. 수동 제어를 끝내려면 자동 모드로 돌아가세요.",
-    "purchasePrivacy": "Mac Fan Studio는 측정값을 Mac에 저장합니다. Polar에서 결제를 처리하고 고객 포털을 통해 앱을 제공합니다.",
-    "download": "결제 후 Polar 고객 포털에서 서명된 앱을 다운로드하세요."
+    "download": "macOS용 다운로드",
+    "aboutPro": "Pro 소개",
+    "devices": "Mac 최대 3대",
+    "install": "설치 및 라이선스",
+    "installation": ".dmg 파일을 열고 Mac Fan Studio를 응용 프로그램 폴더로 드래그하세요. 이 폴더에서 앱을 실행하면 Free로 시작합니다.",
+    "licenseNote": "Free와 Pro는 같은 앱을 사용합니다. 구매 후 Polar에서 이메일로 보내는 키를 설정 → 라이선스에 입력하면 최대 3대의 Mac에서 Pro를 활성화할 수 있습니다.",
+    "transfer": "라이선스를 이전하려면 기존 Mac에서 Pro를 비활성화한 후 새 Mac에서 같은 키를 사용하세요."
   },
   "zh-Hans": {
     "support": "兼容性",
@@ -1150,7 +1174,7 @@ const copy = {
     "notes": {
       "buy": [
         "14.99 美元 · 一次性购买",
-        "在一个应用中控制风扇、监测温度、自定配置并比较性能。",
+        "Pro 提供 30 天的历史记录和详细的温度读数。支持的 Mac 还可使用风扇控制和散热配置。",
         "风扇控制已在 14 英寸 M1 Pro（MacBookPro18,3）上测试。其他机型的支持情况请查看“兼容性”。"
       ],
       "preview": "此为建议价格，尚未开售。",
@@ -1170,10 +1194,11 @@ const copy = {
       ],
       "privacy": [
         "此预览不会读取传感器数据。页面不使用跟踪 Cookie 或分析代码。语言选择仅在页面打开期间有效。",
-        "Mac Fan Studio 将测量数据保存在你的 Mac 上。启用付款链接后，购买流程将在 Polar 网站上完成。"
+        "Polar 负责处理付款。应用会向 Polar 发送许可证密钥、激活 ID 和随机生成的安装 ID，用于激活和验证 Pro。应用不会发送电子邮件地址、Mac 序列号或传感器读数。",
+        "应用每天验证一次许可证。验证成功后，Pro 最多可以离线使用 30 天。测量数据保留在本机。"
       ],
       "release": [
-        "Mac Fan Studio 1.8 · 直接发行",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
         "界面支持 10 种语言。监测无需管理员权限。如需控制风扇，请在首次使用时允许已签名的风扇服务在 macOS 中运行。",
         "全速模式使用各风扇的转速上限。目前尚未验证超过上限的安全转速，Turbo 保持锁定。"
       ]
@@ -1223,8 +1248,6 @@ const copy = {
     "sensors": "各传感器温度",
     "fanStats": "风扇响应与稳定性",
     "alertReport": "热压力提醒和 CSV 报告",
-    "paid": "直接下载",
-    "freeSource": "Mac App Store",
     "viewFree": "体验 Free",
     "seePlans": "比较版本",
     "showProfiles": "选择散热配置",
@@ -1235,7 +1258,6 @@ const copy = {
     "light": "轻",
     "heavy": "重",
     "proOnly": "在支持的 Mac 上，你可以用 Pro 控制风扇。选择一种配置，看看每个风扇如何响应。",
-    "storeNote": "Mac App Store 版尚未发布。 App Store 版可选购 Premium 升级，延长历史记录保存时间并增加提醒和报告功能。只有直接下载的 Pro 版支持风扇控制。",
     "videoName": "24 秒了解 Mac Fan Studio",
     "subtitles": "字幕",
     "cue1": "这是 Mac 内部的散热风扇。",
@@ -1258,8 +1280,13 @@ const copy = {
     ],
     "guide": "指南与支持",
     "setup": "先使用自动模式。调节风扇前，请退出其他风扇管理应用，并在设置中启用已签名的风扇服务。重新选择自动模式即可结束手动控制。",
-    "purchasePrivacy": "Mac Fan Studio 将测量数据保存在你的 Mac 上。Polar 负责处理付款，并通过客户门户提供应用。",
-    "download": "付款后，可从 Polar 客户门户下载已签名的应用。"
+    "download": "下载 macOS 版",
+    "aboutPro": "关于 Pro",
+    "devices": "最多 3 台 Mac",
+    "install": "安装与许可",
+    "installation": "打开 .dmg 文件，将 Mac Fan Studio 拖入“应用程序”文件夹。从该文件夹启动应用，即可使用 Free。",
+    "licenseNote": "Free 和 Pro 共用同一个应用。购买后，在“设置 → 许可证”中输入 Polar 通过电子邮件发送的密钥，即可在最多 3 台 Mac 上激活 Pro。",
+    "transfer": "如需转移许可证，请先在旧 Mac 上停用 Pro，再到新 Mac 上使用同一密钥。"
   },
   "zh-Hant": {
     "support": "相容性",
@@ -1290,7 +1317,7 @@ const copy = {
     "notes": {
       "buy": [
         "14.99 美元 · 一次性購買",
-        "在同一個 App 中控制風扇、監測溫度、自訂設定檔並比較效能。",
+        "Pro 提供 30 天的記錄與詳細的溫度讀數。在支援的 Mac 上還可使用風扇控制與散熱設定檔。",
         "風扇控制已在 14 英吋 M1 Pro（MacBookPro18,3）上測試。其他機型的支援情況請查看「相容性」。"
       ],
       "preview": "此為建議價格，尚未開售。",
@@ -1310,10 +1337,11 @@ const copy = {
       ],
       "privacy": [
         "此預覽不會讀取感測器資料。頁面不使用追蹤 Cookie 或分析程式碼。語言選擇僅在頁面開啟期間有效。",
-        "Mac Fan Studio 將量測資料儲存在你的 Mac 上。啟用付款連結後，購買流程將在 Polar 網站上完成。"
+        "付款由 Polar 處理。App 會將授權金鑰、啟用 ID 和隨機產生的安裝 ID 傳送給 Polar，以啟用和驗證 Pro。App 不會傳送電子郵件地址、Mac 序號或感測器讀數。",
+        "App 每天驗證一次授權。驗證成功後，Pro 最多可離線使用 30 天。測量資料會保留在你的 Mac 上。"
       ],
       "release": [
-        "Mac Fan Studio 1.8 · 直接發行",
+        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
         "介面支援 10 種語言。監測無需管理者權限。如需控制風扇，請在首次使用時允許已簽署的風扇服務在 macOS 中執行。",
         "全速模式使用各風扇的轉速上限。目前尚未驗證超過上限的安全轉速，Turbo 保持鎖定。"
       ]
@@ -1363,8 +1391,6 @@ const copy = {
     "sensors": "各感測器溫度",
     "fanStats": "風扇反應與穩定性",
     "alertReport": "熱壓力提醒和 CSV 報告",
-    "paid": "直接下載",
-    "freeSource": "Mac App Store",
     "viewFree": "體驗 Free",
     "seePlans": "比較版本",
     "showProfiles": "選擇散熱設定檔",
@@ -1375,7 +1401,6 @@ const copy = {
     "light": "輕",
     "heavy": "重",
     "proOnly": "在支援的 Mac 上，你可以用 Pro 控制風扇。選擇一個設定檔，看看每個風扇如何反應。",
-    "storeNote": "Mac App Store 版尚未發行。 App Store 版可選購 Premium 升級，延長歷史紀錄的保存時間並新增提醒和報告功能。只有直接下載的 Pro 版支援風扇控制。",
     "videoName": "24 秒認識 Mac Fan Studio",
     "subtitles": "字幕",
     "cue1": "這是 Mac 內的散熱風扇。",
@@ -1398,7 +1423,12 @@ const copy = {
     ],
     "guide": "指南與支援",
     "setup": "先使用自動模式。調整風扇前，請結束其他風扇管理程式，並在設定中啟用已簽署的風扇服務。重新選擇自動模式即可結束手動控制。",
-    "purchasePrivacy": "Mac Fan Studio 將量測資料儲存在你的 Mac 上。Polar 負責處理付款，並透過客戶入口網站提供 App。",
-    "download": "付款後，可從 Polar 客戶入口網站下載已簽署的 App。"
+    "download": "下載 macOS 版",
+    "aboutPro": "關於 Pro",
+    "devices": "最多 3 台 Mac",
+    "install": "安裝與授權",
+    "installation": "打開 .dmg 檔案，將 Mac Fan Studio 拖到「應用程式」檔案夾。從該檔案夾啟動 App 即可使用 Free。",
+    "licenseNote": "Free 和 Pro 共用同一個 App。購買後，在「設定 → 授權」輸入 Polar 透過電子郵件寄送的授權金鑰，即可在最多 3 台 Mac 上啟用 Pro。",
+    "transfer": "若要轉移授權，請先在舊 Mac 上停用 Pro，再於新 Mac 上使用相同的金鑰。"
   }
 };

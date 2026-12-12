@@ -169,7 +169,7 @@ select:hover,.mode-buttons button:hover,.control:hover {border-color:#6f8cae}
 .pricing .pill {font-size:18px;min-width:170px}
 .pricing strong {font-size:17px;font-weight:550}
 .pricing small {font-size:14px;margin-top:4px}
-.comparison .store-note {font-size:14px;color:#aebcd0;margin-top:26px;max-width:75ch}
+.comparison .license-note {font-size:14px;color:#aebcd0;margin-top:26px;max-width:75ch}
 footer {margin-top:76px;border-top:var(--hair);padding:32px 0 44px}
 footer .brand {margin-right:auto;font-size:18px}
 footer .brand img {width:40px;height:40px}
@@ -324,7 +324,7 @@ summary:hover {color:white}
   .feature>:nth-child(2),.feature>:nth-child(3) {font-size:13px;text-align:center;padding-inline:3px}
   .pricing {align-items:flex-start;flex-direction:column;gap:16px;margin-top:24px}
   .pricing .pill {min-height:50px;font-size:17px;width:100%}
-  .comparison .store-note {margin-top:16px}
+  .comparison .license-note {margin-top:16px}
   footer {margin-top:40px;flex-wrap:wrap;justify-content:center;gap:6px 20px;padding:22px 0}
   footer .brand {width:100%}
   dialog {padding:24px 20px;font-size:15px}

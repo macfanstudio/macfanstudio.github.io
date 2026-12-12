@@ -7,12 +7,12 @@
   <meta name="theme-color" content="#02050c">
   <meta name="description" content="Monitor temperatures, try fan profiles and compare performance on your Apple silicon Mac with Mac Fan Studio.">
   <title>Mac Fan Studio</title>
-  <link rel="canonical" href="https://okandemirel.github.io/mac-fan-studio/">
+  <link rel="canonical" href="https://macfanstudio.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mac Fan Studio">
   <meta property="og:description" content="Try the interactive demo and learn about temperature monitoring, cooling profiles and fan control on Apple silicon.">
-  <meta property="og:url" content="https://okandemirel.github.io/mac-fan-studio/">
-  <meta property="og:image" content="https://okandemirel.github.io/mac-fan-studio/media/share.jpg">
+  <meta property="og:url" content="https://macfanstudio.github.io/">
+  <meta property="og:image" content="https://macfanstudio.github.io/media/share.jpg">
   <meta property="og:image:alt" content="Mac Fan Studio cooling fan">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.png">
@@ -72,7 +72,7 @@
         <svg class="down" aria-hidden="true"><use href="#chevron"/></svg>
         <select id="language" aria-label="Language"></select>
       </label>
-      <button class="pill white" data-dialog="buy"><span data-text="upgrade">Get Pro</span><svg aria-hidden="true"><use href="#out"/></svg></button>
+      <button class="pill white" data-dialog="buy"><span data-text="upgrade">About Pro</span><svg aria-hidden="true"><use href="#out"/></svg></button>
       <button id="menu" aria-expanded="false" aria-controls="nav" data-label="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg></button>
     </div>
   </header>
@@ -83,10 +83,11 @@
         <h1 id="headline"><span data-text="heroA">Mac cooling,</span><span data-text="heroB">your way.</span></h1>
         <p data-text="lead">Track temperatures, control each fan and build cooling profiles for the way you work.</p>
         <div class="cta">
-          <a class="pill" href="#demo"><span data-text="tryDemo">Try the demo</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="pill" data-download rel="noreferrer" hidden><span data-text="download"></span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="pill" id="try-demo" href="#demo"><span data-text="tryDemo">Try the demo</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <button id="watch"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span><span data-text="film">Watch video</span><time datetime="PT24S">0:24</time></button>
         </div>
-        <div class="system"><svg aria-hidden="true"><use href="#laptop"/></svg>macOS 14+ <span>·</span> Apple silicon</div>
+        <div class="system"><svg aria-hidden="true"><use href="#laptop"/></svg>macOS 14+ <span>·</span> Apple silicon <span id="download-format" hidden>· 1.9 (.dmg)</span></div>
       </div>
     </section>
     <section class="wrap window" id="demo" tabindex="-1" data-label="live">
@@ -173,11 +174,18 @@
         <button class="pill" data-dialog="buy"><span data-text="upgrade"></span><svg aria-hidden="true"><use href="#out"/></svg></button>
         <div><strong id="price"></strong><small id="price-note" data-text="preview"></small></div>
       </div>
-      <p class="store-note" data-text="storeNote"></p>
+      <p class="license-note" data-text="licenseNote"></p>
     </section>
     <section class="wrap guide" id="guide" aria-labelledby="guide-title">
       <h2 id="guide-title" data-text="guide">Guide &amp; support</h2>
       <a class="text-link" href="mailto:macfanstudio@tikistudios.io">macfanstudio@tikistudios.io</a>
+      <details id="install" hidden>
+        <summary data-text="install"></summary>
+        <p data-text="installation"></p>
+        <p data-text="licenseNote"></p>
+        <p data-text="transfer"></p>
+        <a class="text-link" data-download rel="noreferrer" hidden><span data-text="download"></span> (.dmg)<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </details>
       <details id="compatibility">
         <summary data-text="support">Compatibility</summary>
         <div data-notes="support"></div>

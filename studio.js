@@ -16,9 +16,20 @@ const features = [
   ["dual","dual","rotor"], ["thermal","thermal","sliders"],
   ["sensors","sensors","thermometer"], ["analysis","fanStats","wave"]
 ];
-const canBuy = typeof polarCheckout === "string" && /^https:\/\/buy\.polar\.sh\/polar_cl_[\w-]+$/.test(polarCheckout);
+const canDownload = typeof macDownload === "string" &&
+  macDownload === "https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9/Mac-Fan-Studio-1.9.dmg";
+const canBuy = canDownload && typeof polarCheckout === "string" && /^https:\/\/buy\.polar\.sh\/polar_cl_[\w-]+$/.test(polarCheckout);
 const one = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
+if (canDownload) {
+  one("#try-demo").hidden = true;
+  for (const link of all("[data-download]")) {
+    link.href = macDownload;
+    link.hidden = false;
+  }
+  one("#download-format").hidden = false;
+  one("#install").hidden = false;
+}
 let text;
 const picker = one("#language");
 for (const [code, text] of Object.entries(copy)) {
@@ -171,7 +182,7 @@ function compare() {
       icon(symbol) + "<span>" + text[key] + "<small>" + text.benefits[i] + "</small></span></span>" + free + pro + icon("chevron") + "</button>";
   }).join("");
   one("#price").textContent = text.notes.buy[0];
-  one("#price-note").textContent = canBuy ? text.paid : text.notes.preview;
+  one("#price-note").textContent = canBuy ? text.devices : text.notes.preview;
 }
 
 function actionButton(action,label) {
@@ -213,9 +224,7 @@ function historyDetails(pro,metric) {
 }
 
 function noteParagraphs(key) {
-  const lines = [...text.notes[key]];
-  if (canBuy && key === "buy") lines.push(text.download);
-  if (canBuy && key === "privacy") lines[1] = text.purchasePrivacy;
+  const lines = key === "buy" ? [...text.notes.buy, text.licenseNote] : text.notes[key];
   return lines.map(line => "<p>" + line + "</p>").join("");
 }
 
@@ -346,7 +355,7 @@ for (const modal of [detail,film]) {
 }
 
 function translate(code) {
-  text = copy[code];
+  text = canBuy ? copy[code] : {...copy[code], upgrade:copy[code].aboutPro};
   document.documentElement.lang = code;
   for (const element of all("[data-text]")) element.textContent = text[element.dataset.text];
   for (const element of all("[data-label]")) element.setAttribute("aria-label",text[element.dataset.label]);
@@ -363,6 +372,10 @@ picker.onchange = () => translate(picker.value);
 translate(preferredLanguage());
 
 function openGuideSection() {
+  if (location.hash === "#buy") {
+    details("buy");
+    return;
+  }
   const section = document.getElementById(location.hash.slice(1));
   if (section?.matches(".guide details")) section.open = true;
 }

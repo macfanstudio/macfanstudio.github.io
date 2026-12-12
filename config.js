@@ -1,3 +1,4 @@
-// Only a public Polar checkout link for this one-time product belongs here.
-// An empty or invalid value keeps the page in preview mode.
+// Enable the public 1.9 disk image first. Leave both fields empty for the demo.
+const macDownload = "";
+// Only the public checkout URL for Mac Fan Studio Pro belongs here.
 const polarCheckout = "";
