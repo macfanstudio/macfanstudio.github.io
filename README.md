@@ -4,7 +4,7 @@
 
 Explore temperature monitoring, fan profiles and performance history on Apple silicon Macs. The browser demo uses sample data. It never reads sensors or controls your Mac.
 
-Mac Fan Studio 1.9 requires an Apple silicon Mac running macOS 14 or later. Free tracks CPU and memory use, thermal pressure and the last hour of activity. Pro adds fan controls on [supported Macs](https://macfanstudio.github.io/#compatibility) and 30 days of history.
+Mac Fan Studio 1.9.1 requires an Apple silicon Mac running macOS 14 or later. Free tracks CPU and memory use, thermal pressure and the last hour of activity. On [supported Macs](https://macfanstudio.github.io/#compatibility), Free also shows fan RPM and a temperature summary for the CPU, GPU, battery and SSD. macOS controls the fans. Pro adds individual sensor details, 30 days of history and, on compatible Macs, fan control, custom profiles and fan analysis.
 
 Free and Pro use the same disk image. A one-time $14.99 Pro license covers up to three Macs. Polar emails the key for activation in Settings → License. See [privacy](https://macfanstudio.github.io/#privacy) for details on license verification.
 

@@ -17,7 +17,7 @@ const features = [
   ["sensors","sensors","thermometer"], ["analysis","fanStats","wave"]
 ];
 const canDownload = typeof macDownload === "string" &&
-  macDownload === "https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9/Mac-Fan-Studio-1.9.dmg";
+  macDownload === "https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9.1/Mac-Fan-Studio-1.9.1.dmg";
 const canBuy = canDownload && typeof polarCheckout === "string" && /^https:\/\/buy\.polar\.sh\/polar_cl_[\w-]+$/.test(polarCheckout);
 const one = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
@@ -141,7 +141,11 @@ function render() {
   // Each workload represents a fresh steady-state example starting on automatic.
   const hot = sensorReading(sensors[0]).current >= start;
   for (const fan of fans) {
-    const fast = fan.mode === 2 || (fan.mode === 1 && hot);
+    const fast = isPro && (fan.mode === 2 || (fan.mode === 1 && hot));
+    fan.row.querySelector(".select").hidden = !isPro;
+    const automatic = fan.row.querySelector(".automatic");
+    automatic.hidden = isPro;
+    automatic.textContent = text.states[0];
     fan.current = fast ? fan.max : fan.rpm + (heavy ? 580 : 0);
     fan.row.classList.toggle("fast",fast);
     fan.row.querySelector(".rpm").textContent = fan.current;
@@ -159,8 +163,10 @@ function render() {
   demo.classList.toggle("paused",paused);
   one("#sensors").innerHTML = sensors.map((sensor,i) => {
     const s = sensorReading(sensor);
-    return '<button class="sensor" data-sensor="' + i + '"><span>' + s.name + '</span>' +
-      chart("spark" + i,s.color,s.values) + '<strong>' + s.current + ' °C</strong>' + icon("chevron") + '</button>';
+    const reading = "<span>" + s.name + "</span>" + chart("spark" + i,s.color,s.values) +
+      "<strong>" + s.current + " °C</strong>";
+    return isPro ? '<button class="sensor" data-sensor="' + i + '">' + reading + icon("chevron") + '</button>' :
+      '<div class="sensor">' + reading + '</div>';
   }).join("");
   const metrics = [[text.usage,heavy ? "91%" : "38%"],[text.memory,heavy ? "74%" : "52%"],
     [text.pressure,heavy ? text.high : text.normal]];
@@ -258,7 +264,11 @@ function details(key) {
 
 function act(action,metric = 0) {
   if (["history","short","long"].includes(action)) {
-    historyDetails(action === "history" ? isPro : action === "long",metric);
+    if (action !== "history") {
+      isPro = action === "long";
+      render();
+    }
+    historyDetails(isPro,metric);
     return;
   }
   if (action === "motion") {
@@ -312,7 +322,7 @@ document.addEventListener("click",e => {
   menu(false);
   if (button?.dataset.dialog) details(button.dataset.dialog);
   if (button?.dataset.action) act(button.dataset.action,button.dataset.metric);
-  if (button?.dataset.sensor) sensorDetails(button.dataset.sensor);
+  if (isPro && button?.dataset.sensor) sensorDetails(button.dataset.sensor);
 });
 
 const captions = new Map();
@@ -372,10 +382,7 @@ picker.onchange = () => translate(picker.value);
 translate(preferredLanguage());
 
 function openGuideSection() {
-  if (location.hash === "#buy") {
-    details("buy");
-    return;
-  }
+  if (location.hash === "#buy") { details("buy"); return; }
   const section = document.getElementById(location.hash.slice(1));
   if (section?.matches(".guide details")) section.open = true;
 }

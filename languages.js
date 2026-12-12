@@ -33,9 +33,10 @@ const copy = {
         "Pro adds 30 days of history, detailed temperatures and, on supported Macs, fan controls and cooling profiles.",
         "Fan control was tested on the 14-inch M1 Pro (MacBookPro18,3). Check Compatibility for other models."
       ],
-      "preview": "Proposed price. Sales have not started yet.",
+      "preview": "Preview only. Purchases are currently unavailable.",
       "support": [
         "Apple silicon · macOS 14 or later",
+        "On supported Macs, Free shows fan RPM and a summary of CPU, GPU, battery and SSD temperatures.",
         "Fan control has been verified on the 14-inch M1 Pro (MacBookPro18,3).",
         "On the 2021 14-inch M1 Max and 16-inch M1 Pro/Max, controls are available only after the required sensors and both fans are verified. Physical tests are pending on these models.",
         "The M1 Air has no fans. The M1 mini and other Apple silicon models support monitoring of available readings only."
@@ -54,7 +55,7 @@ const copy = {
         "The app checks the license daily. Pro works offline for up to 30 days after the last successful check. Measurements stay on your Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "The app supports 10 languages. Monitoring requires no administrator access. For fan control, allow the signed fan service in macOS on first use.",
         "Full speed uses each fan’s own limit. Turbo stays locked because a safe speed above those limits has not been verified."
       ]
@@ -89,7 +90,7 @@ const copy = {
     "high": "Serious",
     "usage": "CPU usage",
     "sample": "Simulated readings",
-    "freeBody": "See CPU and memory use, thermal pressure and the last hour of activity. macOS controls the fans.",
+    "freeBody": "On supported Macs, Free shows fan RPM and a summary of CPU, GPU, battery and SSD temperatures. See CPU and memory use, thermal pressure and the last hour of activity. macOS controls the fans.",
     "proBody": "Set each fan independently, automate cooling by temperature and see individual sensor readings.",
     "freeHeading": "Monitor your Mac",
     "proHeading": "Take control of cooling",
@@ -117,7 +118,7 @@ const copy = {
     "videoName": "Mac Fan Studio in 24 seconds",
     "subtitles": "Captions",
     "cue1": "The cooling fan inside your Mac.",
-    "cue2": "Free shows CPU, memory and thermal pressure over the last hour.",
+    "cue2": "Free shows fan RPM, temperatures and an hour of system activity.",
     "cue3": "Pro lets you switch both fans from automatic to full speed.",
     "cue4": "See individual sensors and 30 days of usage history with Pro.",
     "cue5": "Mac Fan Studio for Apple silicon.",
@@ -127,11 +128,11 @@ const copy = {
     "pause": "Pause animation",
     "resume": "Resume animation",
     "benefits": [
-      "Watch CPU use, memory and thermal pressure together.",
+      "Track CPU use, memory and thermal pressure. See fan RPM and temperatures on supported Macs.",
       "See whether a spike lasted minutes or repeated over weeks.",
       "Run one fan at full speed and leave the other on automatic.",
       "Try Quiet, Balanced or Gaming and compare their temperature limits.",
-      "Explore CPU, GPU, battery and SSD readings separately.",
+      "Inspect the minimum, current and maximum values for each sensor.",
       "Compare target and actual RPM and see how fast each fan settles."
     ],
     "guide": "Guide & support",
@@ -176,9 +177,10 @@ const copy = {
         "Pro ile 30 günlük geçmişe, ayrıntılı sıcaklık verilerine ve desteklenen Mac’lerde fan denetimi ile soğutma profillerine erişebilirsiniz.",
         "Fan denetimi 14 inç M1 Pro’da (MacBookPro18,3) test edildi. Diğer modellerin durumunu Uyumluluk bölümünden inceleyin."
       ],
-      "preview": "Önerilen fiyattır. Satış henüz başlamadı.",
+      "preview": "Önizleme açık. Satış şu anda kapalı.",
       "support": [
         "Apple Silicon · macOS 14 veya üzeri",
+        "Free, desteklenen Mac’lerde fan devirlerini ve CPU, GPU, pil ve SSD sıcaklıklarının özetini gösterir.",
         "Fan denetimi 14 inç M1 Pro’da (MacBookPro18,3) doğrulandı.",
         "2021 model 14 inç M1 Max ve 16 inç M1 Pro/Max cihazlarda denetim yalnızca gerekli sensörler ve iki fan doğrulanırsa açılır. Bu modellerde fiziksel test bekleniyor.",
         "M1 Air fansızdır. M1 mini ve diğer Apple Silicon modellerinde yalnızca okunabilen veriler izlenebilir."
@@ -197,7 +199,7 @@ const copy = {
         "Uygulama lisansı her gün kontrol eder. Pro, son başarılı doğrulamadan sonra 30 güne kadar çevrimdışı çalışır. Ölçümler Mac’inizde kalır."
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "Uygulama 10 dili destekler. İzleme için yönetici izni gerekmez. Fan denetimi için macOS’te imzalı fan servisine bir kez izin verin.",
         "Tam hız her fanın kendi üst sınırını kullanır. Sınırın üzerinde güvenli bir hız doğrulanmadığı için Turbo kilitlidir."
       ]
@@ -232,7 +234,7 @@ const copy = {
     "high": "Yüksek",
     "usage": "CPU kullanımı",
     "sample": "Örnek veriler",
-    "freeBody": "CPU ve bellek kullanımını, ısıl baskıyı ve son bir saati izleyin. Fanları macOS yönetir.",
+    "freeBody": "Free, desteklenen Mac’lerde fan devirlerini ve CPU, GPU, pil ve SSD sıcaklıklarının özetini gösterir. CPU ve bellek kullanımını, ısıl baskıyı ve son bir saati izleyin. Fanları macOS yönetir.",
     "proBody": "Fanları ayrı ayrı ayarlayın, soğutmayı sıcaklığa göre otomatikleştirin ve her sensörün değerini görün.",
     "freeHeading": "Mac’inizi izleyin",
     "proHeading": "Soğutmayı yönetin",
@@ -260,7 +262,7 @@ const copy = {
     "videoName": "24 saniyede Mac Fan Studio",
     "subtitles": "Altyazılar",
     "cue1": "Mac’inizin içindeki soğutma fanı.",
-    "cue2": "Free ile CPU, bellek ve ısıl baskının son bir saatini izleyin.",
+    "cue2": "Free ile fan devirlerini, sıcaklıkları ve son bir saatin sistem etkinliğini görün.",
     "cue3": "Pro ile iki fanı otomatik moddan tam hıza geçirin.",
     "cue4": "Pro ile tek tek sensörleri ve 30 günlük kullanım geçmişini görün.",
     "cue5": "Apple Silicon için Mac Fan Studio.",
@@ -270,11 +272,11 @@ const copy = {
     "pause": "Animasyonu duraklat",
     "resume": "Animasyonu sürdür",
     "benefits": [
-      "CPU, bellek ve ısıl baskıyı birlikte izleyin.",
+      "CPU kullanımı, bellek ve ısıl baskıyı izleyin. Desteklenen Mac’lerde fan devirlerini ve sıcaklıkları da görün.",
       "Yük anlık mı arttı, yoksa haftalardır tekrarlanıyor mu?",
       "Bir fanı tam hızda çalıştırırken diğerini otomatikte bırakın.",
       "Sessiz, Dengeli ve Oyun profillerinin sıcaklık eşiklerini deneyin.",
-      "CPU, GPU, pil ve SSD sıcaklıklarını ayrı ayrı inceleyin.",
+      "Her sensörün en düşük, anlık ve en yüksek değerlerini inceleyin.",
       "Hedef ve anlık devirleri, fanların kararlı hıza ulaşma süresini karşılaştırın."
     ],
     "guide": "Rehber ve destek",
@@ -319,9 +321,10 @@ const copy = {
         "Pro bietet 30 Tage Verlauf, detaillierte Temperaturwerte und auf unterstützten Macs auch Lüftersteuerung und Kühlprofile.",
         "Die Lüftersteuerung wurde am 14″ MacBook Pro mit M1 Pro (MacBookPro18,3) getestet. Angaben zu weiteren Modellen findest du unter „Kompatibilität“."
       ],
-      "preview": "Vorläufiger Preis. Der Verkauf hat noch nicht begonnen.",
+      "preview": "Vorschau verfügbar. Der Kauf ist derzeit nicht möglich.",
       "support": [
         "Mac mit Apple Chip · macOS 14 oder neuer",
+        "Auf unterstützten Macs zeigt Free die Lüfterdrehzahlen und eine Temperaturübersicht für CPU, GPU, Batterie und SSD.",
         "Die Lüftersteuerung wurde am 14″ MacBook Pro mit M1 Pro (MacBookPro18,3) bestätigt.",
         "Bei den MacBook Pro Modellen von 2021 mit 14″ und M1 Max oder 16″ und M1 Pro/Max wird die Steuerung erst nach erfolgreicher Prüfung der benötigten Sensoren und beider Lüfter aktiviert. Tests an diesen Geräten stehen noch aus.",
         "Das MacBook Air mit M1 hat keine Lüfter. Beim Mac mini mit M1 und anderen Macs mit Apple Chip können nur die verfügbaren Messwerte überwacht werden."
@@ -340,7 +343,7 @@ const copy = {
         "Die App prüft die Lizenz täglich. Pro funktioniert nach der letzten erfolgreichen Prüfung bis zu 30 Tage offline. Messwerte bleiben auf deinem Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "Oberfläche in 10 Sprachen. Für die Überwachung brauchst du keine Administratorrechte. Für die Lüftersteuerung musst du den signierten Lüfterdienst einmalig in macOS erlauben.",
         "Bei voller Drehzahl läuft jeder Lüfter mit seinem eigenen Höchstwert. Turbo bleibt gesperrt, da keine sichere Drehzahl oberhalb dieser Grenzen bestätigt ist."
       ]
@@ -375,7 +378,7 @@ const copy = {
     "high": "Hoch",
     "usage": "CPU-Auslastung",
     "sample": "Simulierte Messwerte",
-    "freeBody": "Verfolge CPU- und Speichernutzung sowie die Wärmelast der letzten Stunde. macOS steuert die Lüfter.",
+    "freeBody": "Auf unterstützten Macs zeigt Free die Lüfterdrehzahlen und eine Temperaturübersicht für CPU, GPU, Batterie und SSD. Verfolge CPU- und Speichernutzung sowie die Wärmelast der letzten Stunde. macOS steuert die Lüfter.",
     "proBody": "Steuere jeden Lüfter einzeln, passe die Kühlung automatisch an die Temperatur an und lies einzelne Sensoren aus.",
     "freeHeading": "Deinen Mac im Blick",
     "proHeading": "Kühlung selbst steuern",
@@ -403,7 +406,7 @@ const copy = {
     "videoName": "Mac Fan Studio in 24 Sekunden",
     "subtitles": "Untertitel",
     "cue1": "Der Lüfter in deinem Mac.",
-    "cue2": "Free zeigt CPU, Speicher und Wärmelast der letzten Stunde.",
+    "cue2": "Free zeigt Drehzahlen, Temperaturen und die Systemaktivität der letzten Stunde.",
     "cue3": "Mit Pro schaltest du beide Lüfter von Automatik auf volle Drehzahl.",
     "cue4": "Pro zeigt einzelne Sensoren und 30 Tage Verlauf.",
     "cue5": "Mac Fan Studio für Macs mit Apple Chip.",
@@ -413,11 +416,11 @@ const copy = {
     "pause": "Animation pausieren",
     "resume": "Animation fortsetzen",
     "benefits": [
-      "CPU, Speicher und thermische Belastung auf einen Blick.",
+      "Verfolge CPU, Speicher und Wärmelast. Auf unterstützten Macs siehst du auch Lüfterdrehzahlen und Temperaturen.",
       "Erkenne kurze Spitzen und wiederkehrende Last über Wochen.",
       "Lass einen Lüfter auf voller Drehzahl laufen und den anderen auf Automatik.",
       "Teste die Temperaturschwellen der drei Kühlprofile.",
-      "Prüfe CPU, GPU, Batterie und SSD einzeln.",
+      "Prüfe für jeden Sensor den niedrigsten, aktuellen und höchsten Wert.",
       "Vergleiche Soll- und Ist-Drehzahl sowie die Einschwingzeit."
     ],
     "guide": "Anleitung und Support",
@@ -462,9 +465,10 @@ const copy = {
         "Pro ajoute 30 jours d’historique, des relevés de température détaillés et, sur les Mac compatibles, le contrôle des ventilateurs et des profils de refroidissement.",
         "La commande des ventilateurs a été testée sur le MacBook Pro 14 pouces avec puce M1 Pro (MacBookPro18,3). Pour les autres modèles, consultez « Compatibilité »."
       ],
-      "preview": "Prix indicatif. Les ventes n’ont pas encore commencé.",
+      "preview": "Aperçu disponible. Les achats sont momentanément suspendus.",
       "support": [
         "Mac avec puce Apple · macOS 14 ou version ultérieure",
+        "Sur les Mac compatibles, Free affiche la vitesse des ventilateurs et un aperçu des températures du CPU, du GPU, de la batterie et du SSD.",
         "La commande des ventilateurs a été vérifiée sur le MacBook Pro 14 pouces avec puce M1 Pro (MacBookPro18,3).",
         "Sur les MacBook Pro de 2021, 14 pouces avec puce M1 Max et 16 pouces avec puce M1 Pro ou M1 Max, les commandes ne sont disponibles qu’après vérification des capteurs requis et des deux ventilateurs. Ces modèles restent à tester sur matériel réel.",
         "Le MacBook Air M1 n’a pas de ventilateur. Sur le Mac mini M1 et les autres Mac avec puce Apple, seul le suivi des données disponibles est possible."
@@ -483,7 +487,7 @@ const copy = {
         "L’app vérifie la licence chaque jour. Pro fonctionne hors ligne jusqu’à 30 jours après la dernière vérification réussie. Les mesures restent sur votre Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "Interface en 10 langues. Le suivi ne nécessite aucun droit d’administration. Pour piloter les ventilateurs, autorisez une seule fois le service de ventilation signé dans macOS.",
         "À pleine vitesse, chaque ventilateur atteint sa propre limite. Turbo reste verrouillé, car aucune vitesse sûre au-delà de ces limites n’a été établie."
       ]
@@ -518,7 +522,7 @@ const copy = {
     "high": "Élevée",
     "usage": "Utilisation du CPU",
     "sample": "Mesures simulées",
-    "freeBody": "Suivez l’utilisation du CPU et de la mémoire ainsi que la charge thermique sur la dernière heure. macOS gère les ventilateurs.",
+    "freeBody": "Sur les Mac compatibles, Free affiche la vitesse des ventilateurs et un aperçu des températures du CPU, du GPU, de la batterie et du SSD. Suivez l’utilisation du CPU et de la mémoire ainsi que la charge thermique sur la dernière heure. macOS gère les ventilateurs.",
     "proBody": "Réglez chaque ventilateur, automatisez la ventilation selon la température et consultez les relevés de chaque capteur.",
     "freeHeading": "Surveillez votre Mac",
     "proHeading": "Pilotez la ventilation",
@@ -546,7 +550,7 @@ const copy = {
     "videoName": "Mac Fan Studio en 24 secondes",
     "subtitles": "Sous-titres",
     "cue1": "Le ventilateur de votre Mac.",
-    "cue2": "Free affiche CPU, mémoire et charge thermique sur la dernière heure.",
+    "cue2": "Free affiche les vitesses, les températures et l’activité de la dernière heure.",
     "cue3": "Avec Pro, les deux ventilateurs passent du mode auto à pleine vitesse.",
     "cue4": "Pro affiche chaque capteur et 30 jours d’historique.",
     "cue5": "Mac Fan Studio pour Mac avec puce Apple.",
@@ -556,11 +560,11 @@ const copy = {
     "pause": "Mettre l’animation en pause",
     "resume": "Reprendre l’animation",
     "benefits": [
-      "Suivez le processeur, la mémoire et la pression thermique.",
+      "Suivez le CPU, la mémoire et la charge thermique. Sur les Mac compatibles, voyez aussi la vitesse des ventilateurs et les températures.",
       "Distinguez un pic ponctuel d’une charge récurrente sur plusieurs semaines.",
       "Faites tourner un ventilateur à fond et laissez l’autre en automatique.",
       "Testez les seuils de température des trois profils.",
-      "Consultez séparément les températures du CPU, du GPU, de la batterie et du SSD.",
+      "Consultez les valeurs minimale, actuelle et maximale de chaque capteur.",
       "Comparez la vitesse cible, la vitesse réelle et le temps de stabilisation."
     ],
     "guide": "Guide et assistance",
@@ -605,9 +609,10 @@ const copy = {
         "Pro añade 30 días de historial, lecturas detalladas de temperatura y, en los Mac compatibles, control de los ventiladores y perfiles de refrigeración.",
         "El control de ventiladores se ha probado en el M1 Pro de 14 pulgadas (MacBookPro18,3). Para otros modelos, consulta Compatibilidad."
       ],
-      "preview": "Precio propuesto. Las ventas aún no han comenzado.",
+      "preview": "Vista previa disponible. Las compras están pausadas.",
       "support": [
         "Chip de Apple · macOS 14 o posterior",
+        "En los Mac compatibles, Free muestra las RPM de los ventiladores y un resumen de las temperaturas de la CPU, la GPU, la batería y el SSD.",
         "El control de ventiladores se ha verificado en el M1 Pro de 14 pulgadas (MacBookPro18,3).",
         "En los modelos de 2021 con M1 Max de 14 pulgadas y M1 Pro o Max de 16 pulgadas, el control solo se activa si se verifican los sensores necesarios y ambos ventiladores. Las pruebas físicas de estos modelos están pendientes.",
         "El MacBook Air con M1 no tiene ventiladores. El Mac mini con M1 y los demás modelos con chip de Apple solo permiten consultar los datos disponibles."
@@ -626,7 +631,7 @@ const copy = {
         "La app comprueba la licencia a diario. Pro funciona sin conexión hasta 30 días después de la última verificación correcta. Las mediciones se quedan en tu Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "Interfaz en 10 idiomas. La monitorización no requiere permisos de administrador. Para controlar los ventiladores, autoriza en macOS el servicio firmado de ventiladores la primera vez que lo uses.",
         "A velocidad máxima, cada ventilador funciona a su propio límite. Turbo sigue bloqueado porque no se ha verificado una velocidad segura por encima de esos límites."
       ]
@@ -661,7 +666,7 @@ const copy = {
     "high": "Alta",
     "usage": "Uso de CPU",
     "sample": "Datos simulados",
-    "freeBody": "Consulta el uso de CPU y memoria y la presión térmica de la última hora. macOS controla los ventiladores.",
+    "freeBody": "En los Mac compatibles, Free muestra las RPM de los ventiladores y un resumen de las temperaturas de la CPU, la GPU, la batería y el SSD. Consulta el uso de CPU y memoria y la presión térmica de la última hora. macOS controla los ventiladores.",
     "proBody": "Ajusta cada ventilador por separado, automatiza la refrigeración según la temperatura y consulta cada sensor.",
     "freeHeading": "Supervisa tu Mac",
     "proHeading": "Controla la refrigeración",
@@ -689,7 +694,7 @@ const copy = {
     "videoName": "Mac Fan Studio en 24 segundos",
     "subtitles": "Subtítulos",
     "cue1": "El ventilador de tu Mac.",
-    "cue2": "Free muestra CPU, memoria y presión térmica de la última hora.",
+    "cue2": "Free muestra las RPM, las temperaturas y la actividad de la última hora.",
     "cue3": "Con Pro, pasa ambos ventiladores del modo automático a la velocidad máxima.",
     "cue4": "Pro muestra cada sensor y 30 días de historial.",
     "cue5": "Mac Fan Studio para Mac con chip de Apple.",
@@ -699,11 +704,11 @@ const copy = {
     "pause": "Pausar animación",
     "resume": "Reanudar animación",
     "benefits": [
-      "Consulta el uso de CPU y memoria junto con la presión térmica.",
+      "Consulta la CPU, la memoria y la presión térmica. En los Mac compatibles, también las RPM y las temperaturas.",
       "Distingue un pico puntual de una carga que se repite durante semanas.",
       "Pon un ventilador al máximo y deja el otro en automático.",
       "Prueba los umbrales de temperatura de los tres perfiles.",
-      "Revisa la CPU, la GPU, la batería y el SSD por separado.",
+      "Consulta los valores mínimo, actual y máximo de cada sensor.",
       "Compara las RPM reales y previstas y el tiempo de estabilización."
     ],
     "guide": "Guía y soporte",
@@ -748,9 +753,10 @@ const copy = {
         "Pro aggiunge 30 giorni di cronologia, letture dettagliate delle temperature e, sui Mac compatibili, controllo delle ventole e profili di raffreddamento.",
         "Il controllo delle ventole è stato testato sul modello da 14 pollici con M1 Pro (MacBookPro18,3). Per gli altri modelli consulta Compatibilità."
       ],
-      "preview": "Prezzo proposto. Le vendite non sono ancora iniziate.",
+      "preview": "Anteprima disponibile. Acquisti al momento sospesi.",
       "support": [
         "Chip Apple · macOS 14 o versioni successive",
+        "Sui Mac compatibili, Free mostra i giri delle ventole e un riepilogo delle temperature di CPU, GPU, batteria e SSD.",
         "Il controllo delle ventole è stato verificato sul modello da 14 pollici con M1 Pro (MacBookPro18,3).",
         "Sui modelli del 2021 da 14 pollici con M1 Max e da 16 pollici con M1 Pro o Max, il controllo si attiva solo dopo la verifica dei sensori necessari e di entrambe le ventole. I test fisici su questi modelli sono ancora da eseguire.",
         "MacBook Air con M1 non ha ventole. Su Mac mini con M1 e sugli altri modelli con chip Apple è possibile solo monitorare i dati disponibili."
@@ -769,7 +775,7 @@ const copy = {
         "L’app verifica la licenza ogni giorno. Pro funziona offline per un massimo di 30 giorni dall’ultima verifica riuscita. Le misurazioni restano sul Mac."
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "Interfaccia in 10 lingue. Il monitoraggio non richiede privilegi di amministratore. Per controllare le ventole, al primo utilizzo autorizza in macOS il servizio ventole con firma digitale.",
         "Alla velocità massima ogni ventola funziona al proprio limite. Turbo rimane bloccato perché non è stata verificata una velocità sicura oltre questi limiti."
       ]
@@ -804,7 +810,7 @@ const copy = {
     "high": "Elevata",
     "usage": "Utilizzo CPU",
     "sample": "Dati simulati",
-    "freeBody": "Segui l’uso di CPU e memoria e la pressione termica dell’ultima ora. macOS gestisce le ventole.",
+    "freeBody": "Sui Mac compatibili, Free mostra i giri delle ventole e un riepilogo delle temperature di CPU, GPU, batteria e SSD. Segui l’uso di CPU e memoria e la pressione termica dell’ultima ora. macOS gestisce le ventole.",
     "proBody": "Regola le ventole singolarmente, automatizza il raffreddamento in base alla temperatura e consulta i dati di ogni sensore.",
     "freeHeading": "Monitora il tuo Mac",
     "proHeading": "Gestisci il raffreddamento",
@@ -832,7 +838,7 @@ const copy = {
     "videoName": "Mac Fan Studio in 24 secondi",
     "subtitles": "Sottotitoli",
     "cue1": "La ventola di raffreddamento del tuo Mac.",
-    "cue2": "Free mostra CPU, memoria e pressione termica dell’ultima ora.",
+    "cue2": "Free mostra i giri delle ventole, le temperature e l’attività dell’ultima ora.",
     "cue3": "Con Pro, le due ventole passano dalla modalità automatica alla massima velocità.",
     "cue4": "Pro mostra i singoli sensori e 30 giorni di cronologia.",
     "cue5": "Mac Fan Studio per Mac con chip Apple.",
@@ -842,11 +848,11 @@ const copy = {
     "pause": "Pausa animazione",
     "resume": "Riprendi animazione",
     "benefits": [
-      "Segui CPU, memoria e pressione termica insieme.",
+      "Controlla CPU, memoria e pressione termica. Sui Mac compatibili vedi anche i giri delle ventole e le temperature.",
       "Distingui un picco isolato da un carico che si ripete per settimane.",
       "Porta una ventola al massimo e lascia l’altra in automatico.",
       "Prova le soglie di temperatura dei tre profili.",
-      "Controlla separatamente CPU, GPU, batteria e SSD.",
+      "Esamina i valori minimo, attuale e massimo di ogni sensore.",
       "Confronta i giri effettivi e previsti e il tempo di stabilizzazione."
     ],
     "guide": "Guida e assistenza",
@@ -891,9 +897,10 @@ const copy = {
         "Pro では 30 日間の履歴と詳細な温度を確認できます。対応する Mac ではファン制御と冷却プロファイルも利用できます。",
         "ファン制御はM1 Pro搭載の14インチモデル（MacBookPro18,3）でテスト済みです。ほかのモデルについては「対応機種」をご覧ください。"
       ],
-      "preview": "予定価格です。販売はまだ開始していません。",
+      "preview": "プレビューのみご利用いただけます。現在は購入できません。",
       "support": [
         "Appleシリコン · macOS 14以降",
+        "対応する Mac では、Free でファンの回転数と CPU、GPU、バッテリー、SSD の温度の概要を確認できます。",
         "M1 Pro搭載の14インチモデル（MacBookPro18,3）でファン制御を確認済みです。",
         "2021年の14インチM1 Maxモデルおよび16インチM1 Pro/Maxモデルでは、必要なセンサーと両方のファンを確認できた場合に限り制御できます。これらのモデルでの実機テストは今後行う予定です。",
         "M1搭載のMacBook Airにはファンがありません。M1搭載のMac miniおよびその他のAppleシリコン搭載モデルでは、取得可能なデータの監視のみ利用できます。"
@@ -912,7 +919,7 @@ const copy = {
         "アプリはライセンスを毎日確認します。最後に確認に成功してから最大 30 日間はオフラインでも Pro を利用できます。測定値は Mac 内に保存されます。"
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "10言語に対応。監視には管理者権限は不要です。ファンを制御するには、初回使用時にmacOSで署名済みのファンサービスを許可してください。",
         "最高速では各ファンがそれぞれの上限で回転します。上限を超える安全な回転数は確認されていないため、Turboはロックされています。"
       ]
@@ -947,7 +954,7 @@ const copy = {
     "high": "高い",
     "usage": "CPU使用率",
     "sample": "シミュレーション値",
-    "freeBody": "直近1時間のCPU・メモリ使用率と熱負荷を確認できます。ファンの制御はmacOSが行います。",
+    "freeBody": "対応する Mac では、Free でファンの回転数と CPU、GPU、バッテリー、SSD の温度の概要を確認できます。 直近1時間のCPU・メモリ使用率と熱負荷を確認できます。ファンの制御はmacOSが行います。",
     "proBody": "ファンごとに回転数を設定し、温度に応じて冷却を自動調整。個々のセンサーの値も確認できます。",
     "freeHeading": "Macの状態を確認",
     "proHeading": "冷却をコントロール",
@@ -975,7 +982,7 @@ const copy = {
     "videoName": "24秒でわかるMac Fan Studio",
     "subtitles": "字幕",
     "cue1": "Macに内蔵された冷却ファンです。",
-    "cue2": "Freeでは直近1時間のCPU・メモリ使用率と熱負荷を確認できます。",
+    "cue2": "Free ではファンの回転数、温度、直近 1 時間の動作状況を確認できます。",
     "cue3": "Proなら2基のファンを自動から最高速に切り替えられます。",
     "cue4": "Proでは各センサーの値と30日分の使用履歴を確認できます。",
     "cue5": "Appleシリコン搭載MacのためのMac Fan Studio。",
@@ -985,11 +992,11 @@ const copy = {
     "pause": "アニメーションを一時停止",
     "resume": "アニメーションを再開",
     "benefits": [
-      "CPUとメモリの使用率、熱負荷をまとめて確認。",
+      "CPU、メモリ、熱負荷を確認。対応する Mac ではファンの回転数と温度も表示します。",
       "一時的なピークと数週間にわたる負荷の違いを確認。",
       "片方は最高速、もう片方は自動のままに設定。",
       "3つのプロファイルで温度のしきい値を比較。",
-      "CPU、GPU、バッテリー、SSDの温度を個別に表示。",
+      "各センサーの最小値、現在値、最大値を確認できます。",
       "目標と実際の回転数、安定するまでの時間を比較。"
     ],
     "guide": "ガイドとサポート",
@@ -1034,9 +1041,10 @@ const copy = {
         "Pro에서는 30일 기록과 자세한 온도 정보를 확인할 수 있습니다. 지원되는 Mac에서는 팬 제어와 냉각 프로파일도 사용할 수 있습니다.",
         "팬 제어는 14형 M1 Pro 모델(MacBookPro18,3)에서 테스트했습니다. 다른 모델은 ‘호환성’에서 확인하세요."
       ],
-      "preview": "예상 가격입니다. 아직 판매를 시작하지 않았습니다.",
+      "preview": "미리 보기만 가능합니다. 현재 구매할 수 없습니다.",
       "support": [
         "Apple Silicon · macOS 14 이상",
+        "지원되는 Mac에서는 Free로 팬 회전 속도와 CPU, GPU, 배터리, SSD의 온도 요약을 확인할 수 있습니다.",
         "14형 M1 Pro 모델(MacBookPro18,3)에서 팬 제어를 확인했습니다.",
         "2021년형 14형 M1 Max 및 16형 M1 Pro/Max 모델에서는 필수 센서와 팬 두 개가 모두 확인된 경우에만 제어할 수 있습니다. 이 모델들의 실기기 테스트는 아직 진행하지 않았습니다.",
         "M1 MacBook Air에는 팬이 없습니다. M1 Mac mini와 그 외 Apple Silicon 모델에서는 읽을 수 있는 데이터의 모니터링만 가능합니다."
@@ -1055,7 +1063,7 @@ const copy = {
         "앱은 매일 라이선스를 확인합니다. 마지막으로 확인에 성공한 후 최대 30일간 Pro를 오프라인으로 사용할 수 있습니다. 측정값은 Mac에만 저장됩니다."
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "10개 언어를 지원합니다. 모니터링에는 관리자 권한이 필요하지 않습니다. 팬을 제어하려면 처음 사용할 때 macOS에서 서명된 팬 서비스를 한 번 허용하세요.",
         "최대 속도에서는 팬이 각각의 상한으로 작동합니다. 상한을 넘는 속도의 안전성이 확인되지 않아 Turbo는 잠긴 상태로 유지됩니다."
       ]
@@ -1090,7 +1098,7 @@ const copy = {
     "high": "높음",
     "usage": "CPU 사용률",
     "sample": "시뮬레이션 수치",
-    "freeBody": "지난 1시간의 CPU 및 메모리 사용률과 열 부하를 확인하세요. 팬은 macOS가 제어합니다.",
+    "freeBody": "지원되는 Mac에서는 Free로 팬 회전 속도와 CPU, GPU, 배터리, SSD의 온도 요약을 확인할 수 있습니다. 지난 1시간의 CPU 및 메모리 사용률과 열 부하를 확인하세요. 팬은 macOS가 제어합니다.",
     "proBody": "팬별로 속도를 설정하고 온도에 따라 냉각을 자동으로 조절하세요. 각 센서의 측정값도 확인할 수 있습니다.",
     "freeHeading": "Mac 상태 확인",
     "proHeading": "냉각 직접 제어",
@@ -1118,7 +1126,7 @@ const copy = {
     "videoName": "24초로 보는 Mac Fan Studio",
     "subtitles": "자막",
     "cue1": "Mac 내부의 냉각 팬입니다.",
-    "cue2": "Free는 지난 1시간의 CPU와 메모리 사용률, 열 부하를 보여 줍니다.",
+    "cue2": "Free는 팬 속도, 온도, 지난 1시간의 시스템 활동을 보여 줍니다.",
     "cue3": "Pro에서는 두 팬을 자동 모드에서 최대 속도로 전환할 수 있습니다.",
     "cue4": "Pro에서 센서별 측정값과 30일간의 사용 기록을 확인하세요.",
     "cue5": "Apple Silicon 탑재 Mac을 위한 Mac Fan Studio.",
@@ -1128,11 +1136,11 @@ const copy = {
     "pause": "애니메이션 일시 정지",
     "resume": "애니메이션 재개",
     "benefits": [
-      "CPU와 메모리 사용량, 열 상태를 한눈에 확인하세요.",
+      "CPU, 메모리, 열 부하를 확인하세요. 지원되는 Mac에서는 팬 회전 속도와 온도도 표시됩니다.",
       "일시적인 부하와 몇 주간 반복되는 부하를 구분하세요.",
       "한쪽 팬은 최고 속도로, 다른 쪽은 자동으로 설정하세요.",
       "세 가지 프로필의 작동 온도를 비교하세요.",
-      "CPU, GPU, 배터리, SSD 온도를 각각 확인하세요.",
+      "각 센서의 최솟값, 현재 값, 최댓값을 확인하세요.",
       "목표 RPM과 실제 RPM, 속도가 안정될 때까지 걸린 시간을 비교하세요."
     ],
     "guide": "사용 가이드 및 지원",
@@ -1177,9 +1185,10 @@ const copy = {
         "Pro 提供 30 天的历史记录和详细的温度读数。支持的 Mac 还可使用风扇控制和散热配置。",
         "风扇控制已在 14 英寸 M1 Pro（MacBookPro18,3）上测试。其他机型的支持情况请查看“兼容性”。"
       ],
-      "preview": "此为建议价格，尚未开售。",
+      "preview": "目前仅提供预览，暂时无法购买。",
       "support": [
         "Apple 芯片 · macOS 14 或更高版本",
+        "在支持的 Mac 上，Free 显示风扇转速以及 CPU、GPU、电池和 SSD 的温度概览。",
         "已在 14 英寸 M1 Pro（MacBookPro18,3）上验证风扇控制。",
         "2021 年款 14 英寸 M1 Max 和 16 英寸 M1 Pro/Max 只有在所需传感器和两个风扇均通过验证后才会启用风扇控制。这些机型仍需实机测试。",
         "M1 Air 没有风扇。M1 mini 和其他搭载 Apple 芯片的机型仅支持监测可读取的数据。"
@@ -1198,7 +1207,7 @@ const copy = {
         "应用每天验证一次许可证。验证成功后，Pro 最多可以离线使用 30 天。测量数据保留在本机。"
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "界面支持 10 种语言。监测无需管理员权限。如需控制风扇，请在首次使用时允许已签名的风扇服务在 macOS 中运行。",
         "全速模式使用各风扇的转速上限。目前尚未验证超过上限的安全转速，Turbo 保持锁定。"
       ]
@@ -1233,7 +1242,7 @@ const copy = {
     "high": "严重",
     "usage": "CPU 使用率",
     "sample": "模拟数据",
-    "freeBody": "查看过去 1 小时的 CPU 和内存使用率及热压力。风扇由 macOS 控制。",
+    "freeBody": "在支持的 Mac 上，Free 显示风扇转速以及 CPU、GPU、电池和 SSD 的温度概览。 查看过去 1 小时的 CPU 和内存使用率及热压力。风扇由 macOS 控制。",
     "proBody": "分别设置每个风扇的转速，根据温度自动调节散热，并查看各传感器的读数。",
     "freeHeading": "监测 Mac 状态",
     "proHeading": "掌控散热",
@@ -1261,7 +1270,7 @@ const copy = {
     "videoName": "24 秒了解 Mac Fan Studio",
     "subtitles": "字幕",
     "cue1": "这是 Mac 内部的散热风扇。",
-    "cue2": "Free 显示过去 1 小时的 CPU 和内存使用率及热压力。",
+    "cue2": "Free 显示风扇转速、温度和过去 1 小时的系统活动。",
     "cue3": "Pro 可将两个风扇从自动模式切换到全速模式。",
     "cue4": "用 Pro 查看各传感器的读数和 30 天的使用历史。",
     "cue5": "Mac Fan Studio，专为搭载 Apple 芯片的 Mac 打造。",
@@ -1271,11 +1280,11 @@ const copy = {
     "pause": "暂停动画",
     "resume": "继续播放动画",
     "benefits": [
-      "同时查看 CPU、内存使用率和热压力。",
+      "查看 CPU、内存使用率和热压力。在支持的 Mac 上还可查看风扇转速和温度。",
       "分辨短时峰值和持续数周反复出现的高负载。",
       "让一个风扇全速运转，另一个保持自动调节。",
       "试用三种配置，比较不同的温度阈值。",
-      "分别查看 CPU、GPU、电池和 SSD 的温度。",
+      "查看每个传感器的最低值、当前值和最高值。",
       "对比目标转速与实际转速，查看转速稳定所需的时间。"
     ],
     "guide": "指南与支持",
@@ -1320,9 +1329,10 @@ const copy = {
         "Pro 提供 30 天的記錄與詳細的溫度讀數。在支援的 Mac 上還可使用風扇控制與散熱設定檔。",
         "風扇控制已在 14 英吋 M1 Pro（MacBookPro18,3）上測試。其他機型的支援情況請查看「相容性」。"
       ],
-      "preview": "此為建議價格，尚未開售。",
+      "preview": "目前僅提供預覽，暫時無法購買。",
       "support": [
         "Apple 晶片 · macOS 14 或更高版本",
+        "在支援的 Mac 上，Free 會顯示風扇轉速，以及 CPU、GPU、電池和 SSD 的溫度概覽。",
         "已在 14 英吋 M1 Pro（MacBookPro18,3）上驗證風扇控制。",
         "2021 年款 14 英吋 M1 Max 和 16 英吋 M1 Pro/Max 只有在所需感測器和兩個風扇均通過驗證後才會啟用風扇控制。這些機型仍需實機測試。",
         "M1 Air 沒有風扇。M1 mini 和其他搭載 Apple 晶片的機型僅支援監測可讀取的資料。"
@@ -1341,7 +1351,7 @@ const copy = {
         "App 每天驗證一次授權。驗證成功後，Pro 最多可離線使用 30 天。測量資料會保留在你的 Mac 上。"
       ],
       "release": [
-        "Mac Fan Studio 1.9 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
         "介面支援 10 種語言。監測無需管理者權限。如需控制風扇，請在首次使用時允許已簽署的風扇服務在 macOS 中執行。",
         "全速模式使用各風扇的轉速上限。目前尚未驗證超過上限的安全轉速，Turbo 保持鎖定。"
       ]
@@ -1376,7 +1386,7 @@ const copy = {
     "high": "嚴重",
     "usage": "CPU 使用率",
     "sample": "模擬資料",
-    "freeBody": "查看過去 1 小時的 CPU 和記憶體使用率及熱壓力。風扇由 macOS 控制。",
+    "freeBody": "在支援的 Mac 上，Free 會顯示風扇轉速，以及 CPU、GPU、電池和 SSD 的溫度概覽。 查看過去 1 小時的 CPU 和記憶體使用率及熱壓力。風扇由 macOS 控制。",
     "proBody": "個別設定風扇轉速，依溫度自動調節散熱，並查看各感測器的讀數。",
     "freeHeading": "監測 Mac 狀態",
     "proHeading": "掌控散熱",
@@ -1404,7 +1414,7 @@ const copy = {
     "videoName": "24 秒認識 Mac Fan Studio",
     "subtitles": "字幕",
     "cue1": "這是 Mac 內的散熱風扇。",
-    "cue2": "Free 顯示過去 1 小時的 CPU 和記憶體使用率及熱壓力。",
+    "cue2": "Free 顯示風扇轉速、溫度和過去 1 小時的系統活動。",
     "cue3": "Pro 可將兩個風扇從自動模式切換為全速模式。",
     "cue4": "用 Pro 查看各感測器的讀數和 30 天的使用歷史紀錄。",
     "cue5": "Mac Fan Studio，專為搭載 Apple 晶片的 Mac 打造。",
@@ -1414,11 +1424,11 @@ const copy = {
     "pause": "暫停動畫",
     "resume": "繼續播放動畫",
     "benefits": [
-      "同時查看 CPU、記憶體使用率和熱壓力。",
+      "查看 CPU、記憶體使用率和熱壓力。在支援的 Mac 上也能查看風扇轉速和溫度。",
       "分辨短暫尖峰和持續數週反覆出現的高負載。",
       "讓一個風扇全速運轉，另一個維持自動調節。",
       "試用三種設定檔，比較不同的溫度門檻。",
-      "分別查看 CPU、GPU、電池和 SSD 的溫度。",
+      "查看每個感測器的最低值、目前值和最高值。",
       "比較目標與實際轉速，查看轉速穩定所需的時間。"
     ],
     "guide": "指南與支援",

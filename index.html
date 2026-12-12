@@ -87,7 +87,7 @@
           <a class="pill" id="try-demo" href="#demo"><span data-text="tryDemo">Try the demo</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
           <button id="watch"><span class="play"><svg aria-hidden="true"><use href="#play"/></svg></span><span data-text="film">Watch video</span><time datetime="PT24S">0:24</time></button>
         </div>
-        <div class="system"><svg aria-hidden="true"><use href="#laptop"/></svg>macOS 14+ <span>·</span> Apple silicon <span id="download-format" hidden>· 1.9 (.dmg)</span></div>
+        <div class="system"><svg aria-hidden="true"><use href="#laptop"/></svg>macOS 14+ <span>·</span> Apple silicon <span id="download-format" hidden>· 1.9.1 (.dmg)</span></div>
       </div>
     </section>
     <section class="wrap window" id="demo" tabindex="-1" data-label="live">
@@ -105,17 +105,17 @@
           <button data-dialog="settings" data-label="settings"><svg aria-hidden="true"><use href="#gear"/></svg></button>
         </div>
       </div>
+      <div class="dashboard">
+        <section class="fans">
+          <h2 data-text="fans"></h2>
+          <div id="fans"></div>
+        </section>
+        <section class="sensors">
+          <h2 data-text="temperatures"></h2>
+          <div id="sensors"></div>
+        </section>
+      </div>
       <div id="pro-view">
-        <div class="dashboard">
-          <section class="fans">
-            <h2 data-text="fans"></h2>
-            <div id="fans"></div>
-          </section>
-          <section class="sensors">
-            <h2 data-text="temperatures"></h2>
-            <div id="sensors"></div>
-          </section>
-        </div>
         <div class="modes">
           <label class="profile">
             <span data-text="profiles"></span>
@@ -233,6 +233,7 @@
       <div class="reading">
         <span class="fan-name"></span>
         <div><strong class="rpm"></strong> RPM</div>
+        <span class="automatic" hidden></span>
         <div class="select"><select>
           <option data-text="auto"></option><option data-text="heat"></option><option data-text="full"></option>
         </select><svg class="down" aria-hidden="true"><use href="#chevron"/></svg></div>
