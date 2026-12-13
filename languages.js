@@ -2,6 +2,7 @@
 
 const copy = {
   "en": {
+    "pressKit": "Press kit",
     "support": "Compatibility",
     "analysis": "Fan analysis",
     "settings": "Preview settings",
@@ -152,6 +153,7 @@ const copy = {
     "transfer": "To move your license, deactivate Pro on your old Mac and use the same key on the new one."
   },
   "tr": {
+    "pressKit": "Basın kiti",
     "support": "Uyumluluk",
     "analysis": "Fan analizi",
     "settings": "Önizleme ayarları",
@@ -302,6 +304,7 @@ const copy = {
     "transfer": "Lisansı taşımak için eski Mac’inizde Pro’yu devre dışı bırakıp yeni Mac’inizde aynı anahtarı kullanın."
   },
   "de": {
+    "pressKit": "Pressekit",
     "support": "Kompatibilität",
     "analysis": "Lüfteranalyse",
     "settings": "Vorschau einstellen",
@@ -452,6 +455,7 @@ const copy = {
     "transfer": "Um deine Lizenz zu übertragen, deaktiviere Pro auf dem alten Mac und verwende denselben Schlüssel auf dem neuen."
   },
   "fr": {
+    "pressKit": "Dossier de presse",
     "support": "Compatibilité",
     "analysis": "Analyse des ventilateurs",
     "settings": "Réglages de l’aperçu",
@@ -602,6 +606,7 @@ const copy = {
     "transfer": "Pour transférer votre licence, désactivez Pro sur l’ancien Mac, puis utilisez la même clé sur le nouveau."
   },
   "es": {
+    "pressKit": "Kit de prensa",
     "support": "Compatibilidad",
     "analysis": "Análisis de ventiladores",
     "settings": "Ajustes de la vista previa",
@@ -752,6 +757,7 @@ const copy = {
     "transfer": "Para transferir tu licencia, desactiva Pro en el Mac anterior y usa la misma clave en el nuevo."
   },
   "it": {
+    "pressKit": "Cartella stampa",
     "support": "Compatibilità",
     "analysis": "Analisi ventole",
     "settings": "Impostazioni anteprima",
@@ -902,6 +908,7 @@ const copy = {
     "transfer": "Per trasferire la licenza, disattiva Pro sul vecchio Mac e usa la stessa chiave sul nuovo."
   },
   "ja": {
+    "pressKit": "プレスキット",
     "support": "対応機種",
     "analysis": "ファン分析",
     "settings": "プレビュー設定",
@@ -1052,6 +1059,7 @@ const copy = {
     "transfer": "ライセンスを移行するには、以前の Mac で Pro を無効にしてから、新しい Mac で同じキーを使います。"
   },
   "ko": {
+    "pressKit": "프레스 키트",
     "support": "호환성",
     "analysis": "팬 분석",
     "settings": "미리보기 설정",
@@ -1202,6 +1210,7 @@ const copy = {
     "transfer": "라이선스를 이전하려면 기존 Mac에서 Pro를 비활성화한 후 새 Mac에서 같은 키를 사용하세요."
   },
   "zh-Hans": {
+    "pressKit": "媒体资料包",
     "support": "兼容性",
     "analysis": "风扇分析",
     "settings": "预览设置",
@@ -1352,6 +1361,7 @@ const copy = {
     "transfer": "如需转移许可证，请先在旧 Mac 上停用 Pro，再到新 Mac 上使用同一密钥。"
   },
   "zh-Hant": {
+    "pressKit": "媒體資料包",
     "support": "相容性",
     "analysis": "風扇分析",
     "settings": "預覽設定",
