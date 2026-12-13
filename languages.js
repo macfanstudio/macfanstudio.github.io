@@ -51,7 +51,7 @@ const copy = {
         "Use the buttons below to change both fans together, or use the menu in each row. Balanced switches to full speed once the CPU or GPU reaches 85 °C for three readings. macOS takes over after both stay at or below 75 °C for 15 readings."
       ],
       "privacy": [
-        "This demo does not read your sensors. The page uses no tracking cookies or analytics. Your language choice lasts only until the page closes.",
+        "This demo cannot read your sensors. Cloudflare Web Analytics measures page views, page speed and clicks on download and checkout links without tracking cookies. Your language choice lasts until you close the page.",
         "Polar handles payment. To activate and verify Pro, the app sends Polar your license key, activation ID and a random installation ID. Your email address, Mac serial number and sensor readings are never sent by the app.",
         "The app checks the license daily. Pro works offline for up to 30 days after the last successful check. Measurements stay on your Mac.",
         "Unless you turn off update checks in Settings, the app checks GitHub for updates at launch and daily, sharing your IP address and the app and Sparkle versions without sending your license key or measurements."
@@ -202,7 +202,7 @@ const copy = {
         "Alttaki düğmelerle iki fanı birlikte veya satırlardaki menülerle ayrı ayrı ayarlayın. Dengeli profilde üç ölçüm boyunca 85 °C’ye ulaşan CPU veya GPU, tam hızı başlatır. İkisi de 15 ölçüm boyunca 75 °C veya altında kalınca denetim macOS’e döner."
       ],
       "privacy": [
-        "Önizleme cihazınızın sensörlerini okumaz. Sayfada izleme çerezi veya analiz kodu yoktur. Dil seçiminiz yalnızca sayfa açıkken saklanır.",
+        "Bu demo sensörlerinizi okuyamaz. Cloudflare Web Analytics, izleme çerezi kullanmadan sayfa görüntülemelerini, yükleme hızını ve indirme ile ödeme bağlantılarına yapılan tıklamaları ölçer. Dil seçiminiz sayfa kapanana kadar geçerlidir.",
         "Ödemeyi Polar işler. Uygulama, Pro’yu etkinleştirmek ve doğrulamak için lisans anahtarını, etkinleştirme kimliğini ve rastgele oluşturulan kurulum kimliğini Polar’a gönderir. E-posta adresinizi, Mac’inizin seri numarasını ve sensör verilerini göndermez.",
         "Uygulama lisansı her gün kontrol eder. Pro, son başarılı doğrulamadan sonra 30 güne kadar çevrimdışı çalışır. Ölçümler Mac’inizde kalır.",
         "Ayarlar’dan güncelleme denetimini kapatmadığınız sürece uygulama açılışta ve her gün GitHub üzerinden güncellemeleri kontrol ederken IP adresinizi, uygulama ve Sparkle sürümlerinizi GitHub ile paylaşır, lisans anahtarınızı veya ölçümlerinizi göndermez."
@@ -353,7 +353,7 @@ const copy = {
         "Mit den Tasten unten steuerst du beide Lüfter gemeinsam. Über das Menü in jeder Zeile stellst du sie einzeln ein. Im Profil „Ausgewogen“ laufen beide Lüfter mit voller Drehzahl, sobald CPU oder GPU dreimal in Folge 85 °C erreichen. Bleiben beide 15 Messungen lang bei höchstens 75 °C, übernimmt macOS."
       ],
       "privacy": [
-        "Die Vorschau liest keine Sensordaten aus. Die Seite verwendet weder Tracking-Cookies noch Analysesoftware. Deine Sprachwahl gilt nur, solange die Seite geöffnet ist.",
+        "Die Demo liest keine Sensordaten aus. Cloudflare Web Analytics misst Seitenaufrufe, Ladezeiten und Klicks auf Download- und Zahlungslinks ohne Tracking-Cookies. Deine Sprachwahl gilt, bis du die Seite schließt.",
         "Polar wickelt die Zahlung ab. Zur Aktivierung und Prüfung von Pro sendet die App deinen Lizenzschlüssel, die Aktivierungs-ID und eine zufällige Installations-ID an Polar. Deine E-Mail-Adresse, die Seriennummer deines Mac und Sensordaten übermittelt die App nicht.",
         "Die App prüft die Lizenz täglich. Pro funktioniert nach der letzten erfolgreichen Prüfung bis zu 30 Tage offline. Messwerte bleiben auf deinem Mac.",
         "Wenn du die Suche nach Updates in den Einstellungen nicht deaktivierst, prüft die App beim Start und täglich auf GitHub, ob Updates vorliegen, und übermittelt dabei deine IP-Adresse sowie die App- und Sparkle-Version, ohne deinen Lizenzschlüssel oder Messwerte zu senden."
@@ -504,7 +504,7 @@ const copy = {
         "Utilisez les boutons du bas pour régler les deux ventilateurs ensemble ou le menu de chaque ligne pour les régler séparément. Le profil Équilibré passe à pleine vitesse si le CPU ou le GPU atteint 85 °C pendant trois relevés consécutifs. macOS reprend la main si les deux températures restent à 75 °C ou moins pendant 15 relevés."
       ],
       "privacy": [
-        "L’aperçu ne lit pas vos capteurs. La page n’utilise ni cookies de suivi ni outils d’analyse. Votre choix de langue est conservé jusqu’à la fermeture de la page.",
+        "Cette démo ne lit pas vos capteurs. Cloudflare Web Analytics mesure les pages vues, les temps de chargement et les clics sur les liens de téléchargement et de paiement sans cookies de suivi. Votre choix de langue reste en mémoire jusqu’à la fermeture de la page.",
         "Polar traite le paiement. Pour activer et vérifier Pro, l’app envoie à Polar votre clé de licence, l’identifiant d’activation et un identifiant d’installation aléatoire. L’app ne transmet ni votre adresse e-mail, ni le numéro de série de votre Mac, ni les relevés des capteurs.",
         "L’app vérifie la licence chaque jour. Pro fonctionne hors ligne jusqu’à 30 jours après la dernière vérification réussie. Les mesures restent sur votre Mac.",
         "Sauf si vous désactivez la recherche de mises à jour dans Réglages, l’app vérifie les mises à jour sur GitHub au lancement et chaque jour, en communiquant votre adresse IP et les versions de l’app et de Sparkle sans transmettre votre clé de licence ni vos mesures."
@@ -655,7 +655,7 @@ const copy = {
         "Usa los botones de abajo para ajustar ambos ventiladores a la vez o el menú de cada fila para hacerlo por separado. El perfil Equilibrado activa la velocidad máxima cuando la CPU o la GPU alcanza los 85 °C durante tres lecturas. macOS retoma el control cuando ambas temperaturas se mantienen a 75 °C o menos durante 15 lecturas."
       ],
       "privacy": [
-        "Esta demostración no lee los sensores del Mac. La página no utiliza cookies de seguimiento ni herramientas de análisis. El idioma elegido se conserva hasta que cierres la página.",
+        "Esta demo no lee los sensores del Mac. Cloudflare Web Analytics mide las vistas de página, los tiempos de carga y los clics en los enlaces de descarga y pago sin cookies de seguimiento. El idioma elegido se conserva hasta que cierres la página.",
         "Polar procesa el pago. Para activar y verificar Pro, la app envía a Polar tu clave de licencia, el identificador de activación y un identificador de instalación aleatorio. La app no envía tu dirección de correo, el número de serie del Mac ni las lecturas de los sensores.",
         "La app comprueba la licencia a diario. Pro funciona sin conexión hasta 30 días después de la última verificación correcta. Las mediciones se quedan en tu Mac.",
         "Si no desactivas la búsqueda de actualizaciones en Ajustes, la app busca actualizaciones en GitHub al iniciarse y cada día, compartiendo tu dirección IP y las versiones de la app y de Sparkle sin enviar tu clave de licencia ni tus mediciones."
@@ -806,7 +806,7 @@ const copy = {
         "Usa i pulsanti in basso per regolare insieme le due ventole o il menu di ogni riga per regolarle separatamente. Il profilo Bilanciato attiva la velocità massima quando la CPU o la GPU raggiunge 85 °C per tre letture. macOS riprende il controllo quando entrambe le temperature rimangono pari o inferiori a 75 °C per 15 letture."
       ],
       "privacy": [
-        "Questa demo non legge i sensori del Mac. La pagina non usa cookie di tracciamento né strumenti di analisi. La lingua scelta viene mantenuta finché non chiudi la pagina.",
+        "Questa demo non legge i sensori del Mac. Cloudflare Web Analytics misura le visualizzazioni delle pagine, i tempi di caricamento e i clic sui link di download e pagamento senza cookie di tracciamento. La lingua scelta viene mantenuta finché non chiudi la pagina.",
         "Polar gestisce il pagamento. Per attivare e verificare Pro, l’app invia a Polar la chiave di licenza, l’ID di attivazione e un ID di installazione casuale. L’app non invia l’indirizzo email, il numero di serie del Mac né le letture dei sensori.",
         "L’app verifica la licenza ogni giorno. Pro funziona offline per un massimo di 30 giorni dall’ultima verifica riuscita. Le misurazioni restano sul Mac.",
         "Se non disattivi la ricerca degli aggiornamenti in Impostazioni, l’app cerca aggiornamenti su GitHub all’avvio e ogni giorno, comunicando il tuo indirizzo IP e le versioni dell’app e di Sparkle senza inviare la chiave di licenza o le misurazioni."
@@ -957,7 +957,7 @@ const copy = {
         "下のボタンで両方のファンを一括設定できます。各行のメニューから個別に設定することもできます。「バランス」ではCPUまたはGPUが3回連続で85 °Cに達すると最高速に切り替わり、両方が15回連続で75 °C以下になると制御をmacOSに戻します。"
       ],
       "privacy": [
-        "このプレビューがデバイスのセンサーを読み取ることはありません。トラッキング用Cookieやアクセス解析コードは使用していません。言語設定はページを閉じるまで有効です。",
+        "このデモはセンサーの値を読み取りません。Cloudflare Web Analytics は追跡用 Cookie を使わずに、ページの閲覧数、読み込み時間、ダウンロードと決済のリンクのクリック数を計測します。言語設定はページを閉じるまで有効です。",
         "決済は Polar が処理します。アプリは Pro の有効化と確認のために、ライセンスキー、有効化 ID、ランダムに生成したインストール ID を Polar に送信します。メールアドレス、Mac のシリアル番号、センサーの測定値は送信しません。",
         "アプリはライセンスを毎日確認します。最後に確認に成功してから最大 30 日間はオフラインでも Pro を利用できます。測定値は Mac 内に保存されます。",
         "「設定」でアップデートの確認をオフにしない限り、アプリは起動時と毎日 GitHub でアップデートを確認し、IP アドレスとアプリおよび Sparkle のバージョンを GitHub に伝えますが、ライセンスキーや測定値は送信しません。"
@@ -1108,7 +1108,7 @@ const copy = {
         "아래 버튼으로 두 팬을 함께 조절하거나 각 행의 메뉴에서 개별적으로 조절하세요. 균형 프로파일에서는 CPU 또는 GPU 온도가 연속 3회 85 °C에 도달하면 최대 속도로 전환됩니다. 두 온도가 모두 연속 15회 75 °C 이하면 macOS가 다시 제어합니다."
       ],
       "privacy": [
-        "이 미리보기는 기기의 센서를 읽지 않습니다. 페이지에 추적 쿠키나 분석 코드가 없습니다. 선택한 언어는 페이지를 닫을 때까지만 유지됩니다.",
+        "이 데모는 기기의 센서를 읽지 않습니다. Cloudflare Web Analytics는 추적 쿠키 없이 페이지 조회 수, 로딩 시간, 다운로드 및 결제 링크 클릭 수를 측정합니다. 언어 설정은 페이지를 닫을 때까지만 유지됩니다.",
         "결제는 Polar에서 처리합니다. 앱은 Pro 활성화 및 확인을 위해 라이선스 키, 활성화 ID, 무작위로 생성한 설치 ID를 Polar에 전송합니다. 이메일 주소, Mac 일련번호, 센서 측정값은 전송하지 않습니다.",
         "앱은 매일 라이선스를 확인합니다. 마지막으로 확인에 성공한 후 최대 30일간 Pro를 오프라인으로 사용할 수 있습니다. 측정값은 Mac에만 저장됩니다.",
         "설정에서 업데이트 확인을 끄지 않으면 앱이 시작될 때와 매일 GitHub에서 업데이트를 확인하며, 이때 IP 주소와 앱 및 Sparkle 버전 정보를 GitHub에 공유하고 라이선스 키나 측정값은 전송하지 않습니다."
@@ -1259,7 +1259,7 @@ const copy = {
         "使用下方的按钮同时调节两个风扇，或通过每行的菜单分别调节。均衡模式下，CPU 或 GPU 温度连续 3 次达到 85 °C 时进入全速模式。两者温度连续 15 次不高于 75 °C 时，macOS 恢复控制。"
       ],
       "privacy": [
-        "此预览不会读取传感器数据。页面不使用跟踪 Cookie 或分析代码。语言选择仅在页面打开期间有效。",
+        "此演示不会读取设备的传感器数据。Cloudflare Web Analytics 无需使用跟踪 Cookie 即可统计页面浏览量、加载时间以及下载和付款链接的点击次数。语言选择仅在页面打开期间有效。",
         "Polar 负责处理付款。应用会向 Polar 发送许可证密钥、激活 ID 和随机生成的安装 ID，用于激活和验证 Pro。应用不会发送电子邮件地址、Mac 序列号或传感器读数。",
         "应用每天验证一次许可证。验证成功后，Pro 最多可以离线使用 30 天。测量数据保留在本机。",
         "除非在“设置”中关闭更新检查，否则应用会在启动时和每天通过 GitHub 检查更新，向 GitHub 提供你的 IP 地址、应用版本和 Sparkle 版本，不会发送许可证密钥或测量数据。"
@@ -1410,7 +1410,7 @@ const copy = {
         "使用下方的按鈕同時調節兩個風扇，或透過每列的選單分別調節。均衡模式下，CPU 或 GPU 溫度連續 3 次達到 85 °C 時進入全速模式。兩者溫度連續 15 次不高於 75 °C 時，macOS 恢復控制。"
       ],
       "privacy": [
-        "此預覽不會讀取感測器資料。頁面不使用追蹤 Cookie 或分析程式碼。語言選擇僅在頁面開啟期間有效。",
+        "此示範不會讀取裝置的感測器資料。Cloudflare Web Analytics 不使用追蹤 Cookie 即可統計網頁瀏覽次數、載入時間，以及下載與付款連結的點擊次數。語言選擇僅在頁面開啟期間有效。",
         "付款由 Polar 處理。App 會將授權金鑰、啟用 ID 和隨機產生的安裝 ID 傳送給 Polar，以啟用和驗證 Pro。App 不會傳送電子郵件地址、Mac 序號或感測器讀數。",
         "App 每天驗證一次授權。驗證成功後，Pro 最多可離線使用 30 天。測量資料會保留在你的 Mac 上。",
         "除非在「設定」中關閉更新檢查，否則 App 會在啟動時和每天透過 GitHub 檢查更新，向 GitHub 提供你的 IP 位址、App 版本和 Sparkle 版本，不會傳送授權金鑰或測量資料。"

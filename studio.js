@@ -19,12 +19,16 @@ const features = [
 const canDownload = typeof macDownload === "string" &&
   macDownload === "https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9.1/Mac-Fan-Studio-1.9.1.dmg";
 const canBuy = canDownload && typeof polarCheckout === "string" && /^https:\/\/buy\.polar\.sh\/polar_cl_[\w-]+$/.test(polarCheckout);
+// A cached page may predate site.js. Keep the normal homepage usable if that file is absent.
+const siteReady = typeof studioLink === "function";
+const directLink = siteReady ? studioLink : url =>
+  location.origin === "https://macfanstudio.github.io" && !location.search ? url : "#sandbox";
 const one = selector => document.querySelector(selector);
 const all = selector => document.querySelectorAll(selector);
 if (canDownload) {
   one("#try-demo").hidden = true;
   for (const link of all("[data-download]")) {
-    link.href = macDownload;
+    link.href = directLink(macDownload);
     link.hidden = false;
   }
   one("#download-format").hidden = false;
@@ -240,8 +244,8 @@ function details(key) {
     show(text.buy + " Pro",notes + (canBuy ? "" : "<p>" + text.notes.preview + "</p>" + actionButton("pro",text.preview)),false);
     if (canBuy) {
       const link = one("#checkout");
-      link.href = polarCheckout;
-      link.textContent = text.checkout;
+      link.href = directLink(polarCheckout);
+      link.textContent = (link.hash === "#sandbox" ? "Sandbox · " : "") + text.checkout;
       link.hidden = false;
     }
   } else if (key === "analysis") {
