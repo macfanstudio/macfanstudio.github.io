@@ -1,12 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
-  <channel>
-    <title>Mac Fan Studio</title>
-    <link>https://macfanstudio.github.io/</link>
-    <description>Mac Fan Studio updates</description>
-  </channel>
+    <channel>
+        <title>Mac Fan Studio</title>
+        <item>
+            <title>1.9.1</title>
+            <pubDate>Sun, 13 Dec 2026 12:39:13 +0300</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9.1/Mac-Fan-Studio-1.9.1.dmg" length="4576325" type="application/octet-stream" sparkle:edSignature="4Waro0UXjSsMRLXuUSlaWmck7OiCe8D74bLawNyYn8C6vU1G9g0E3xWa8QhoZFH94iCD6KSLu3XxXgQ87hLZDA=="></enclosure>
+        </item>
+    </channel>
 </rss><!-- sparkle-signatures:
-edSignature: pJSTbjpob5DYMdydJ+RpiJsFBOUu8ZvrpNqRx47klYGVOBbfTPfcnenxMC9sj1oG974Siu3kejST057kQUPNBg==
-length: 547
+edSignature: IiNFMu6PZCWn8ii1z804T6AmKMmtP8g5BBnahOkXbENGEsBSH2IndFv5xprYeT75Cv1QFbR2kw6K3w5O+Uf+Bw==
+length: 1151
 -->
