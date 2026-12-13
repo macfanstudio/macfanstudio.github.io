@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#02050b">
+  <meta name="referrer" content="no-referrer">
+  <title>How to test Mac fan speed for one minute | Mac Fan Studio</title>
+  <meta name="description" content="Compare Automatic and Full speed on supported MacBook Pro models. Run a one-minute RPM test in Mac Fan Studio Pro and see how to return to macOS control.">
+  <link rel="canonical" href="https://macfanstudio.github.io/mac-fan-test.html">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="guide.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to test Mac fan speed for one minute">
+  <meta property="og:description" content="Compare Automatic and Full speed on supported MacBook Pro models. Run a one-minute RPM test in Mac Fan Studio Pro and see how to return to macOS control.">
+  <meta property="og:url" content="https://macfanstudio.github.io/mac-fan-test.html">
+  <meta property="og:image" content="https://macfanstudio.github.io/media/share.jpg">
+  <meta property="og:image:alt" content="Mac Fan Studio cooling fan">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://macfanstudio.github.io/mac-fan-test.html#questions",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I run this test in Free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Free lets you observe available fan speeds under macOS control. The timed test requires Pro and a supported Mac with two verified fans."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the one-minute test unlock Turbo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The test uses the maximum target reported for each fan. Speeds beyond those targets remain locked in Mac Fan Studio 1.9.1."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the test measure dust buildup?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It measures rotational speed. A change from an earlier run can have several causes, and RPM alone cannot establish airflow, dust level or remaining fan life."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+  <a href="#article" class="skip">Skip to guide</a>
+  <header>
+    <a href="./" class="brand"><img src="icon.png" width="46" height="46" alt="">Mac Fan Studio</a>
+    <nav aria-label="Main"><a href="./#guide">Support</a><a href="./#demo" class="pill">Try the demo</a></nav>
+  </header>
+  <main id="article">
+    <div class="intro">
+      <div class="eyebrow"><a href="./#guide">Guides</a><span aria-hidden="true">/</span>Fan control</div>
+      <h1>How to test Mac fan speed for one minute</h1>
+      <p>For a timed check in Mac Fan Studio Pro, start from <strong>Automatic</strong> and open <strong>Turbo → Full speed analysis</strong>. The test runs each fan at its own normal maximum for up to 60 seconds. Turbo stays locked.</p>
+    </div>
+    <div class="columns">
+      <nav aria-label="On this page" class="index">
+        <h2>On this page</h2>
+          <a href="#before">Check compatibility</a>
+          <a href="#test">Run the timed test</a>
+          <a href="#results">Read the results</a>
+        <a href="#questions">Common questions</a>
+        <a href="./#compatibility" class="check">Check compatibility <span aria-hidden="true">↗</span></a>
+      </nav>
+      <article aria-label="How to test Mac fan speed for one minute">
+        <section id="before">
+          <h2>Check compatibility</h2>
+<p>Fan control has been tested on the 14-inch M1 Pro MacBook Pro (MacBookPro18,3). On the 2021 14-inch M1 Max and 16-inch M1 Pro and M1 Max, control depends on the app verifying both fans, their limits and the required sensors. Physical testing on those models is pending. Other models are monitoring only in 1.9.1.</p>
+<p>Open the app from Applications. Return any other fan utility to automatic control and quit it. For first use, choose <strong>Settings → Enable fan service</strong> and follow the macOS prompt. If the app reports standby or cannot verify control, leave fan management to macOS.</p>
+        </section>
+        <section id="test">
+          <h2>Run the timed test</h2>
+<ol>
+<li><strong>Check the current mode.</strong> In Automatic, macOS manages both fans. If a Mac Fan Studio session is active, use <strong>Return to automatic</strong> first.</li>
+<li><strong>Open Turbo.</strong> Under <strong>Full speed analysis</strong>, choose <strong>Test full speed for 1 min</strong>, then <strong>Start test</strong>. You can end it early with <strong>Stop test</strong>.</li>
+<li><strong>Verify the handoff.</strong> After the timed run ends, check that the main window shows <strong>Automatic · macOS</strong>. Closing the window alone leaves an active session running.</li>
+</ol>
+<aside><strong>Want the one-minute limit?</strong> Use the test button inside Turbo. The separate <strong>Full speed</strong> button starts a session with no timer. To stop that session, choose <strong>Return to automatic</strong>.</aside>
+        </section>
+        <section id="results">
+          <h2>Read the results</h2>
+<p>Each fan has its own <strong>Limit</strong>. Compare each row with that fan’s limit, especially when the two fans have different maximum RPM values.</p>
+<dl>
+<dt>Average</dt><dd>Mean RPM over the last 30 consecutive valid full-speed samples.</dd>
+<dt>Peak</dt><dd>The highest single reading in that sample window.</dd>
+<dt>Best 10 s</dt><dd>The highest ten-second average in that window. Use it to distinguish sustained speed from a brief peak.</dd>
+</dl>
+<p>A short spike above the target does not establish a supported higher setting. If you are investigating a noise, see <a href="https://support.apple.com/en-us/101576">Apple’s advice on fan noise</a>.</p>
+        </section>
+        <section id="questions">
+          <h2>Common questions</h2>
+          <details><summary>Can I run this test in Free?</summary><p>Free lets you observe available fan speeds under macOS control. The timed test requires Pro and a supported Mac with two verified fans.</p></details>
+          <details><summary>Does the one-minute test unlock Turbo?</summary><p>No. The test uses the maximum target reported for each fan. Speeds beyond those targets remain locked in Mac Fan Studio 1.9.1.</p></details>
+          <details><summary>Can the test measure dust buildup?</summary><p>No. It measures rotational speed. A change from an earlier run can have several causes, and RPM alone cannot establish airflow, dust level or remaining fan life.</p></details>
+        </section>
+        <section class="demo">
+          <h2>Try it in your browser</h2>
+          <p>Switch between Free and Pro using simulated readings. The demo leaves your Mac’s settings unchanged.</p>
+          <a href="./#demo" class="pill">Try the demo <span aria-hidden="true">→</span></a><a href="./#editions">Compare editions</a>
+        </section>
+      </article>
+    </div>
+    <nav aria-label="Related guides" class="related">
+      <h2>More guides</h2>
+        <a href="mac-fan-speed-temperature.html"><span>Check Mac fan speed and CPU temperature</span> <span aria-hidden="true">→</span></a>
+        <a href="mac-thermal-profiles.html"><span>Understand Mac thermal profiles</span> <span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer><a href="./">Mac Fan Studio</a><a href="./#privacy">Privacy</a><a href="mailto:macfanstudio@tikistudios.io">Contact support</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>

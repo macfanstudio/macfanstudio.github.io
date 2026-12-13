@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#02050c">
-  <meta name="description" content="Monitor temperatures, try fan profiles and compare performance on your Apple silicon Mac with Mac Fan Studio.">
-  <title>Mac Fan Studio</title>
+  <meta name="description" content="Monitor fan speed and temperatures for free on supported Apple silicon Macs. Try the interactive demo to explore Pro cooling profiles and fan controls.">
+  <title data-text="pageTitle">Mac Fan Studio | Fan Control &amp; Temperature Monitoring for Mac</title>
   <link rel="canonical" href="https://macfanstudio.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Mac Fan Studio">
-  <meta property="og:description" content="Try the interactive demo and learn about temperature monitoring, cooling profiles and fan control on Apple silicon.">
+  <meta property="og:title" content="Mac Fan Studio | Fan Control &amp; Temperature Monitoring for Mac">
+  <meta property="og:description" content="Monitor fan speed and temperatures for free on supported Apple silicon Macs. Try the interactive demo to explore Pro cooling profiles and fan controls.">
   <meta property="og:url" content="https://macfanstudio.github.io/">
   <meta property="og:image" content="https://macfanstudio.github.io/media/share.jpg">
   <meta property="og:image:alt" content="Mac Fan Studio cooling fan">
@@ -18,6 +18,50 @@
   <link rel="icon" href="icon.png">
   <link rel="preload" as="image" href="media/airflow.webp">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Mac Fan Studio",
+    "url": "https://macfanstudio.github.io/",
+    "image": "https://macfanstudio.github.io/media/share.jpg",
+    "description": "Monitor fan speed and temperatures for free on supported Apple silicon Macs. Try the interactive demo to explore Pro cooling profiles and fan controls.",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "macOS 14 or later",
+    "processorRequirements": "Apple silicon",
+    "softwareVersion": "1.9.1",
+    "downloadUrl": "https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9.1/Mac-Fan-Studio-1.9.1.dmg",
+    "inLanguage": [
+      "en",
+      "tr",
+      "de",
+      "fr",
+      "es",
+      "it",
+      "ja",
+      "ko",
+      "zh-Hans",
+      "zh-Hant"
+    ],
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Mac Fan Studio Free",
+        "price": "0.00",
+        "priceCurrency": "USD",
+        "url": "https://macfanstudio.github.io/#install"
+      },
+      {
+        "@type": "Offer",
+        "name": "Mac Fan Studio Pro",
+        "description": "One-time license for up to three Macs.",
+        "price": "14.99",
+        "priceCurrency": "USD",
+        "url": "https://macfanstudio.github.io/#editions"
+      }
+    ]
+  }
+  </script>
   <script src="config.js" defer></script>
   <script src="languages.js" defer></script>
   <script src="studio.js" defer></script>
@@ -198,6 +242,12 @@
       <details id="analysis">
         <summary data-text="analysis">Fan analysis</summary>
         <div data-notes="analysis"></div>
+      </details>
+      <details id="resources">
+        <summary data-text="resources">Mac cooling guides in English</summary>
+        <div><a class="text-link" href="mac-fan-speed-temperature.html" hreflang="en"><span data-text="readingGuide">Check fan speed and CPU temperature</span><svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
+        <div><a class="text-link" href="mac-fan-test.html" hreflang="en"><span data-text="testGuide">Run a one-minute fan test</span><svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
+        <div><a class="text-link" href="mac-thermal-profiles.html" hreflang="en"><span data-text="profileGuide">Choose a cooling profile and understand thermal pressure</span><svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
       </details>
       <details id="privacy">
         <summary data-text="privacy">Privacy</summary>

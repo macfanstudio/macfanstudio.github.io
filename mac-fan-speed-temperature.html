@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#02050b">
+  <meta name="referrer" content="no-referrer">
+  <title>How to check fan speed and CPU temperature on Apple silicon | Mac Fan Studio</title>
+  <meta name="description" content="Read live RPM, CPU and GPU temperatures in Mac Fan Studio Free. Learn why readings vary by Mac and what Current and Target mean.">
+  <link rel="canonical" href="https://macfanstudio.github.io/mac-fan-speed-temperature.html">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="guide.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to check fan speed and CPU temperature on Apple silicon">
+  <meta property="og:description" content="Read live RPM, CPU and GPU temperatures in Mac Fan Studio Free. Learn why readings vary by Mac and what Current and Target mean.">
+  <meta property="og:url" content="https://macfanstudio.github.io/mac-fan-speed-temperature.html">
+  <meta property="og:image" content="https://macfanstudio.github.io/media/share.jpg">
+  <meta property="og:image:alt" content="Mac Fan Studio cooling fan">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://macfanstudio.github.io/mac-fan-speed-temperature.html#questions",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do I need Pro to see fan RPM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Free shows RPM and a temperature summary where the hardware provides them. Monitoring requires no administrator approval."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I see fan speed in the menu bar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. In Settings, select the highest fan speed for the menu bar. Open the main window to see each fan separately."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the CPU temperature an average?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The main CPU reading is the highest value in the available CPU group. The GPU row uses the same rule for its own group."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+  <a href="#article" class="skip">Skip to guide</a>
+  <header>
+    <a href="./" class="brand"><img src="icon.png" width="46" height="46" alt="">Mac Fan Studio</a>
+    <nav aria-label="Main"><a href="./#guide">Support</a><a href="./#demo" class="pill">Try the demo</a></nav>
+  </header>
+  <main id="article">
+    <div class="intro">
+      <div class="eyebrow"><a href="./#guide">Guides</a><span aria-hidden="true">/</span>Monitoring</div>
+      <h1>How to check fan speed and CPU temperature on Apple silicon</h1>
+      <p>Open Mac Fan Studio Free. On supported Macs, the <strong>Fans</strong> table shows each fan’s speed in revolutions per minute (RPM). <strong>Temperatures</strong> shows the hottest available CPU and GPU readings in °C.</p>
+    </div>
+    <div class="columns">
+      <nav aria-label="On this page" class="index">
+        <h2>On this page</h2>
+          <a href="#read">Read the dashboard</a>
+          <a href="#example">Follow one export</a>
+          <a href="#model">Check your model</a>
+        <a href="#questions">Common questions</a>
+        <a href="./#compatibility" class="check">Check compatibility <span aria-hidden="true">↗</span></a>
+      </nav>
+      <article aria-label="How to check fan speed and CPU temperature on Apple silicon">
+        <section id="read">
+          <h2>Read the dashboard</h2>
+<ol>
+<li><strong>Find the current speed.</strong> In each fan row, read <strong>Current</strong>. The smaller <strong>Target</strong> below the fan name is the requested speed. For example, a target of 3,200 RPM and a current speed of 3,050 RPM tell you the fan is running 150 RPM below that target at this instant.</li>
+<li><strong>Look across at Temperatures.</strong> The CPU and GPU rows each show the highest reading in their group. The small graphs fill in as the app collects up to 60 recent samples. The SSD reading refreshes separately, every 30 seconds when available.</li>
+<li><strong>Check what else changed.</strong> Open <strong>Performance</strong> to see CPU use, memory use and thermal pressure over the last hour. Look for changes that line up with the start and end of a job.</li>
+</ol>
+        </section>
+        <section id="example">
+          <h2>Follow one export</h2>
+<p>Start with the app open before a video export. Watch the temperature graph as the export begins, then watch the fan speed as it finishes. Compare both readings during the same part of the next export.</p>
+<p>The room and the work your Mac is doing can both affect fan speed. Apple explains how those factors interact in its <a href="https://support.apple.com/en-us/101576">guide to fan noise</a>.</p>
+        </section>
+        <section id="model">
+          <h2>Check your model</h2>
+<p>Mac Fan Studio 1.9.1 requires Apple silicon and macOS 14 or later. Available readings depend on the hardware. The M1 MacBook Air has no fan to report. The M1 Mac mini can show one fan and available temperatures.</p>
+<p>A dash means a reading is unavailable. If you’re looking for individual channels, Pro adds <strong>Temperatures → All sensors</strong> (<kbd>⌘T</kbd>). Some channels share a physical sensor, and a component label marked ≈ is an estimate.</p>
+        </section>
+        <section id="questions">
+          <h2>Common questions</h2>
+          <details><summary>Do I need Pro to see fan RPM?</summary><p>No. Free shows RPM and a temperature summary where the hardware provides them. Monitoring requires no administrator approval.</p></details>
+          <details><summary>Can I see fan speed in the menu bar?</summary><p>Yes. In Settings, select the highest fan speed for the menu bar. Open the main window to see each fan separately.</p></details>
+          <details><summary>Is the CPU temperature an average?</summary><p>No. The main CPU reading is the highest value in the available CPU group. The GPU row uses the same rule for its own group.</p></details>
+        </section>
+        <section class="demo">
+          <h2>Try it in your browser</h2>
+          <p>Switch between Free and Pro using simulated readings. The demo leaves your Mac’s settings unchanged.</p>
+          <a href="./#demo" class="pill">Try the demo <span aria-hidden="true">→</span></a><a href="./#editions">Compare editions</a>
+        </section>
+      </article>
+    </div>
+    <nav aria-label="Related guides" class="related">
+      <h2>More guides</h2>
+        <a href="mac-fan-test.html"><span>Test Mac fan speed</span> <span aria-hidden="true">→</span></a>
+        <a href="mac-thermal-profiles.html"><span>Understand Mac thermal profiles</span> <span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer><a href="./">Mac Fan Studio</a><a href="./#privacy">Privacy</a><a href="mailto:macfanstudio@tikistudios.io">Contact support</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>

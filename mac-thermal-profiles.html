@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#02050b">
+  <meta name="referrer" content="no-referrer">
+  <title>How to choose a Mac cooling profile and read thermal pressure | Mac Fan Studio</title>
+  <meta name="description" content="Compare Quiet, Balanced and Gaming in Mac Fan Studio Pro. Learn how CPU and GPU thresholds trigger full speed and how to interpret macOS thermal pressure.">
+  <link rel="canonical" href="https://macfanstudio.github.io/mac-thermal-profiles.html">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="guide.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="How to choose a Mac cooling profile and read thermal pressure">
+  <meta property="og:description" content="Compare Quiet, Balanced and Gaming in Mac Fan Studio Pro. Learn how CPU and GPU thresholds trigger full speed and how to interpret macOS thermal pressure.">
+  <meta property="og:url" content="https://macfanstudio.github.io/mac-thermal-profiles.html">
+  <meta property="og:image" content="https://macfanstudio.github.io/media/share.jpg">
+  <meta property="og:image:alt" content="Mac Fan Studio cooling fan">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://macfanstudio.github.io/mac-thermal-profiles.html#questions",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Quiet cap the speed selected by macOS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Quiet changes when Mac Fan Studio requests full speed. It leaves the fan speeds chosen by macOS alone while waiting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use temperature profiles on every Apple silicon Mac?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Pro fan control is verified on the 14-inch M1 Pro MacBook Pro. The 2021 14-inch M1 Max and 16-inch M1 Pro or Max require additional checks in the app. Other models are monitoring only."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a temperature profile resume when I reopen the app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Start temperature control again if you want a new session. Reopening Mac Fan Studio alone does not start fan control."
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body id="top">
+  <a href="#article" class="skip">Skip to guide</a>
+  <header>
+    <a href="./" class="brand"><img src="icon.png" width="46" height="46" alt="">Mac Fan Studio</a>
+    <nav aria-label="Main"><a href="./#guide">Support</a><a href="./#demo" class="pill">Try the demo</a></nav>
+  </header>
+  <main id="article">
+    <div class="intro">
+      <div class="eyebrow"><a href="./#guide">Guides</a><span aria-hidden="true">/</span>Cooling profiles</div>
+      <h1>How to choose a Mac cooling profile and read thermal pressure</h1>
+      <p>Use <strong>Automatic</strong> to leave fan control with macOS. On supported Macs, a Pro temperature profile can request full speed when the CPU or GPU heats up and hand control back as the Mac cools.</p>
+    </div>
+    <div class="columns">
+      <nav aria-label="On this page" class="index">
+        <h2>On this page</h2>
+          <a href="#pressure">Read thermal pressure</a>
+          <a href="#presets">Compare the presets</a>
+          <a href="#balanced">Follow a Balanced session</a>
+        <a href="#questions">Common questions</a>
+        <a href="./#compatibility" class="check">Check compatibility <span aria-hidden="true">↗</span></a>
+      </nav>
+      <article aria-label="How to choose a Mac cooling profile and read thermal pressure">
+        <section id="pressure">
+          <h2>Read thermal pressure</h2>
+<p>The temperature next to CPU is a sensor reading in degrees. <strong>Thermal pressure</strong> describes the whole Mac. The two can move differently during a short burst of work.</p>
+<p>Mac Fan Studio shows the <a href="https://developer.apple.com/documentation/foundation/processinfo/thermalstate-swift.enum">thermal state reported by macOS</a> as <strong>Normal</strong>, <strong>Fair</strong>, <strong>Serious</strong> or <strong>Critical</strong>. Fair means the state is elevated. At Critical, heat is already affecting performance.</p>
+<p>Open <strong>Performance</strong> to see how pressure changed alongside CPU and memory use. The history graph shows the highest pressure recorded in each interval. Free includes the last hour, and Pro extends the view to 30 days.</p>
+        </section>
+        <section id="presets">
+          <h2>Compare the presets</h2>
+<p>Choose <strong>Temperature</strong> in the main window. Select a preset to review its thresholds, then choose <strong>Start temperature control</strong>. These settings control when the app switches modes. They do not indicate the hardware’s safety limits.</p>
+<table>
+<caption>Default temperature thresholds in °C</caption>
+<thead><tr><th scope="col">Profile</th><th scope="col">Full speed</th><th scope="col">Back to macOS</th></tr></thead>
+<tbody><tr><th scope="row">Quiet</th><td>90 °C</td><td>80 °C</td></tr><tr><th scope="row">Balanced</th><td>85 °C</td><td>75 °C</td></tr><tr><th scope="row">Gaming</th><td>75 °C</td><td>65 °C</td></tr></tbody>
+</table>
+<p><strong>Quiet</strong> waits the longest before requesting full speed. macOS can still raise fan speed on its own. <strong>Gaming</strong> requests full speed earlier. <strong>Balanced</strong> sits between the two.</p>
+        </section>
+        <section id="balanced">
+          <h2>Follow a Balanced session</h2>
+<p>With Smart pre-cooling off, imagine a video export takes the GPU to 85 °C while the CPU stays cooler. Three consecutive readings at or above the upper threshold trigger full speed. The app samples once per second.</p>
+<p>After the export, the GPU drops to 74 °C and the CPU stays at 78 °C. The profile waits. Both must stay at or below 75 °C for 15 readings before macOS takes over. The gap between thresholds helps avoid rapid switching.</p>
+<p>Serious or Critical thermal pressure, or a battery reading of 43 °C or more, can trigger immediate full speed. Optional <strong>Smart pre-cooling</strong> can also start it early during a rapid rise.</p>
+<aside><strong>End the session with Return to automatic.</strong> When a profile hands control back after cooling, it keeps watching for the next rise until you stop it.</aside>
+        </section>
+        <section id="questions">
+          <h2>Common questions</h2>
+          <details><summary>Does Quiet cap the speed selected by macOS?</summary><p>No. Quiet changes when Mac Fan Studio requests full speed. It leaves the fan speeds chosen by macOS alone while waiting.</p></details>
+          <details><summary>Can I use temperature profiles on every Apple silicon Mac?</summary><p>No. Pro fan control is verified on the 14-inch M1 Pro MacBook Pro. The 2021 14-inch M1 Max and 16-inch M1 Pro or Max require additional checks in the app. Other models are monitoring only.</p></details>
+          <details><summary>Does a temperature profile resume when I reopen the app?</summary><p>No. Start temperature control again if you want a new session. Reopening Mac Fan Studio alone does not start fan control.</p></details>
+        </section>
+        <section class="demo">
+          <h2>Try it in your browser</h2>
+          <p>Switch between Free and Pro using simulated readings. The demo leaves your Mac’s settings unchanged.</p>
+          <a href="./#demo" class="pill">Try the demo <span aria-hidden="true">→</span></a><a href="./#editions">Compare editions</a>
+        </section>
+      </article>
+    </div>
+    <nav aria-label="Related guides" class="related">
+      <h2>More guides</h2>
+        <a href="mac-fan-speed-temperature.html"><span>Check Mac fan speed and CPU temperature</span> <span aria-hidden="true">→</span></a>
+        <a href="mac-fan-test.html"><span>Test Mac fan speed</span> <span aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer><a href="./">Mac Fan Studio</a><a href="./#privacy">Privacy</a><a href="mailto:macfanstudio@tikistudios.io">Contact support</a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
