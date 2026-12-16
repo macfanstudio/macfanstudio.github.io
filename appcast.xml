@@ -4,16 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Mac Fan Studio</title>
         <item>
-            <title>1.9.1</title>
-            <pubDate>Sun, 13 Dec 2026 12:39:13 +0300</pubDate>
-            <sparkle:version>14</sparkle:version>
-            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <title>1.9.2</title>
+            <pubDate>Wed, 16 Dec 2026 14:43:18 +0300</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9.1/Mac-Fan-Studio-1.9.1.dmg" length="4576325" type="application/octet-stream" sparkle:edSignature="4Waro0UXjSsMRLXuUSlaWmck7OiCe8D74bLawNyYn8C6vU1G9g0E3xWa8QhoZFH94iCD6KSLu3XxXgQ87hLZDA=="></enclosure>
+            <description><![CDATA[<p><strong>Mac Fan Studio Pro</strong> now reconnects to its built-in fan service more reliably. Automatic cooling responds to high CPU or GPU temperatures. In <strong>Profiles → Edit custom profiles…</strong>, set a fixed speed or a temperature-based RPM range for each fan.</p>
+<p>After updating, open the app from Applications. If prompted, choose <strong>Settings → Enable fan service</strong> and allow it in macOS.</p>
+<hr>
+<p lang="tr"><strong>Mac Fan Studio Pro</strong>’da fan servisine bağlantı sorunu giderildi. CPU veya GPU ısındığında otomatik soğutma devreye girer. <strong>Profiller → Özel profilleri düzenle…</strong> bölümünde her fan için sabit hız veya sıcaklığa bağlı devir aralığı seçebilirsiniz.</p>
+<p lang="tr">Güncellemeden sonra uygulamayı Uygulamalar klasöründen açın. İzin istenirse <strong>Ayarlar → Fan servisini etkinleştir</strong> seçeneğini kullanıp macOS’te onay verin.</p>
+]]></description>
+            <enclosure url="https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9.2/Mac-Fan-Studio-1.9.2.dmg" length="4641558" type="application/octet-stream" sparkle:edSignature="+Gc8lmn5oTQYoo8QQrQq5AcVoMHS9cgqeWokiwv02iGkcBZQqtTa7AwVJicWkZLVqb/3tnjSXgphsvZzEh4KBQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: IiNFMu6PZCWn8ii1z804T6AmKMmtP8g5BBnahOkXbENGEsBSH2IndFv5xprYeT75Cv1QFbR2kw6K3w5O+Uf+Bw==
-length: 1151
+edSignature: lWcqD4B+yugGfl5iFGQQ8ciyfxh7AByIasME0whRxH263bYGZbGj4euHUFqt4FX0Ki/jazwWemWhh+Tjdm3iCQ==
+length: 2163
 -->

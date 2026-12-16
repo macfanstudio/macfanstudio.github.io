@@ -45,7 +45,7 @@
       "name": "Does a temperature profile resume when I reopen the app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Start temperature control again if you want a new session. Reopening Mac Fan Studio alone does not start fan control."
+        "text": "Automatic cooling resumes after launch or wake if it is enabled in Settings and the fan service is approved. Timed custom profiles do not restart automatically."
       }
     }
   ]
@@ -70,6 +70,7 @@
           <a href="#pressure">Read thermal pressure</a>
           <a href="#presets">Compare the presets</a>
           <a href="#balanced">Follow a Balanced session</a>
+          <a href="#ranges">Set per-fan RPM ranges</a>
         <a href="#questions">Common questions</a>
         <a href="./#compatibility" class="check">Check compatibility <span aria-hidden="true">↗</span></a>
       </nav>
@@ -82,7 +83,8 @@
         </section>
         <section id="presets">
           <h2>Compare the presets</h2>
-<p>Choose <strong>Temperature</strong> in the main window. Select a preset to review its thresholds, then choose <strong>Start temperature control</strong>. These settings control when the app switches modes. They do not indicate the hardware’s safety limits.</p>
+<p>On a supported Mac with Pro, open the app from Applications and choose <strong>Settings → Enable fan service</strong> if prompted. <strong>Cool automatically while the app is open</strong> is on by default. The app starts with the Balanced thresholds.</p>
+<p>Choose the thermometer button in the main window, select a preset or adjust the two temperatures, then choose <strong>Apply</strong> or <strong>Start temperature control</strong>. The thresholds set when the app switches modes.</p>
 <table>
 <caption>Default temperature thresholds in °C</caption>
 <thead><tr><th scope="col">Profile</th><th scope="col">Full speed</th><th scope="col">Back to macOS</th></tr></thead>
@@ -94,14 +96,20 @@
           <h2>Follow a Balanced session</h2>
 <p>With Smart pre-cooling off, imagine a video export takes the GPU to 85 °C while the CPU stays cooler. Three consecutive readings at or above the upper threshold trigger full speed. The app samples once per second.</p>
 <p>After the export, the GPU drops to 74 °C and the CPU stays at 78 °C. The profile waits. Both must stay at or below 75 °C for 15 readings before macOS takes over. The gap between thresholds helps avoid rapid switching.</p>
-<p>Serious or Critical thermal pressure, or a battery reading of 43 °C or more, can trigger immediate full speed. Optional <strong>Smart pre-cooling</strong> can also start it early during a rapid rise.</p>
-<aside><strong>End the session with Return to automatic.</strong> When a profile hands control back after cooling, it keeps watching for the next rise until you stop it.</aside>
+<p>A CPU or GPU reading of 95 °C triggers full speed immediately. Serious or Critical thermal pressure and battery readings of 43 °C or more can also trigger it. Optional <strong>Smart pre-cooling</strong> can also start it early during a rapid rise.</p>
+<aside>After cooling, the app keeps watching for the next rise. To stop monitoring for full-speed triggers and leave both fans with macOS, choose <strong>Profiles → Automatic · macOS</strong>.</aside>
+        </section>
+        <section id="ranges">
+          <h2>Set per-fan RPM ranges</h2>
+<p>Open <strong>Profiles → Edit custom profiles…</strong>. For each fan, choose <strong>Automatic</strong> to leave it with macOS, <strong>Fixed</strong> to set a single RPM, or <strong>Sensor</strong> to set a temperature range and two RPM limits.</p>
+<p>For example, with a range of 2,000 to 4,400 RPM over 50 to 80 °C, the target at 65 °C is 3,200 RPM. Each fan uses its own hardware limits. Choose a duration, then <strong>Apply</strong> to start both settings together.</p>
+<p>With automatic cooling enabled, both fans can temporarily run at full speed in high heat. The profile resumes after cooling if time remains.</p>
         </section>
         <section id="questions">
           <h2>Common questions</h2>
           <details><summary>Does Quiet cap the speed selected by macOS?</summary><p>No. Quiet changes when Mac Fan Studio requests full speed. It leaves the fan speeds chosen by macOS alone while waiting.</p></details>
           <details><summary>Can I use temperature profiles on every Apple silicon Mac?</summary><p>No. Pro fan control is verified on the 14-inch M1 Pro MacBook Pro. The 2021 14-inch M1 Max and 16-inch M1 Pro or Max require additional checks in the app. Other models are monitoring only.</p></details>
-          <details><summary>Does a temperature profile resume when I reopen the app?</summary><p>No. Start temperature control again if you want a new session. Reopening Mac Fan Studio alone does not start fan control.</p></details>
+          <details><summary>Does a temperature profile resume when I reopen the app?</summary><p>Automatic cooling resumes after launch or wake if it is enabled in Settings and the fan service is approved. Timed custom profiles do not restart automatically.</p></details>
         </section>
         <section class="demo">
           <h2>Try it in your browser</h2>

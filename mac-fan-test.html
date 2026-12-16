@@ -37,7 +37,7 @@
       "name": "Does the one-minute test unlock Turbo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The test uses the maximum target reported for each fan. Speeds beyond those targets remain locked in Mac Fan Studio 1.9.1."
+        "text": "No. The test uses the maximum target reported for each fan. Speeds beyond those targets remain locked in Mac Fan Studio 1.9.2."
       }
     },
     {
@@ -76,15 +76,15 @@
       <article aria-label="How to test Mac fan speed for one minute">
         <section id="before">
           <h2>Check compatibility</h2>
-<p>Fan control has been tested on the 14-inch M1 Pro MacBook Pro (MacBookPro18,3). On the 2021 14-inch M1 Max and 16-inch M1 Pro and M1 Max, control depends on the app verifying both fans, their limits and the required sensors. Physical testing on those models is pending. Other models are monitoring only in 1.9.1.</p>
-<p>Open the app from Applications. Return any other fan utility to automatic control and quit it. For first use, choose <strong>Settings → Enable fan service</strong> and follow the macOS prompt. If the app reports standby or cannot verify control, leave fan management to macOS.</p>
+<p>Fan control has been tested on the 14-inch M1 Pro MacBook Pro (MacBookPro18,3). On the 2021 14-inch M1 Max and 16-inch M1 Pro and M1 Max, control depends on the app verifying both fans, their limits and the required sensors. Physical testing on those models is pending. Other models are monitoring only in 1.9.2.</p>
+<p>Open the app from Applications. Return any other fan utility to automatic control and quit it. If prompted on first use or after updating, choose <strong>Settings → Enable fan service</strong> and follow the macOS prompt. If the app reports standby or cannot verify control, leave fan management to macOS.</p>
         </section>
         <section id="test">
           <h2>Run the timed test</h2>
 <ol>
-<li><strong>Check the current mode.</strong> In Automatic, macOS manages both fans. If a Mac Fan Studio session is active, use <strong>Return to automatic</strong> first.</li>
+<li><strong>Check the current mode.</strong> In Automatic, macOS manages both fans. Choose <strong>Profiles → Automatic · macOS</strong> to stop active profiles and turn off automatic cooling for the test.</li>
 <li><strong>Open Turbo.</strong> Under <strong>Full speed analysis</strong>, choose <strong>Test full speed for 1 min</strong>, then <strong>Start test</strong>. You can end it early with <strong>Stop test</strong>.</li>
-<li><strong>Verify the handoff.</strong> After the timed run ends, check that the main window shows <strong>Automatic · macOS</strong>. Closing the window alone leaves an active session running.</li>
+<li><strong>Verify the handoff.</strong> After the timed run ends, check that the main window shows <strong>Automatic · macOS</strong>. If you normally use automatic cooling, turn it back on in Settings after the test.</li>
 </ol>
 <aside><strong>Want the one-minute limit?</strong> Use the test button inside Turbo. The separate <strong>Full speed</strong> button starts a session with no timer. To stop that session, choose <strong>Return to automatic</strong>.</aside>
         </section>
@@ -101,7 +101,7 @@
         <section id="questions">
           <h2>Common questions</h2>
           <details><summary>Can I run this test in Free?</summary><p>Free lets you observe available fan speeds under macOS control. The timed test requires Pro and a supported Mac with two verified fans.</p></details>
-          <details><summary>Does the one-minute test unlock Turbo?</summary><p>No. The test uses the maximum target reported for each fan. Speeds beyond those targets remain locked in Mac Fan Studio 1.9.1.</p></details>
+          <details><summary>Does the one-minute test unlock Turbo?</summary><p>No. The test uses the maximum target reported for each fan. Speeds beyond those targets remain locked in Mac Fan Studio 1.9.2.</p></details>
           <details><summary>Can the test measure dust buildup?</summary><p>No. It measures rotational speed. A change from an earlier run can have several causes, and RPM alone cannot establish airflow, dust level or remaining fan life.</p></details>
         </section>
         <section class="demo">

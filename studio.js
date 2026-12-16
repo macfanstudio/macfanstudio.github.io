@@ -17,7 +17,7 @@ const features = [
   ["sensors","sensors","thermometer"], ["analysis","fanStats","wave"]
 ];
 const canDownload = typeof macDownload === "string" &&
-  macDownload === "https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9.1/Mac-Fan-Studio-1.9.1.dmg";
+  macDownload === "https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9.2/Mac-Fan-Studio-1.9.2.dmg";
 const canBuy = canDownload && typeof polarCheckout === "string" && /^https:\/\/buy\.polar\.sh\/polar_cl_[\w-]+$/.test(polarCheckout);
 // A cached page may predate site.js. Keep the normal homepage usable if that file is absent.
 const siteReady = typeof studioLink === "function";

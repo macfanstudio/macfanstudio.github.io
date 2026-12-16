@@ -57,7 +57,7 @@ const copy = {
         "Unless you turn off update checks in Settings, the app checks GitHub for updates at launch and daily, sharing your IP address and the app and Sparkle versions without sending your license key or measurements."
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "The app supports 10 languages. Monitoring requires no administrator access. For fan control, allow the signed fan service in macOS on first use.",
         "Full speed uses each fan’s own limit. Turbo stays locked because a safe speed above those limits has not been verified."
       ]
@@ -208,7 +208,7 @@ const copy = {
         "Ayarlar’dan güncelleme denetimini kapatmadığınız sürece uygulama açılışta ve her gün GitHub üzerinden güncellemeleri kontrol ederken IP adresinizi, uygulama ve Sparkle sürümlerinizi GitHub ile paylaşır, lisans anahtarınızı veya ölçümlerinizi göndermez."
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "Uygulama 10 dili destekler. İzleme için yönetici izni gerekmez. Fan denetimi için macOS’te imzalı fan servisine bir kez izin verin.",
         "Tam hız her fanın kendi üst sınırını kullanır. Sınırın üzerinde güvenli bir hız doğrulanmadığı için Turbo kilitlidir."
       ]
@@ -359,7 +359,7 @@ const copy = {
         "Wenn du die Suche nach Updates in den Einstellungen nicht deaktivierst, prüft die App beim Start und täglich auf GitHub, ob Updates vorliegen, und übermittelt dabei deine IP-Adresse sowie die App- und Sparkle-Version, ohne deinen Lizenzschlüssel oder Messwerte zu senden."
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "Oberfläche in 10 Sprachen. Für die Überwachung brauchst du keine Administratorrechte. Für die Lüftersteuerung musst du den signierten Lüfterdienst einmalig in macOS erlauben.",
         "Bei voller Drehzahl läuft jeder Lüfter mit seinem eigenen Höchstwert. Turbo bleibt gesperrt, da keine sichere Drehzahl oberhalb dieser Grenzen bestätigt ist."
       ]
@@ -510,7 +510,7 @@ const copy = {
         "Sauf si vous désactivez la recherche de mises à jour dans Réglages, l’app vérifie les mises à jour sur GitHub au lancement et chaque jour, en communiquant votre adresse IP et les versions de l’app et de Sparkle sans transmettre votre clé de licence ni vos mesures."
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "Interface en 10 langues. Le suivi ne nécessite aucun droit d’administration. Pour piloter les ventilateurs, autorisez une seule fois le service de ventilation signé dans macOS.",
         "À pleine vitesse, chaque ventilateur atteint sa propre limite. Turbo reste verrouillé, car aucune vitesse sûre au-delà de ces limites n’a été établie."
       ]
@@ -661,7 +661,7 @@ const copy = {
         "Si no desactivas la búsqueda de actualizaciones en Ajustes, la app busca actualizaciones en GitHub al iniciarse y cada día, compartiendo tu dirección IP y las versiones de la app y de Sparkle sin enviar tu clave de licencia ni tus mediciones."
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "Interfaz en 10 idiomas. La monitorización no requiere permisos de administrador. Para controlar los ventiladores, autoriza en macOS el servicio firmado de ventiladores la primera vez que lo uses.",
         "A velocidad máxima, cada ventilador funciona a su propio límite. Turbo sigue bloqueado porque no se ha verificado una velocidad segura por encima de esos límites."
       ]
@@ -812,7 +812,7 @@ const copy = {
         "Se non disattivi la ricerca degli aggiornamenti in Impostazioni, l’app cerca aggiornamenti su GitHub all’avvio e ogni giorno, comunicando il tuo indirizzo IP e le versioni dell’app e di Sparkle senza inviare la chiave di licenza o le misurazioni."
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "Interfaccia in 10 lingue. Il monitoraggio non richiede privilegi di amministratore. Per controllare le ventole, al primo utilizzo autorizza in macOS il servizio ventole con firma digitale.",
         "Alla velocità massima ogni ventola funziona al proprio limite. Turbo rimane bloccato perché non è stata verificata una velocità sicura oltre questi limiti."
       ]
@@ -963,7 +963,7 @@ const copy = {
         "「設定」でアップデートの確認をオフにしない限り、アプリは起動時と毎日 GitHub でアップデートを確認し、IP アドレスとアプリおよび Sparkle のバージョンを GitHub に伝えますが、ライセンスキーや測定値は送信しません。"
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "10言語に対応。監視には管理者権限は不要です。ファンを制御するには、初回使用時にmacOSで署名済みのファンサービスを許可してください。",
         "最高速では各ファンがそれぞれの上限で回転します。上限を超える安全な回転数は確認されていないため、Turboはロックされています。"
       ]
@@ -1114,7 +1114,7 @@ const copy = {
         "설정에서 업데이트 확인을 끄지 않으면 앱이 시작될 때와 매일 GitHub에서 업데이트를 확인하며, 이때 IP 주소와 앱 및 Sparkle 버전 정보를 GitHub에 공유하고 라이선스 키나 측정값은 전송하지 않습니다."
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "10개 언어를 지원합니다. 모니터링에는 관리자 권한이 필요하지 않습니다. 팬을 제어하려면 처음 사용할 때 macOS에서 서명된 팬 서비스를 한 번 허용하세요.",
         "최대 속도에서는 팬이 각각의 상한으로 작동합니다. 상한을 넘는 속도의 안전성이 확인되지 않아 Turbo는 잠긴 상태로 유지됩니다."
       ]
@@ -1265,7 +1265,7 @@ const copy = {
         "除非在“设置”中关闭更新检查，否则应用会在启动时和每天通过 GitHub 检查更新，向 GitHub 提供你的 IP 地址、应用版本和 Sparkle 版本，不会发送许可证密钥或测量数据。"
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "界面支持 10 种语言。监测无需管理员权限。如需控制风扇，请在首次使用时允许已签名的风扇服务在 macOS 中运行。",
         "全速模式使用各风扇的转速上限。目前尚未验证超过上限的安全转速，Turbo 保持锁定。"
       ]
@@ -1416,7 +1416,7 @@ const copy = {
         "除非在「設定」中關閉更新檢查，否則 App 會在啟動時和每天透過 GitHub 檢查更新，向 GitHub 提供你的 IP 位址、App 版本和 Sparkle 版本，不會傳送授權金鑰或測量資料。"
       ],
       "release": [
-        "Mac Fan Studio 1.9.1 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
         "介面支援 10 種語言。監測無需管理者權限。如需控制風扇，請在首次使用時允許已簽署的風扇服務在 macOS 中執行。",
         "全速模式使用各風扇的轉速上限。目前尚未驗證超過上限的安全轉速，Turbo 保持鎖定。"
       ]
