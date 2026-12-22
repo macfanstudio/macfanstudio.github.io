@@ -4,22 +4,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Mac Fan Studio</title>
         <item>
-            <title>1.9.2</title>
-            <pubDate>Wed, 16 Dec 2026 14:43:18 +0300</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
+            <title>1.10</title>
+            <pubDate>Tue, 22 Dec 2026 20:44:21 +0300</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<p><strong>Mac Fan Studio Pro</strong> now reconnects to its built-in fan service more reliably. Automatic cooling responds to high CPU or GPU temperatures. In <strong>Profiles → Edit custom profiles…</strong>, set a fixed speed or a temperature-based RPM range for each fan.</p>
+            <description><![CDATA[<p><strong>Turbo</strong> is new in Mac Fan Studio Pro. It can run both fans up to 25% above their normal maximum for up to 15 minutes. It can shorten fan life and damage your Mac, so it stays locked until you accept the risks and a two-minute test measures the limit of your own fans. We have tried it on only one 14-inch M1 Pro MacBook Pro.</p>
+<p><strong>Fan analysis</strong> now compares cooling with the first readings on your Mac and estimates dust buildup. Custom profiles can run without a time limit and come back after sleep. Automatic cooling tries again after an error. Pro keeps 30 days of temperature and fan speed. You can also choose °F and open the app at login.</p>
 <p>After updating, open the app from Applications. If prompted, choose <strong>Settings → Enable fan service</strong> and allow it in macOS.</p>
 <hr>
-<p lang="tr"><strong>Mac Fan Studio Pro</strong>’da fan servisine bağlantı sorunu giderildi. CPU veya GPU ısındığında otomatik soğutma devreye girer. <strong>Profiller → Özel profilleri düzenle…</strong> bölümünde her fan için sabit hız veya sıcaklığa bağlı devir aralığı seçebilirsiniz.</p>
+<p lang="tr"><strong>Turbo</strong>, Mac Fan Studio Pro’ya eklendi. İki fanı normal tavanlarının en çok %25 üstüne, en fazla 15 dakika çıkarır. Fan ömrünü kısaltabilir ve Mac’inize zarar verebilir. Bu yüzden siz riskleri kabul edip iki dakikalık bir ölçümle kendi fanlarınızın sınırını belirleyene kadar kilitlidir. Turbo’yu yalnızca bir 14 inç M1 Pro MacBook Pro’da denedik.</p>
+<p lang="tr"><strong>Fan analizi</strong> artık soğutmayı Mac’inizdeki ilk ölçümlerle karşılaştırıp kirlenmeyi tahmin eder. Özel profiller süresiz çalışabilir ve uykudan sonra geri gelir. Otomatik soğutma bir hatadan sonra yeniden dener. Pro, 30 günlük sıcaklık ve fan hızını saklar. °F seçebilir, uygulamayı oturum açılınca başlatabilirsiniz.</p>
 <p lang="tr">Güncellemeden sonra uygulamayı Uygulamalar klasöründen açın. İzin istenirse <strong>Ayarlar → Fan servisini etkinleştir</strong> seçeneğini kullanıp macOS’te onay verin.</p>
 ]]></description>
-            <enclosure url="https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.9.2/Mac-Fan-Studio-1.9.2.dmg" length="4641558" type="application/octet-stream" sparkle:edSignature="+Gc8lmn5oTQYoo8QQrQq5AcVoMHS9cgqeWokiwv02iGkcBZQqtTa7AwVJicWkZLVqb/3tnjSXgphsvZzEh4KBQ=="></enclosure>
+            <enclosure url="https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v1.10/Mac-Fan-Studio-1.10.dmg" length="4866245" type="application/octet-stream" sparkle:edSignature="u7ZOXNV1R/Ay1I/XZ/6Or58SwCoPqAQAj8kjgniwunWdPtEzf/3MpSO+IgxoZ/4qhDFgK6aZVMZqWNVv+IN1AQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lWcqD4B+yugGfl5iFGQQ8ciyfxh7AByIasME0whRxH263bYGZbGj4euHUFqt4FX0Ki/jazwWemWhh+Tjdm3iCQ==
-length: 2163
+edSignature: HSelEbJ2yfwJEX+inNxnPwMSvse9PI0zAx0fNmBvH2sQT77XX6b9imQzv2OSqWnETYDlEdH3iSmCVzsTjYhMBQ==
+length: 3036
 -->

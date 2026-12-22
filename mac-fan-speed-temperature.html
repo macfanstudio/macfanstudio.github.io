@@ -62,7 +62,7 @@
     <div class="intro">
       <div class="eyebrow"><a href="./#guide">Guides</a><span aria-hidden="true">/</span>Monitoring</div>
       <h1>How to check fan speed and CPU temperature on Apple silicon</h1>
-      <p>Open Mac Fan Studio Free. On supported Macs, the <strong>Fans</strong> table shows each fan’s speed in revolutions per minute (RPM). <strong>Temperatures</strong> shows the hottest available CPU and GPU readings in °C.</p>
+      <p>Open Mac Fan Studio Free. On supported Macs, the <strong>Fans</strong> table shows each fan’s speed in revolutions per minute (RPM). <strong>Temperatures</strong> shows the hottest available CPU and GPU readings in °C or °F.</p>
     </div>
     <div class="columns">
       <nav aria-label="On this page" class="index">
@@ -79,7 +79,7 @@
 <ol>
 <li><strong>Find the current speed.</strong> In each fan row, read <strong>Current</strong>. The smaller <strong>Target</strong> below the fan name is the requested speed. For example, a target of 3,200 RPM and a current speed of 3,050 RPM tell you the fan is running 150 RPM below that target at this instant.</li>
 <li><strong>Look across at Temperatures.</strong> The CPU and GPU rows each show the highest reading in their group. The small graphs fill in as the app collects up to 60 recent samples. The SSD reading refreshes separately, every 30 seconds when available.</li>
-<li><strong>Check what else changed.</strong> Open <strong>Performance</strong> to see CPU use, memory use and thermal pressure over the last hour. Look for changes that line up with the start and end of a job.</li>
+<li><strong>Check what else changed.</strong> Open <strong>Performance</strong> to see CPU use, memory use and thermal pressure over the last hour. Look for changes that line up with the start and end of a job. Pro also charts CPU and GPU temperature and fan speed for up to 30 days.</li>
 </ol>
         </section>
         <section id="example">
@@ -89,7 +89,7 @@
         </section>
         <section id="model">
           <h2>Check your model</h2>
-<p>Mac Fan Studio 1.9.2 requires Apple silicon and macOS 14 or later. Available readings depend on the hardware. The M1 MacBook Air has no fan to report. The M1 Mac mini can show one fan and available temperatures.</p>
+<p>Mac Fan Studio 1.10 requires Apple silicon and macOS 14 or later. Available readings depend on the hardware. The M1 MacBook Air has no fan to report. The M1 Mac mini can show one fan and available temperatures.</p>
 <p>A dash means a reading is unavailable. If you’re looking for individual channels, Pro adds <strong>Temperatures → All sensors</strong> (<kbd>⌘T</kbd>). Some channels share a physical sensor, and a component label marked ≈ is an estimate.</p>
         </section>
         <section id="questions">

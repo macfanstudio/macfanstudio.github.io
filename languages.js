@@ -44,7 +44,7 @@ const copy = {
       ],
       "analysis": [
         "Compare actual fan speeds with their targets. The app shows how long each fan takes to reach its target speed and how much that speed varies.",
-        "Save a baseline after cleaning and measure again under similar conditions. Performance can change for many reasons. The app cannot measure dust directly."
+        "The app compares temperatures and fan motor power with the first readings on your Mac to estimate dust buildup. Other causes can look the same, and dust is never measured directly. After cleaning, save a baseline to see the change since then as well."
       ],
       "settings": [
         "This interactive preview uses sample readings. It does not access your Mac.",
@@ -57,9 +57,9 @@ const copy = {
         "Unless you turn off update checks in Settings, the app checks GitHub for updates at launch and daily, sharing your IP address and the app and Sparkle versions without sending your license key or measurements."
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "The app supports 10 languages. Monitoring requires no administrator access. For fan control, allow the signed fan service in macOS on first use.",
-        "Full speed uses each fan’s own limit. Turbo stays locked because a safe speed above those limits has not been verified."
+        "Full speed uses each fan’s own limit. Turbo can go up to 25% higher for up to 15 minutes. It stays locked until you accept the risks and a test on your own Mac sets the limit. We have tried it on only one 14-inch M1 Pro MacBook Pro."
       ]
     },
     "minimum": "Min.",
@@ -195,7 +195,7 @@ const copy = {
       ],
       "analysis": [
         "İki fanın hedef ve gerçek devirlerini karşılaştırın. Uygulama, fanların hedef devre ne kadar sürede ulaştığını ve devrin ne kadar dalgalandığını gösterir.",
-        "Temizlikten sonra bir referans kaydedip benzer koşullarda yeniden ölçün. Performans değişimi farklı nedenlerden kaynaklanabilir. Toz miktarı doğrudan ölçülmez."
+        "Uygulama, sıcaklıkları ve fan motorunun gücünü Mac’inizdeki ilk ölçümlerle karşılaştırıp kirlenmeyi tahmin eder. Başka nedenler de benzer sonuç verebilir, toz doğrudan ölçülmez. Temizlikten sonra referans kaydederseniz o günden bu yana olan değişimi de görürsünüz."
       ],
       "settings": [
         "Bu etkileşimli önizleme örnek değerler kullanır. Mac’inize erişmez.",
@@ -208,9 +208,9 @@ const copy = {
         "Ayarlar’dan güncelleme denetimini kapatmadığınız sürece uygulama açılışta ve her gün GitHub üzerinden güncellemeleri kontrol ederken IP adresinizi, uygulama ve Sparkle sürümlerinizi GitHub ile paylaşır, lisans anahtarınızı veya ölçümlerinizi göndermez."
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "Uygulama 10 dili destekler. İzleme için yönetici izni gerekmez. Fan denetimi için macOS’te imzalı fan servisine bir kez izin verin.",
-        "Tam hız her fanın kendi üst sınırını kullanır. Sınırın üzerinde güvenli bir hız doğrulanmadığı için Turbo kilitlidir."
+        "Tam hız her fanın kendi üst sınırını kullanır. Turbo bu sınırın en çok %25 üstüne, en fazla 15 dakika çıkar. Riskleri kabul edip kendi Mac’inizde sınırı ölçene kadar kilitlidir. Turbo’yu yalnızca bir 14 inç M1 Pro MacBook Pro’da denedik."
       ]
     },
     "minimum": "Min.",
@@ -346,7 +346,7 @@ const copy = {
       ],
       "analysis": [
         "Vergleiche die tatsächlichen Lüfterdrehzahlen mit den Zielwerten. Die App zeigt für jeden Lüfter, wie schnell er sein Ziel erreicht und wie stark die Drehzahl schwankt.",
-        "Speichere nach der Reinigung eine Referenz und miss später unter ähnlichen Bedingungen erneut. Leistungsänderungen können verschiedene Ursachen haben. Die App misst die Staubmenge nicht direkt."
+        "Die App vergleicht Temperaturen und Motorleistung der Lüfter mit den ersten Messwerten auf deinem Mac und schätzt daraus die Staubbelastung. Andere Ursachen können ähnlich aussehen, Staub wird nie direkt gemessen. Speichere nach der Reinigung eine Referenz, um auch die Veränderung seitdem zu sehen."
       ],
       "settings": [
         "Diese interaktive Vorschau verwendet Beispieldaten. Sie greift nicht auf deinen Mac zu.",
@@ -359,9 +359,9 @@ const copy = {
         "Wenn du die Suche nach Updates in den Einstellungen nicht deaktivierst, prüft die App beim Start und täglich auf GitHub, ob Updates vorliegen, und übermittelt dabei deine IP-Adresse sowie die App- und Sparkle-Version, ohne deinen Lizenzschlüssel oder Messwerte zu senden."
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "Oberfläche in 10 Sprachen. Für die Überwachung brauchst du keine Administratorrechte. Für die Lüftersteuerung musst du den signierten Lüfterdienst einmalig in macOS erlauben.",
-        "Bei voller Drehzahl läuft jeder Lüfter mit seinem eigenen Höchstwert. Turbo bleibt gesperrt, da keine sichere Drehzahl oberhalb dieser Grenzen bestätigt ist."
+        "Bei voller Drehzahl läuft jeder Lüfter mit seinem eigenen Höchstwert. Turbo geht bis zu 15 Minuten lang um höchstens 25 % darüber hinaus. Es bleibt gesperrt, bis du die Risiken akzeptierst und ein Test auf deinem Mac die Grenze festlegt. Ausprobiert haben wir Turbo bisher nur auf einem einzigen MacBook Pro 14 Zoll mit M1 Pro."
       ]
     },
     "minimum": "Min.",
@@ -497,7 +497,7 @@ const copy = {
       ],
       "analysis": [
         "Comparez la vitesse réelle de chaque ventilateur à sa cible. L’app indique le temps nécessaire pour atteindre cette cible et l’amplitude des variations de vitesse.",
-        "Enregistrez une référence après le nettoyage, puis refaites une mesure dans des conditions similaires. Les variations de performances peuvent avoir plusieurs causes. L’app ne mesure pas directement la quantité de poussière."
+        "L’app compare les températures et la puissance des moteurs des ventilateurs aux premières mesures de votre Mac pour estimer l’encrassement. D’autres causes peuvent donner le même résultat, et la poussière n’est jamais mesurée directement. Enregistrez une référence après le nettoyage pour voir aussi l’évolution depuis ce jour."
       ],
       "settings": [
         "Cet aperçu interactif utilise des données fictives. Il n’accède pas à votre Mac.",
@@ -510,9 +510,9 @@ const copy = {
         "Sauf si vous désactivez la recherche de mises à jour dans Réglages, l’app vérifie les mises à jour sur GitHub au lancement et chaque jour, en communiquant votre adresse IP et les versions de l’app et de Sparkle sans transmettre votre clé de licence ni vos mesures."
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "Interface en 10 langues. Le suivi ne nécessite aucun droit d’administration. Pour piloter les ventilateurs, autorisez une seule fois le service de ventilation signé dans macOS.",
-        "À pleine vitesse, chaque ventilateur atteint sa propre limite. Turbo reste verrouillé, car aucune vitesse sûre au-delà de ces limites n’a été établie."
+        "À pleine vitesse, chaque ventilateur atteint sa propre limite. Turbo la dépasse de 25 % au plus, pendant 15 minutes au maximum. Il reste verrouillé tant que vous n’avez pas accepté les risques et qu’un test n’a pas fixé la limite de votre Mac. Nous ne l’avons essayé que sur un seul MacBook Pro 14 pouces M1 Pro."
       ]
     },
     "minimum": "Min.",
@@ -648,7 +648,7 @@ const copy = {
       ],
       "analysis": [
         "Compara las velocidades reales de los ventiladores con sus objetivos. La app muestra cuánto tarda cada ventilador en alcanzar su objetivo y cuánto varía su velocidad.",
-        "Guarda una referencia tras la limpieza y repite la medición en condiciones similares. El rendimiento puede cambiar por muchos motivos. La app no mide directamente la cantidad de polvo."
+        "La app compara las temperaturas y la potencia de los motores de los ventiladores con las primeras lecturas de tu Mac para estimar el polvo acumulado. Otras causas pueden dar un resultado parecido y el polvo nunca se mide directamente. Guarda una referencia tras la limpieza para ver también el cambio desde entonces."
       ],
       "settings": [
         "Esta vista previa interactiva usa datos de ejemplo. No accede a tu Mac.",
@@ -661,9 +661,9 @@ const copy = {
         "Si no desactivas la búsqueda de actualizaciones en Ajustes, la app busca actualizaciones en GitHub al iniciarse y cada día, compartiendo tu dirección IP y las versiones de la app y de Sparkle sin enviar tu clave de licencia ni tus mediciones."
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "Interfaz en 10 idiomas. La monitorización no requiere permisos de administrador. Para controlar los ventiladores, autoriza en macOS el servicio firmado de ventiladores la primera vez que lo uses.",
-        "A velocidad máxima, cada ventilador funciona a su propio límite. Turbo sigue bloqueado porque no se ha verificado una velocidad segura por encima de esos límites."
+        "A velocidad máxima, cada ventilador funciona a su propio límite. Turbo lo supera en un 25 % como máximo, durante 15 minutos como mucho. Sigue bloqueado hasta que aceptas los riesgos y una prueba en tu Mac fija el límite. Solo lo hemos probado en un único MacBook Pro de 14 pulgadas con M1 Pro."
       ]
     },
     "minimum": "Mín.",
@@ -799,7 +799,7 @@ const copy = {
       ],
       "analysis": [
         "Confronta la velocità effettiva delle ventole con quella impostata. L’app mostra quanto tempo impiega ogni ventola a raggiungere l’obiettivo e quanto varia la velocità.",
-        "Salva un riferimento dopo la pulizia e ripeti la misurazione in condizioni simili. Le prestazioni possono cambiare per molti motivi. L’app non misura direttamente la quantità di polvere."
+        "L’app confronta le temperature e la potenza dei motori delle ventole con le prime letture sul tuo Mac per stimare l’accumulo di polvere. Altre cause possono dare un risultato simile e la polvere non viene mai misurata direttamente. Dopo la pulizia salva un riferimento per vedere anche la variazione da allora."
       ],
       "settings": [
         "Questa anteprima interattiva usa dati di esempio. Non accede al tuo Mac.",
@@ -812,9 +812,9 @@ const copy = {
         "Se non disattivi la ricerca degli aggiornamenti in Impostazioni, l’app cerca aggiornamenti su GitHub all’avvio e ogni giorno, comunicando il tuo indirizzo IP e le versioni dell’app e di Sparkle senza inviare la chiave di licenza o le misurazioni."
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "Interfaccia in 10 lingue. Il monitoraggio non richiede privilegi di amministratore. Per controllare le ventole, al primo utilizzo autorizza in macOS il servizio ventole con firma digitale.",
-        "Alla velocità massima ogni ventola funziona al proprio limite. Turbo rimane bloccato perché non è stata verificata una velocità sicura oltre questi limiti."
+        "Alla velocità massima ogni ventola funziona al proprio limite. Turbo lo supera al massimo del 25%, per non più di 15 minuti. Resta bloccato finché non accetti i rischi e un test sul tuo Mac non stabilisce il limite. Lo abbiamo provato su un solo MacBook Pro 14 pollici con M1 Pro."
       ]
     },
     "minimum": "Min",
@@ -950,7 +950,7 @@ const copy = {
       ],
       "analysis": [
         "2つのファンの実際の回転数を目標値と比較できます。目標値に達するまでの時間と、回転数の変動幅をファンごとに表示します。",
-        "清掃後に基準値を保存し、近い条件で再測定してください。性能はさまざまな要因で変わります。ほこりの量は直接測定できません。"
+        "温度とファンモーターの電力をこのMacでの初回測定と比べ、ほこりの蓄積を推定します。ほかの原因でも似た結果になることがあり、ほこりを直接測定することはできません。清掃後に基準値を保存すると、それ以降の変化も確認できます。"
       ],
       "settings": [
         "このプレビューはサンプルデータを使用します。お使いのMacにはアクセスしません。",
@@ -963,9 +963,9 @@ const copy = {
         "「設定」でアップデートの確認をオフにしない限り、アプリは起動時と毎日 GitHub でアップデートを確認し、IP アドレスとアプリおよび Sparkle のバージョンを GitHub に伝えますが、ライセンスキーや測定値は送信しません。"
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "10言語に対応。監視には管理者権限は不要です。ファンを制御するには、初回使用時にmacOSで署名済みのファンサービスを許可してください。",
-        "最高速では各ファンがそれぞれの上限で回転します。上限を超える安全な回転数は確認されていないため、Turboはロックされています。"
+        "最高速では各ファンがそれぞれの上限で回転します。Turboはその上限を最大25%超えて、最長15分間動作します。リスクを受け入れ、お使いのMacでのテストで上限を測定するまで、Turboはロックされています。試したのはM1 Pro搭載の14インチMacBook Pro 1台のみです。"
       ]
     },
     "minimum": "最小",
@@ -1101,7 +1101,7 @@ const copy = {
       ],
       "analysis": [
         "두 팬의 목표 속도와 실제 속도를 비교하세요. 각 팬이 목표 속도에 도달하기까지 걸린 시간과 속도 변동 폭을 보여 줍니다.",
-        "청소 후 기준값을 저장하고 비슷한 조건에서 다시 측정하세요. 성능은 다양한 요인으로 달라질 수 있습니다. 먼지의 양은 직접 측정할 수 없습니다."
+        "온도와 팬 모터 전력을 이 Mac의 첫 측정과 비교해 먼지 축적을 추정합니다. 다른 원인으로도 비슷한 결과가 나올 수 있으며, 먼지를 직접 측정하지는 않습니다. 청소 후 기준값을 저장하면 그 이후의 변화도 볼 수 있습니다."
       ],
       "settings": [
         "이 미리보기는 예시 데이터를 사용하며 사용자의 Mac에 접근하지 않습니다.",
@@ -1114,9 +1114,9 @@ const copy = {
         "설정에서 업데이트 확인을 끄지 않으면 앱이 시작될 때와 매일 GitHub에서 업데이트를 확인하며, 이때 IP 주소와 앱 및 Sparkle 버전 정보를 GitHub에 공유하고 라이선스 키나 측정값은 전송하지 않습니다."
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "10개 언어를 지원합니다. 모니터링에는 관리자 권한이 필요하지 않습니다. 팬을 제어하려면 처음 사용할 때 macOS에서 서명된 팬 서비스를 한 번 허용하세요.",
-        "최대 속도에서는 팬이 각각의 상한으로 작동합니다. 상한을 넘는 속도의 안전성이 확인되지 않아 Turbo는 잠긴 상태로 유지됩니다."
+        "최대 속도에서는 팬이 각각의 상한으로 작동합니다. Turbo는 이 상한을 최대 25% 넘어 최대 15분 동안 작동합니다. 위험을 받아들이고 사용 중인 Mac에서 테스트로 상한을 측정할 때까지 잠겨 있습니다. 14인치 M1 Pro MacBook Pro 한 대에서만 시험했습니다."
       ]
     },
     "minimum": "최소",
@@ -1252,7 +1252,7 @@ const copy = {
       ],
       "analysis": [
         "比较两个风扇的实际转速和目标转速，查看达到目标所需的时间和转速波动幅度。",
-        "清洁后保存基准值，再在相似条件下重新测量。性能变化可能由多种原因引起。本应用无法直接测量灰尘量。"
+        "应用会将温度和风扇电机功率与这台 Mac 的首次测量比较，估算积灰程度。其他原因也可能产生类似结果，灰尘不会被直接测量。清洁后保存基准，还可查看此后的变化。"
       ],
       "settings": [
         "此交互式预览使用示例数据，不会访问你的 Mac。",
@@ -1265,9 +1265,9 @@ const copy = {
         "除非在“设置”中关闭更新检查，否则应用会在启动时和每天通过 GitHub 检查更新，向 GitHub 提供你的 IP 地址、应用版本和 Sparkle 版本，不会发送许可证密钥或测量数据。"
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "界面支持 10 种语言。监测无需管理员权限。如需控制风扇，请在首次使用时允许已签名的风扇服务在 macOS 中运行。",
-        "全速模式使用各风扇的转速上限。目前尚未验证超过上限的安全转速，Turbo 保持锁定。"
+        "全速模式使用各风扇的转速上限。Turbo 最多可超出该上限 25%，每次最长 15 分钟。在您接受风险并在自己的 Mac 上测出上限之前，Turbo 保持锁定。我们只在一台 14 英寸 M1 Pro MacBook Pro 上试用过。"
       ]
     },
     "minimum": "最低",
@@ -1403,7 +1403,7 @@ const copy = {
       ],
       "analysis": [
         "比較兩個風扇的實際轉速和目標轉速，查看達到目標所需的時間和轉速波動幅度。",
-        "清潔後儲存基準值，再在相似條件下重新量測。效能變化可能由多種原因引起。此 App 無法直接量測灰塵量。"
+        "App 會將溫度和風扇馬達功率與這台 Mac 的首次量測比較，估算積塵程度。其他原因也可能產生類似結果，灰塵不會被直接量測。清潔後儲存基準，還可查看此後的變化。"
       ],
       "settings": [
         "此互動式預覽使用範例資料，不會存取你的 Mac。",
@@ -1416,9 +1416,9 @@ const copy = {
         "除非在「設定」中關閉更新檢查，否則 App 會在啟動時和每天透過 GitHub 檢查更新，向 GitHub 提供你的 IP 位址、App 版本和 Sparkle 版本，不會傳送授權金鑰或測量資料。"
       ],
       "release": [
-        "Mac Fan Studio 1.9.2 · macOS 14+ · Apple silicon",
+        "Mac Fan Studio 1.10 · macOS 14+ · Apple silicon",
         "介面支援 10 種語言。監測無需管理者權限。如需控制風扇，請在首次使用時允許已簽署的風扇服務在 macOS 中執行。",
-        "全速模式使用各風扇的轉速上限。目前尚未驗證超過上限的安全轉速，Turbo 保持鎖定。"
+        "全速模式使用各風扇的轉速上限。Turbo 最多可超出該上限 25%，每次最長 15 分鐘。在您接受風險並在自己的 Mac 上測出上限之前，Turbo 保持鎖定。我們只在一台 14 吋 M1 Pro MacBook Pro 上試用過。"
       ]
     },
     "minimum": "最低",

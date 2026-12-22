@@ -37,7 +37,7 @@
       "name": "Does the one-minute test unlock Turbo?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The test uses the maximum target reported for each fan. Speeds beyond those targets remain locked in Mac Fan Studio 1.9.2."
+        "text": "No. The test uses the maximum target reported for each fan. Turbo has its own test, which starts only after you accept the risks."
       }
     },
     {
@@ -45,7 +45,7 @@
       "name": "Can the test measure dust buildup?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It measures rotational speed. A change from an earlier run can have several causes, and RPM alone cannot establish airflow, dust level or remaining fan life."
+        "text": "Not directly. The app also records each fan’s motor power during the test. Fan analysis compares it, along with temperatures, with the first readings on your Mac and estimates dust buildup. Wear, room temperature and workload can look the same."
       }
     }
   ]
@@ -62,7 +62,7 @@
     <div class="intro">
       <div class="eyebrow"><a href="./#guide">Guides</a><span aria-hidden="true">/</span>Fan control</div>
       <h1>How to test Mac fan speed for one minute</h1>
-      <p>For a timed check in Mac Fan Studio Pro, start from <strong>Automatic</strong> and open <strong>Turbo → Full speed analysis</strong>. The test runs each fan at its own normal maximum for up to 60 seconds. Turbo stays locked.</p>
+      <p>For a timed check in Mac Fan Studio Pro, start from <strong>Automatic</strong> and open <strong>Turbo → Full speed analysis</strong>. The test runs each fan at its own normal maximum for up to 60 seconds. Turbo is not used.</p>
     </div>
     <div class="columns">
       <nav aria-label="On this page" class="index">
@@ -70,23 +70,24 @@
           <a href="#before">Check compatibility</a>
           <a href="#test">Run the timed test</a>
           <a href="#results">Read the results</a>
+          <a href="#turbo">Go beyond full speed</a>
         <a href="#questions">Common questions</a>
         <a href="./#compatibility" class="check">Check compatibility <span aria-hidden="true">↗</span></a>
       </nav>
       <article aria-label="How to test Mac fan speed for one minute">
         <section id="before">
           <h2>Check compatibility</h2>
-<p>Fan control has been tested on the 14-inch M1 Pro MacBook Pro (MacBookPro18,3). On the 2021 14-inch M1 Max and 16-inch M1 Pro and M1 Max, control depends on the app verifying both fans, their limits and the required sensors. Physical testing on those models is pending. Other models are monitoring only in 1.9.2.</p>
+<p>Fan control has been tested on the 14-inch M1 Pro MacBook Pro (MacBookPro18,3). On the 2021 14-inch M1 Max and 16-inch M1 Pro and M1 Max, control depends on the app verifying both fans, their limits and the required sensors. Physical testing on those models is pending. Other models are monitoring only in 1.10.</p>
 <p>Open the app from Applications. Return any other fan utility to automatic control and quit it. If prompted on first use or after updating, choose <strong>Settings → Enable fan service</strong> and follow the macOS prompt. If the app reports standby or cannot verify control, leave fan management to macOS.</p>
         </section>
         <section id="test">
           <h2>Run the timed test</h2>
 <ol>
 <li><strong>Check the current mode.</strong> In Automatic, macOS manages both fans. Choose <strong>Profiles → Automatic · macOS</strong> to stop active profiles and turn off automatic cooling for the test.</li>
-<li><strong>Open Turbo.</strong> Under <strong>Full speed analysis</strong>, choose <strong>Test full speed for 1 min</strong>, then <strong>Start test</strong>. You can end it early with <strong>Stop test</strong>.</li>
+<li><strong>Open Turbo.</strong> Expand <strong>Full speed analysis</strong> and choose <strong>Test full speed for 1 min</strong>, then <strong>Start test</strong>. You can end it early with <strong>Stop test</strong>.</li>
 <li><strong>Verify the handoff.</strong> After the timed run ends, check that the main window shows <strong>Automatic · macOS</strong>. If you normally use automatic cooling, turn it back on in Settings after the test.</li>
 </ol>
-<aside><strong>Want the one-minute limit?</strong> Use the test button inside Turbo. The separate <strong>Full speed</strong> button starts a session with no timer. To stop that session, choose <strong>Return to automatic</strong>.</aside>
+<aside><strong>Want the one-minute limit?</strong> Use the test button under Full speed analysis. The separate <strong>Full speed</strong> button starts a session with no timer. To stop that session, choose <strong>Return to automatic</strong>.</aside>
         </section>
         <section id="results">
           <h2>Read the results</h2>
@@ -98,11 +99,21 @@
 </dl>
 <p>A short spike above the target does not establish a supported higher setting. If you are investigating a noise, see <a href="https://support.apple.com/en-us/101576">Apple’s advice on fan noise</a>.</p>
         </section>
+        <section id="turbo">
+          <h2>Go beyond full speed with Turbo</h2>
+<p><strong>Turbo</strong> runs both fans above the maximum Apple reports. That can shorten fan life and damage the fans or your Mac, and Apple’s warranty may not cover it. We have tried Turbo on only one 14-inch M1 Pro MacBook Pro. It has not been tried on the fans of other models yet.</p>
+<ol>
+<li><strong>Read the terms.</strong> Open <strong>Turbo</strong> with the power adapter connected. The test can start only after you accept the risks yourself.</li>
+<li><strong>Run the Turbo test.</strong> It is noisy and takes about two minutes. The fans rise in steps of 5%, up to 25% above their normal maximum. The app checks speed and motor power at every step and stops at the first sign of strain. If you hear an unusual noise, choose <strong>Stop</strong>.</li>
+<li><strong>Start Turbo.</strong> Choose a speed up to the limit measured on your Mac and run it for 5, 10 or 15 minutes. macOS takes over when the time ends.</li>
+</ol>
+<aside>If a fan strains during Turbo or you unplug the power adapter, both fans return to normal full speed. To lock Turbo again, choose <strong>Test again…</strong> and clear the checkbox.</aside>
+        </section>
         <section id="questions">
           <h2>Common questions</h2>
           <details><summary>Can I run this test in Free?</summary><p>Free lets you observe available fan speeds under macOS control. The timed test requires Pro and a supported Mac with two verified fans.</p></details>
-          <details><summary>Does the one-minute test unlock Turbo?</summary><p>No. The test uses the maximum target reported for each fan. Speeds beyond those targets remain locked in Mac Fan Studio 1.9.2.</p></details>
-          <details><summary>Can the test measure dust buildup?</summary><p>No. It measures rotational speed. A change from an earlier run can have several causes, and RPM alone cannot establish airflow, dust level or remaining fan life.</p></details>
+          <details><summary>Does the one-minute test unlock Turbo?</summary><p>No. The test uses the maximum target reported for each fan. Turbo has its own test, which starts only after you accept the risks.</p></details>
+          <details><summary>Can the test measure dust buildup?</summary><p>Not directly. The app also records each fan’s motor power during the test. Fan analysis compares it, along with temperatures, with the first readings on your Mac and estimates dust buildup. Wear, room temperature and workload can look the same.</p></details>
         </section>
         <section class="demo">
           <h2>Try it in your browser</h2>

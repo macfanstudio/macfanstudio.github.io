@@ -45,7 +45,7 @@
       "name": "Does a temperature profile resume when I reopen the app?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Automatic cooling resumes after launch or wake if it is enabled in Settings and the fan service is approved. Timed custom profiles do not restart automatically."
+        "text": "Automatic cooling resumes after launch or wake if it is enabled in Settings and the fan service is approved. A temperature, adaptive or custom profile you started comes back after sleep with its remaining time. It does not restart after you quit the app."
       }
     }
   ]
@@ -102,14 +102,14 @@
         <section id="ranges">
           <h2>Set per-fan RPM ranges</h2>
 <p>Open <strong>Profiles → Edit custom profiles…</strong>. For each fan, choose <strong>Automatic</strong> to leave it with macOS, <strong>Fixed</strong> to set a single RPM, or <strong>Sensor</strong> to set a temperature range and two RPM limits.</p>
-<p>For example, with a range of 2,000 to 4,400 RPM over 50 to 80 °C, the target at 65 °C is 3,200 RPM. Each fan uses its own hardware limits. Choose a duration, then <strong>Apply</strong> to start both settings together.</p>
-<p>With automatic cooling enabled, both fans can temporarily run at full speed in high heat. The profile resumes after cooling if time remains.</p>
+<p>For example, with a range of 2,000 to 4,400 RPM over 50 to 80 °C, the target at 65 °C is 3,200 RPM. Each fan uses its own hardware limits. Choose a duration or <strong>Unlimited</strong>, then <strong>Apply</strong> to start both settings together.</p>
+<p>With automatic cooling enabled, both fans can temporarily run at full speed in high heat. The profile resumes after cooling if time remains. An unlimited profile always keeps this heat protection.</p>
         </section>
         <section id="questions">
           <h2>Common questions</h2>
           <details><summary>Does Quiet cap the speed selected by macOS?</summary><p>No. Quiet changes when Mac Fan Studio requests full speed. It leaves the fan speeds chosen by macOS alone while waiting.</p></details>
           <details><summary>Can I use temperature profiles on every Apple silicon Mac?</summary><p>No. Pro fan control is verified on the 14-inch M1 Pro MacBook Pro. The 2021 14-inch M1 Max and 16-inch M1 Pro or Max require additional checks in the app. Other models are monitoring only.</p></details>
-          <details><summary>Does a temperature profile resume when I reopen the app?</summary><p>Automatic cooling resumes after launch or wake if it is enabled in Settings and the fan service is approved. Timed custom profiles do not restart automatically.</p></details>
+          <details><summary>Does a temperature profile resume when I reopen the app?</summary><p>Automatic cooling resumes after launch or wake if it is enabled in Settings and the fan service is approved. A temperature, adaptive or custom profile you started comes back after sleep with its remaining time. It does not restart after you quit the app.</p></details>
         </section>
         <section class="demo">
           <h2>Try it in your browser</h2>

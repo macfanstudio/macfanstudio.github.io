@@ -46,7 +46,7 @@ strong { color: var(--ink); font-weight: 620 }
 section { scroll-margin-top: 1.8rem; color: var(--body) }
 section + section { margin-top: 2.6rem }
 section h2 { font-size: clamp(1.45rem,2.3vw,1.9rem); line-height: 1.16; font-weight: 660; letter-spacing: -.035em; color: var(--ink); text-wrap: balance; margin-bottom: 1rem }
-p + p, li + li { margin-top: 1rem }
+p + p, p + ol, li + li { margin-top: 1rem }
 ol { padding-left: 1.5rem }
 li { padding-left: .44rem }
 li::marker { color: var(--accent); font-weight: 650; font-variant-numeric: tabular-nums }
